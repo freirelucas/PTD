@@ -165,23 +165,6 @@
       "skos:notation": 5
     },
     {
-      "@id": "https://freirelucas.github.io/PTD/vocab/produto#adequação-ao-framework-de-privacidade-e-segurança-da-informação",
-      "@type": "skos:Concept",
-      "skos:inScheme": {
-        "@id": "https://freirelucas.github.io/PTD/vocab/produto"
-      },
-      "skos:prefLabel": {
-        "@language": "pt",
-        "@value": "Adequação ao Framework de Privacidade e Segurança da Informação"
-      },
-      "skos:altLabel": [
-        {
-          "@language": "pt",
-          "@value": "do framework de Privacidade e Segurança da Informação."
-        }
-      ]
-    },
-    {
       "@id": "https://freirelucas.github.io/PTD/vocab/produto#auto-avaliação,-análise-de-lacunas-e-planejamento-do-ppsi",
       "@type": "skos:Concept",
       "skos:inScheme": {
@@ -239,10 +222,6 @@
       "skos:altLabel": [
         {
           "@language": "pt",
-          "@value": "Disponibilidade em acesso digital"
-        },
-        {
-          "@language": "pt",
           "@value": "Disponibilização em Acesso D"
         },
         {
@@ -282,6 +261,10 @@
         "@value": "Evolução do Serviço"
       },
       "skos:altLabel": [
+        {
+          "@language": "pt",
+          "@value": "Evolução de Serviço"
+        },
         {
           "@language": "pt",
           "@value": "Evolução de Serviços"
@@ -400,10 +383,6 @@
         },
         {
           "@language": "pt",
-          "@value": "integração ao Login único"
-        },
-        {
-          "@language": "pt",
           "@value": "oIntegração ao Login Único"
         },
         {
@@ -442,13 +421,7 @@
       "skos:prefLabel": {
         "@language": "pt",
         "@value": "Integração com Assinatura Digital Gov.br"
-      },
-      "skos:altLabel": [
-        {
-          "@language": "pt",
-          "@value": "Integração com Assinatura Digital GOV.BR"
-        }
-      ]
+      }
     },
     {
       "@id": "https://freirelucas.github.io/PTD/vocab/produto#integração-à-base-de-dados",
@@ -472,14 +445,6 @@
         {
           "@language": "pt",
           "@value": "Integração à base de dados do"
-        },
-        {
-          "@language": "pt",
-          "@value": "Integração à base de dados do SNCR"
-        },
-        {
-          "@language": "pt",
-          "@value": "Integração à base de dados(OUTROS)"
         }
       ]
     },
@@ -551,17 +516,6 @@
           "@value": "tIntegração à ferramenta de avaliação da satisfação dos u"
         }
       ]
-    },
-    {
-      "@id": "https://freirelucas.github.io/PTD/vocab/produto#interoperabilidade-de-sistemas",
-      "@type": "skos:Concept",
-      "skos:inScheme": {
-        "@id": "https://freirelucas.github.io/PTD/vocab/produto"
-      },
-      "skos:prefLabel": {
-        "@language": "pt",
-        "@value": "Interoperabilidade de Sistemas"
-      }
     },
     {
       "@id": "https://freirelucas.github.io/PTD/vocab/produto#migração-de-apps-móveis-para-a-loja-do-gov.br",
@@ -739,7 +693,11 @@
         },
         {
           "@language": "pt",
-          "@value": "POUCO PROVÁVEL"
+          "@value": "POUCO PROVÁVEL POUCO"
+        },
+        {
+          "@language": "pt",
+          "@value": "PROVÁVEL POUCO"
         },
         {
           "@language": "pt",
@@ -756,10 +714,6 @@
         {
           "@language": "pt",
           "@value": "Provável Pouco"
-        },
-        {
-          "@language": "pt",
-          "@value": "pouco provável;"
         },
         {
           "@language": "pt",
@@ -798,10 +752,6 @@
         {
           "@language": "pt",
           "@value": "Provável"
-        },
-        {
-          "@language": "pt",
-          "@value": "provável;"
         }
       ]
     },
@@ -836,10 +786,6 @@
         {
           "@language": "pt",
           "@value": "Provável Muito"
-        },
-        {
-          "@language": "pt",
-          "@value": "muito provável;"
         },
         {
           "@language": "pt",
@@ -879,13 +825,7 @@
         "@language": "pt",
         "@value": "muito baixo"
       },
-      "skos:notation": 1,
-      "skos:altLabel": [
-        {
-          "@language": "pt",
-          "@value": "muito baixo;"
-        }
-      ]
+      "skos:notation": 1
     },
     {
       "@id": "https://freirelucas.github.io/PTD/vocab/impacto#baixo",
@@ -901,11 +841,11 @@
       "skos:altLabel": [
         {
           "@language": "pt",
-          "@value": "Baixo"
+          "@value": "BAIXO"
         },
         {
           "@language": "pt",
-          "@value": "baixo;"
+          "@value": "Baixo"
         }
       ]
     },
@@ -944,10 +884,6 @@
         {
           "@language": "pt",
           "@value": "Médio Muito"
-        },
-        {
-          "@language": "pt",
-          "@value": "médio;"
         }
       ]
     },
@@ -982,10 +918,6 @@
         {
           "@language": "pt",
           "@value": "Alto"
-        },
-        {
-          "@language": "pt",
-          "@value": "alto;"
         }
       ]
     },
@@ -1012,10 +944,6 @@
         {
           "@language": "pt",
           "@value": "Grande"
-        },
-        {
-          "@language": "pt",
-          "@value": "MUITO ALTO"
         },
         {
           "@language": "pt",
@@ -1074,6 +1002,10 @@
         {
           "@language": "pt",
           "@value": "Tratar"
+        },
+        {
+          "@language": "pt",
+          "@value": "mitigar o risco"
         }
       ]
     },

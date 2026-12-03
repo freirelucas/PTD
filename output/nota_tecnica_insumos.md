@@ -3,7 +3,7 @@
 
 <!-- GERADO por notebook_cells/11e_nt_insumos.py — não editar à mão.
      Para atualizar: python notebook_cells/11e_nt_insumos.py [output_dir]
-     Snapshot: 2026-07-10 · commit do pipeline: 1fe31ba717a46db3c802d5b079140181b54d0f1b -->
+     Snapshot: 2026-12-03 · commit do pipeline: 9f51b7cd812a525a0a60be52fbbd4788c3e7bded -->
 
 ## 0. PROVENIÊNCIA E DEFINIÇÕES
 
@@ -32,7 +32,7 @@ Definições usadas:
 
 ### SINOPSE (números para o parágrafo)
 
-- 95 órgãos signatários · entregas: 5.168 registros de 84 órgãos · riscos: 704 registros de 79 órgãos
+- 96 órgãos signatários · entregas: 5.125 registros de 83 órgãos · riscos: 674 registros de 82 órgãos
 - Instituição: Decreto nº 12.198/2024 (EFGD 2024-2027); regulamentação dos
   PTDs: Portaria SGD/MGI nº 6.618/2024
 
@@ -44,17 +44,17 @@ Definições usadas:
 
 | Etapa | Resultado |
 |-------|-----------|
-| Scraping da página gov.br | 95 órgãos signatários |
+| Scraping da página gov.br | 96 órgãos signatários |
 | Download dos PDFs | 66 Diretivos + 69 Entregas = 135 PDFs |
 | Desduplicação MD5 (grupos ministeriais) | 62 PDFs únicos |
-| Extração de entregas | 5.168 registros de 84 órgãos (62 próprios + 22 compartilhados) |
-| Extração de riscos | 704 registros de 79 órgãos (56 próprios + 23 compartilhados) |
+| Extração de entregas | 5.125 registros de 83 órgãos (61 próprios + 22 compartilhados) |
+| Extração de riscos | 674 registros de 82 órgãos (55 próprios + 27 compartilhados) |
 
-- Cobertura de entregas: 88,4% (84/95);
-  11 órgãos sem dados extraíveis: AGU, CODEVASF, FUNDACENTRO, INCRA, ITI, MCOM, MIDR, SGPR, SUDAM, SUDECO, SUDENE
-- Cobertura de riscos: 83,2% (79/95);
-  10 com PDF Diretivo sem tabela de riscos extraível,
-  2 sem PDF Diretivo publicado
+- Cobertura de entregas: 86,5% (83/96);
+  12 órgãos sem dados extraíveis: AGU, CODEVASF, FUNAI, FUNDACENTRO, INCRA, ITI, MCOM, MIDR, SGPR, SUDAM, SUDECO, SUDENE
+- Cobertura de riscos: 85,4% (82/96);
+  11 com PDF Diretivo sem tabela de riscos extraível,
+  3 sem PDF Diretivo publicado
 
 **2.2 Padronização de vocabulário**
 
@@ -62,23 +62,23 @@ Definições usadas:
   11 legados (PPSI, Integração à base de dados, "Outros", etc.)
 - Aliases determinísticos: 29 de produto ·
   14 de eixo
-- Resultado do matching de produto (5.168 registros):
-  exato 3.917 (75,8%) ·
-  alias 800 (15,5%) ·
-  fuzzy ≥0,85 451 (8,7%) ·
+- Resultado do matching de produto (5.125 registros):
+  exato 3.910 (76,3%) ·
+  alias 801 (15,6%) ·
+  fuzzy ≥0,85 414 (8,1%) ·
   UNMATCHED 0
-- Determinístico (exato+alias): 91,3%
+- Determinístico (exato+alias): 91,9%
   — nota: rascunhos anteriores citavam "90,7% exato"; esse valor não é
   reprodutível a partir de `produto_method` e não deve ser usado
-- Eixo declarado ausente no PDF em 2.835
-  registros (54,9%) — nesses casos o
+- Eixo declarado ausente no PDF em 2.665
+  registros (52,0%) — nesses casos o
   eixo é derivado do produto via cross-validation
 
 **2.6 Estrutura do corpus (schemas reais)**
 
-- `deliveries.csv` — 5.168 linhas × 19 colunas:
+- `deliveries.csv` — 5.125 linhas × 19 colunas:
   orgao_sigla, tabela_tipo, servico_acao, produto_original, produto_normalizado, produto_score, produto_method, eixo_original, eixo_normalizado, eixo_score, eixo_method, area_responsavel, data_pactuada, data_entrega, pactuado, justificativa, extraction_confidence, needs_review, review_reason
-- `risks.csv` — 704 linhas × 21 colunas:
+- `risks.csv` — 674 linhas × 21 colunas:
   orgao_sigla, risco_texto, probabilidade_original, probabilidade_normalizada, probabilidade_score, probabilidade_method, impacto_original, impacto_normalizado, impacto_score, impacto_method, tratamento_original, tratamento_normalizado, tratamento_score, tratamento_method, acoes_tratamento, extraction_confidence, needs_review, review_reason, orientacao_risco, subtipo_exclusao, orientacao_confidence
 
 ---
@@ -87,78 +87,77 @@ Definições usadas:
 
 **3.1 Panorama das entregas**
 
-- 5.168 entregas pactuadas por 84 órgãos
-  (62 próprios + 22 via PTD ministerial)
+- 5.125 entregas pactuadas por 83 órgãos
+  (61 próprios + 22 via PTD ministerial)
 - Distribuição por eixo:
-  - Serviços Digitais e Melhoria da Qualidade: 2.783 (53,9%)
-  - Unificação de Canais Digitais: 1.374 (26,6%)
-  - Segurança e Privacidade: 746 (14,4%)
-  - Governança e Gestão de Dados: 146 (2,8%)
-  - Projetos Especiais: 119 (2,3%)
-- Top 2 eixos concentram 4.157 entregas (80,4%)
-- 16 dos 44 produtos canônicos têm ≥1
-  pactuação; 28 têm zero. Produtos legados com pactuação:
-  - Implementação do PPSI: 401 (7,8%)
-  - Auto-avaliação, análise de lacunas e planejamento do PPSI: 344 (6,7%)
-  - Integração à base de dados: 131 (2,5%)
-  - Interoperabilidade de Sistemas: 15 (0,3%)
-  - Outros: 119 (2,3%)
-- Top 3 produtos: Integração à ferramenta de avaliação da satisfação dos usuários (816), Integração ao Login Único (809), Evolução do Serviço (709)
-- Média: 83,4 entregas/órgão · Mediana: 59 ·
-  Máx: ANVISA (348) · Mín: SUSEP (7)
+  - Serviços Digitais e Melhoria da Qualidade: 2.815 (54,9%)
+  - Unificação de Canais Digitais: 1.365 (26,6%)
+  - Segurança e Privacidade: 713 (13,9%)
+  - Projetos Especiais: 121 (2,4%)
+  - Governança e Gestão de Dados: 111 (2,2%)
+- Top 2 eixos concentram 4.180 entregas (81,6%)
+- 15 dos 44 produtos canônicos têm ≥1
+  pactuação; 29 têm zero. Produtos legados com pactuação:
+  - Implementação do PPSI: 378 (7,4%)
+  - Auto-avaliação, análise de lacunas e planejamento do PPSI: 335 (6,5%)
+  - Integração à base de dados: 111 (2,2%)
+  - Outros: 121 (2,4%)
+- Top 3 produtos: Integração à ferramenta de avaliação da satisfação dos usuários (812), Integração ao Login Único (810), Evolução do Serviço (710)
+- Média: 84,0 entregas/órgão · Mediana: 58 ·
+  Máx: ANVISA (348) · Mín: CONAB (7)
 - Concentração: os 12 maiores órgãos (20%) detêm
-  48,8% das entregas
-- Produto "Outros" (Projetos Especiais): 119 registros
-  (2,3%) — texto livre validado pela curadoria;
+  49,2% das entregas
+- Produto "Outros" (Projetos Especiais): 121 registros
+  (2,4%) — texto livre validado pela curadoria;
   0 deles são fragmentos (servico_acao <10 chars) que o
   pipeline passa a descartar no próximo run (filter_fragment_deliveries)
-- 26,6% das datas pactuadas parseáveis
-  (3.214) concentram-se em dezembro
-- needs_review: 3.164 (61,2%),
-  dos quais 2.774 são o flag informativo de cross-validation
+- 27,1% das datas pactuadas parseáveis
+  (3.184) concentram-se em dezembro
+- needs_review: 2.999 (58,5%),
+  dos quais 2.639 são o flag informativo de cross-validation
   produto↔eixo (não indicam erro)
 
 **3.2 Panorama dos riscos**
 
-- 704 riscos mapeados por 79 órgãos
-  (56 próprios + 23 via PTD ministerial)
-- Probabilidade canônica: 670/704
-  (95,2%) — raro (38), pouco provável (271), provável (265), muito provável (71), praticamente certo (25)
-- Impacto canônico: 674/704
-  (95,7%) — muito baixo (1), baixo (56), médio (183), alto (288), muito alto (146)
-- Probabilidade E impacto canônicos: 659
-  (93,6%); 45 residuais: CADE (3), CAPES (18), CENSIPAM (1), CVM (4), DNOCS (6), IBAMA (1), IBGE (1), INMETRO (5), MJSP (1), MPOR (5)
-- Tratamento canônico: 651/704 (92,5%),
-  sendo 644 simples + 7
-  compostos; 34 vazios ·
-  19 fora da escala
-- Distribuição (simples): mitigar 542 (84,2% das simples; 77,0% do total) · aceitar 68 (10,6% das simples; 9,7% do total) · transferir 21 (3,3% das simples; 3,0% do total) · eliminar 13 (2,0% das simples; 1,8% do total)
-- Zona crítica: 237 riscos (33,7%)
-- Severidade máxima: 15 riscos — ANA, ANATEL, CAPES (2), FUNAI, INSS, MDHC, MESP, MME, MPO (2), MRE (2), SGPR (2)
-- Sem ações de tratamento (campo vazio): 37
-  (5,3%)
-- Texto repetido em ≥3 órgãos: 364
-  (51,7%) — proxy de reprodução do referencial SGD
-- 25 órgãos usam exclusivamente "mitigar":
-  ANAC, ANATEL, ANM, ANS, BCB, CGU, CNPQ, CONAB, CVM, FIOCRUZ, FUNDACENTRO, INMETRO, INPI, IPHAN, MESP, MF, MJSP, MMULHERES, MPA, MPI, MRE, MS, MTUR, PF, PRF
-- needs_review: 108 (15,3%)
+- 674 riscos mapeados por 82 órgãos
+  (55 próprios + 27 via PTD ministerial)
+- Probabilidade canônica: 655/674
+  (97,2%) — raro (34), pouco provável (261), provável (265), muito provável (72), praticamente certo (23)
+- Impacto canônico: 661/674
+  (98,1%) — baixo (58), médio (175), alto (289), muito alto (139)
+- Probabilidade E impacto canônicos: 644
+  (95,5%); 30 residuais: CADE (3), CENSIPAM (1), CVM (4), DNOCS (6), IBAMA (1), IBGE (1), INMETRO (5), MJSP (1), MPOR (5), PRF (3)
+- Tratamento canônico: 634/674 (94,1%),
+  sendo 629 simples + 5
+  compostos; 14 vazios ·
+  26 fora da escala
+- Distribuição (simples): mitigar 530 (84,3% das simples; 78,6% do total) · aceitar 67 (10,7% das simples; 9,9% do total) · transferir 19 (3,0% das simples; 2,8% do total) · eliminar 13 (2,1% das simples; 1,9% do total)
+- Zona crítica: 241 riscos (35,8%)
+- Severidade máxima: 13 riscos — ANA, ANATEL, CAPES, INSS, MDHC, MESP, MME, MPO (2), MRE (2), SGPR (2)
+- Sem ações de tratamento (campo vazio): 31
+  (4,6%)
+- Texto repetido em ≥3 órgãos: 355
+  (52,7%) — proxy de reprodução do referencial SGD
+- 24 órgãos usam exclusivamente "mitigar":
+  ANAC, ANATEL, ANM, BCB, CGU, CNPQ, CONAB, CVM, FIOCRUZ, FUNDACENTRO, INMETRO, INPI, IPHAN, MESP, MF, MJSP, MMULHERES, MPA, MPI, MRE, MS, MTUR, PF, PRF
+- needs_review: 97 (14,4%)
 
 **3.3 Achados transversais (quantitativos)**
 
 - **Governança de Dados residual**: dos 20 produtos
   canônicos do eixo, com pactuação: nenhum. Os
-  146 registros
+  111 registros
   do eixo vêm de produtos LEGADOS (Integração à base de dados,
   Interoperabilidade de Sistemas)
-- **Difusão**: PPSI presente em 58/62
-  órgãos próprios (94%),
-  Login Único em 50/62
-  (81%); nenhum produto é
+- **Difusão**: PPSI presente em 57/61
+  órgãos próprios (93%),
+  Login Único em 49/61
+  (80%); nenhum produto é
   universal
 - **Dependência de fornecedor**: 30 riscos em 28
-  órgãos próprios; 16 na zona crítica
+  órgãos próprios; 18 na zona crítica
 - **Risco de pessoal/TI**: 11 de
-  56 órgãos com riscos
+  55 órgãos com riscos
   (20%) não mencionam
   risco de pessoal (ver definição na seção 0)
 - **Gap EFGD**: o Decreto 12.198/2024 estabelece 6 princípios; o template
@@ -167,13 +166,14 @@ Definições usadas:
 
 **3.4 Risco de exclusão digital (dimensão distributiva)**
 
-- Orientação dos riscos (sujeito afetado): estado 311, cidadão 35, ambos 2, indefinido 356. Entre os 348 classificáveis, o foco no Estado supera o foco no cidadão em ~9× — a matriz de risco é endógena ao aparato estatal (fornecedor, equipe, orçamento, cronograma), não distributiva.
-- Subtipo de exclusão: digital_only 9, acessibilidade 2, disponibilidade_uptime 33 (FALSO-AMIGO — uptime técnico do sistema, frequentemente confundido com exclusão por mencionar o cidadão, mas distributivamente distinto), nenhum 660
-- **Exclusão distributiva real** (digital_only | acessibilidade): 11 riscos em 8 órgãos (ANP, IBGE, INSS, MDHC, MGI, MMULHERES, MS, SGPR) — fração marginal de 704 riscos (1,6%).
+- Orientação dos riscos (sujeito afetado): estado 302, cidadão 35, ambos 2, indefinido 335. Entre os 339 classificáveis, o foco no Estado supera o foco no cidadão em ~9× — a matriz de risco é endógena ao aparato estatal (fornecedor, equipe, orçamento, cronograma), não distributiva.
+- Subtipo de exclusão: digital_only 10, acessibilidade 2, disponibilidade_uptime 32 (FALSO-AMIGO — uptime técnico do sistema, frequentemente confundido com exclusão por mencionar o cidadão, mas distributivamente distinto), nenhum 630
+- **Exclusão distributiva real** (digital_only | acessibilidade): 12 riscos em 9 órgãos (ANP, CODEVASF, IBGE, INSS, MDHC, MGI, MMULHERES, MS, SGPR) — fração marginal de 674 riscos (1,8%).
 
 | Órgão | Subtipo | Prob. | Impacto | Tratamento | Texto (trunc.) |
 |---|---|---|---|---|---|
 | ANP | digital_only | pouco provável | baixo | mitigar | O serviço público terminar sendo oferecido somente pela via digital (digital onl |
+| CODEVASF | digital_only | pouco provável | muito alto | mitigar | 0 serviço público terminar sendo oferecido somente pela via digital (digital onl |
 | IBGE | digital_only | provável | baixo | mitigar | O serviço público terminar sendo oferecido somente pela via digital (digital onl |
 | INSS | digital_only | provável | médio | aceitar | O serviço público terminar sendo oferecido somente pela via digital (digital onl |
 | MDHC | digital_only | pouco provável | alto | mitigar | O serviço público terminar sendo oferecido somente pela via digital (digital onl |
@@ -184,8 +184,9 @@ Definições usadas:
 | MS | digital_only | provável | baixo | mitigar | O serviço público terminar sendo oferecido somente pela via digital (digital onl |
 | SGPR | acessibilidade | pouco provável | médio | mitigar | O PTD gerar transformações que afetem negativamente a acessibilidade digital. |
 | SGPR | digital_only | provável | muito alto | mitigar | O modelo Digital Only ser uma barreira para jovens que não possuem acesso a disp |
-- **Incoerência do template "digital only"** (número-chave): em 6 órgãos (ANP, IBGE, INSS, MDHC, MGI, MS), o MESMO risco recebe impacto **baixo → médio → alto** e tratamento **aceitar, mitigar**:
+- **Incoerência do template "digital only"** (número-chave): em 7 órgãos (ANP, CODEVASF, IBGE, INSS, MDHC, MGI, MS), o MESMO risco recebe impacto **baixo → médio → alto → muito alto** e tratamento **aceitar, mitigar**:
   - ANP: impacto baixo, tratamento mitigar
+  - CODEVASF: impacto muito alto, tratamento mitigar
   - IBGE: impacto baixo, tratamento mitigar
   - INSS: impacto médio, tratamento aceitar
   - MDHC: impacto alto, tratamento mitigar

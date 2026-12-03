@@ -1,49 +1,49 @@
 {
-  "data_execucao": "2026-07-10",
-  "orgaos_total": 95,
-  "entregas_total": 5168,
-  "entregas_orgaos": 84,
-  "riscos_total": 704,
-  "riscos_orgaos": 79,
-  "riscos_canonicos": 659,
+  "data_execucao": "2026-12-03",
+  "orgaos_total": 96,
+  "entregas_total": 5125,
+  "entregas_orgaos": 83,
+  "riscos_total": 674,
+  "riscos_orgaos": 82,
+  "riscos_canonicos": 644,
   "pdfs_diretivo": 93,
   "pdfs_entregas": 95,
   "pdfs_total": 188,
-  "pdfs_escaneados_pendentes": 10,
+  "pdfs_escaneados_pendentes": 11,
   "top5_produtos": {
-    "Integração à ferramenta de avaliação da satisfação dos usuários": 816,
-    "Integração ao Login Único": 809,
-    "Evolução do Serviço": 709,
-    "Disponibilização em Acesso Digital": 671,
-    "Implementação do PPSI": 401
+    "Integração à ferramenta de avaliação da satisfação dos usuários": 812,
+    "Integração ao Login Único": 810,
+    "Evolução do Serviço": 710,
+    "Disponibilização em Acesso Digital": 648,
+    "Revisão da descrição dos serviços": 400
   },
   "entregas_por_eixo": {
-    "Serviços Digitais e Melhoria da Qualidade": 2783,
-    "Unificação de Canais Digitais": 1374,
-    "Governança e Gestão de Dados": 146,
-    "Segurança e Privacidade": 746,
-    "Projetos Especiais": 119
+    "Serviços Digitais e Melhoria da Qualidade": 2815,
+    "Unificação de Canais Digitais": 1365,
+    "Governança e Gestão de Dados": 111,
+    "Segurança e Privacidade": 713,
+    "Projetos Especiais": 121
   },
   "distribuicao_probabilidade": {
-    "raro": 38,
-    "pouco provável": 271,
+    "raro": 34,
+    "pouco provável": 261,
     "provável": 265,
-    "muito provável": 71,
-    "praticamente certo": 25
+    "muito provável": 72,
+    "praticamente certo": 23
   },
   "distribuicao_impacto": {
-    "muito baixo": 1,
-    "baixo": 56,
-    "médio": 183,
-    "alto": 288,
-    "muito alto": 146
+    "muito baixo": 0,
+    "baixo": 58,
+    "médio": 175,
+    "alto": 289,
+    "muito alto": 139
   },
   "distribuicao_tratamento": {
-    "mitigar": 547,
-    "eliminar": 14,
-    "transferir": 28,
-    "aceitar": 69
+    "mitigar": 534,
+    "eliminar": 13,
+    "transferir": 25,
+    "aceitar": 67
   },
-  "media_entregas_por_orgao": 83.4,
-  "mediana_entregas_por_orgao": 59
+  "media_entregas_por_orgao": 84.0,
+  "mediana_entregas_por_orgao": 58
 }
