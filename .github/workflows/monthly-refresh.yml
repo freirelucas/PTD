@@ -19,6 +19,10 @@ concurrency:
 
 jobs:
   refresh:
+    # Só no repositório canônico. Forks herdam o cron e, sem esta trava,
+    # baixam todos os PDFs e abrem branch de refresh no fork todo mês.
+    # No evento schedule o payload não traz `repository`; o dono basta.
+    if: ${{ github.repository_owner == 'freirelucas' && !github.event.repository.fork }}
     runs-on: ubuntu-latest
     # Pipeline completo ~10-20 min (REQUEST_DELAY=2s, ~130 PDFs) + pip + builders.
     timeout-minutes: 45

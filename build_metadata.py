@@ -96,8 +96,8 @@ ORGANS_FIELDS = [
     f("grupo", "string", "Grupo", "Grupo de órgãos que compartilham um mesmo PTD, se houver."),
     f("url_diretivo", "string", "URL do documento diretivo", "URL do PDF diretivo no portal SGD.", fmt="uri"),
     f("url_entregas", "string", "URL do anexo de entregas", "URL do PDF de entregas no portal SGD.", fmt="uri"),
-    f("pdf_path_diretivo", "string", "Caminho local (diretivo)", "Caminho do PDF diretivo baixado."),
-    f("pdf_path_entregas", "string", "Caminho local (entregas)", "Caminho do PDF de entregas baixado."),
+    f("pdf_path_diretivo", "string", "Caminho local (diretivo)", "Caminho do PDF diretivo baixado, relativo ao diretório de saída do pipeline (ex.: pdfs/diretivo/AEB_diretivo.pdf)."),
+    f("pdf_path_entregas", "string", "Caminho local (entregas)", "Caminho do PDF de entregas baixado, relativo ao diretório de saída do pipeline (ex.: pdfs/entregas/AEB_entregas.pdf)."),
 ]
 
 RISKS_FIELDS = [

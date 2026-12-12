@@ -100,6 +100,13 @@ else:
 # ---- 3. Órgãos: CSV ----
 if all_organs:
     df_org = pd.DataFrame([asdict(o) for o in all_organs])
+    # Caminho relativo a BASE_DIR (ex.: pdfs/entregas/ABIN_entregas.pdf):
+    # o absoluto embute a máquina que rodou (/home/runner/work/<repo>/...,
+    # /content/drive/...) e faz o CSV publicado mudar conforme o ambiente.
+    for _col in ("pdf_path_diretivo", "pdf_path_entregas"):
+        df_org[_col] = df_org[_col].map(
+            lambda p: os.path.relpath(p, BASE_DIR).replace(os.sep, "/")
+            if isinstance(p, str) and p and os.path.isabs(p) else p)
 
     csv_path = os.path.join(DIRS["output"], "organs.csv")
     df_org.to_csv(csv_path, index=False, encoding="utf-8-sig")

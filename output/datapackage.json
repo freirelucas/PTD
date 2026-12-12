@@ -99,19 +99,19 @@
             "name": "pdf_path_diretivo",
             "type": "string",
             "title": "Caminho local (diretivo)",
-            "description": "Caminho do PDF diretivo baixado."
+            "description": "Caminho do PDF diretivo baixado, relativo ao diretório de saída do pipeline (ex.: pdfs/diretivo/AEB_diretivo.pdf)."
           },
           {
             "name": "pdf_path_entregas",
             "type": "string",
             "title": "Caminho local (entregas)",
-            "description": "Caminho do PDF de entregas baixado."
+            "description": "Caminho do PDF de entregas baixado, relativo ao diretório de saída do pipeline (ex.: pdfs/entregas/AEB_entregas.pdf)."
           }
         ],
         "primaryKey": "sigla"
       },
-      "bytes": 46370,
-      "hash": "sha256:6b640e366f35409f1cd072ab25fb7c9454df25bc539decc5e1920e0a3807952d"
+      "bytes": 42860,
+      "hash": "sha256:11c7c1b8e61fb83ea5f7fd8aa6b88955c56e66b2d1a60291c730ac0cba55bd33"
     },
     {
       "name": "risks",
