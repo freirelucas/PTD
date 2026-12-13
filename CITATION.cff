@@ -37,13 +37,11 @@ keywords:
   - administração pública federal
   - Brasil
 license: CC-BY-4.0
-version: "0.1.0-preview"
-date-released: "2026-05-12"
-# Após criar release v1.0 no GitHub e conectar repo ao Zenodo:
-# 1) Substituir version pela tag (ex: "1.0.0")
-# 2) Adicionar:
-#    doi: "10.5281/zenodo.XXXXXXX"
-# 3) Atualizar date-released
+version: "1.0.0"
+date-released: "2026-12-13"
+# Ao criar a release v1.0.0 no GitHub com o repositório conectado ao Zenodo:
+# 1) Adicionar doi: "10.5281/zenodo.XXXXXXX" (atribuído pelo Zenodo)
+# 2) Ajustar date-released para a data da release, se diferente
 preferred-citation:
   type: generic
   authors:

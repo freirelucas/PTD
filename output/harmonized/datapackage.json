@@ -2,8 +2,8 @@
   "name": "ptd-corpus-harmonizado",
   "title": "PTD — Corpus dos Planos de Transformação Digital — visão harmonizada",
   "description": "Visão harmonizada do corpus PTD: as colunas *_normalizado contêm apenas valores canônicos (ou vazio). Valores crus preservados em *_original; alterações em harmonization_report.json.",
-  "version": "0.1.0-preview",
-  "created": "2026-05-12T00:00:00Z",
+  "version": "1.0.0",
+  "created": "2026-12-13T00:00:00Z",
   "homepage": "https://freirelucas.github.io/PTD",
   "licenses": [
     {

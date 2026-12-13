@@ -1434,7 +1434,7 @@
     "cosine_ref": 0.9493,
     "novelty": 0.0194,
     "n_tokens": 413,
-    "ref": "MINC",
+    "ref": "ANTT",
     "local_terms": [
      "sei",
      "processo",
@@ -1523,7 +1523,7 @@
     "cosine_ref": 1.0,
     "novelty": 0.0,
     "n_tokens": 402,
-    "ref": "MINC",
+    "ref": "ANTT",
     "local_terms": [],
     "cosine_tpl": 1.0,
     "cosine_emb": 0.9934
@@ -1625,7 +1625,7 @@
     "cosine_ref": 0.9479,
     "novelty": 0.0,
     "n_tokens": 285,
-    "ref": "MINC",
+    "ref": "ANTT",
     "local_terms": [],
     "cosine_tpl": 0.9479,
     "cosine_emb": 0.8404
@@ -1709,7 +1709,7 @@
     "cosine_ref": 0.9381,
     "novelty": 0.0075,
     "n_tokens": 402,
-    "ref": "MINC",
+    "ref": "ANTT",
     "local_terms": [
      "programa"
     ],
@@ -2200,7 +2200,7 @@
     "cosine_ref": 1.0,
     "novelty": 0.0,
     "n_tokens": 402,
-    "ref": "MINC",
+    "ref": "ANTT",
     "local_terms": [],
     "cosine_tpl": 1.0,
     "cosine_emb": 1.0
@@ -2279,7 +2279,7 @@
     "cosine_ref": 1.0,
     "novelty": 0.0,
     "n_tokens": 402,
-    "ref": "MINC",
+    "ref": "ANTT",
     "local_terms": [],
     "cosine_tpl": 1.0,
     "cosine_emb": 0.9934
@@ -2728,7 +2728,7 @@
     "cosine_ref": 1.0,
     "novelty": 0.0,
     "n_tokens": 402,
-    "ref": "MINC",
+    "ref": "ANTT",
     "local_terms": [],
     "cosine_tpl": 1.0,
     "cosine_emb": 0.9934
@@ -3451,7 +3451,7 @@
     "cosine_ref": 0.5152,
     "novelty": 0.214,
     "n_tokens": 500,
-    "ref": "MINC",
+    "ref": "ANTT",
     "local_terms": [
      "nuvem",
      "mdhc",
@@ -3756,7 +3756,7 @@
     "cosine_ref": 0.8242,
     "novelty": 0.0507,
     "n_tokens": 434,
-    "ref": "MINC",
+    "ref": "ANTT",
     "local_terms": [
      "mf",
      "anexos",
@@ -3851,7 +3851,7 @@
     "cosine_ref": 0.9995,
     "novelty": 0.0,
     "n_tokens": 401,
-    "ref": "MINC",
+    "ref": "ANTT",
     "local_terms": [],
     "cosine_tpl": 0.9995,
     "cosine_emb": 0.9926
@@ -3946,9 +3946,8 @@
     "cosine_ref": 1.0,
     "novelty": 0.0,
     "n_tokens": 402,
-    "ref": "MINC",
+    "ref": "ANTT",
     "local_terms": [],
-    "is_ref": true,
     "cosine_tpl": 1.0,
     "cosine_emb": 0.9934
    },
@@ -4215,7 +4214,7 @@
     "cosine_ref": 0.9664,
     "novelty": 0.0,
     "n_tokens": 333,
-    "ref": "MINC",
+    "ref": "ANTT",
     "local_terms": [],
     "cosine_tpl": 0.9664,
     "cosine_emb": 0.9934
@@ -4474,7 +4473,7 @@
     "cosine_ref": 1.0,
     "novelty": 0.0,
     "n_tokens": 402,
-    "ref": "MINC",
+    "ref": "ANTT",
     "local_terms": [],
     "cosine_tpl": 1.0,
     "cosine_emb": 0.9934
@@ -4568,7 +4567,7 @@
     "cosine_ref": 0.9995,
     "novelty": 0.0,
     "n_tokens": 401,
-    "ref": "MINC",
+    "ref": "ANTT",
     "local_terms": [],
     "cosine_tpl": 0.9995,
     "cosine_emb": 0.9934
@@ -4761,7 +4760,7 @@
     "cosine_ref": 0.9995,
     "novelty": 0.0,
     "n_tokens": 401,
-    "ref": "MINC",
+    "ref": "ANTT",
     "local_terms": [],
     "cosine_tpl": 0.9995,
     "cosine_emb": 0.9934
@@ -5202,7 +5201,7 @@
     "cosine_ref": 0.4431,
     "novelty": 0.2162,
     "n_tokens": 148,
-    "ref": "MINC",
+    "ref": "ANTT",
     "local_terms": [
      "planejamento",
      "o3",
@@ -5312,7 +5311,7 @@
     "cosine_ref": 1.0,
     "novelty": 0.0,
     "n_tokens": 402,
-    "ref": "MINC",
+    "ref": "ANTT",
     "local_terms": [],
     "cosine_tpl": 1.0,
     "cosine_emb": 0.9934
@@ -5490,8 +5489,9 @@
     "cosine_ref": 1.0,
     "novelty": 0.0,
     "n_tokens": 402,
-    "ref": "MINC",
+    "ref": "ANTT",
     "local_terms": [],
+    "is_ref": true,
     "cosine_tpl": 1.0,
     "cosine_emb": 0.9934
    },
@@ -5566,7 +5566,7 @@
    "consenso_por_versao": {
     "2.1": "ANAC",
     "2.2": "ANAC",
-    "sem_versao": "MINC"
+    "sem_versao": "ANTT"
    },
    "medoide_global": "ANAC"
   },
@@ -46235,7 +46235,7 @@
   "eixos": {
    "template": "O Plano de Transformação Digital conterá, no mínimo, as ações de:\nserviços digitais e melhoria da qualidade;\nunificação de canais digitais;\ngovernança e gestão de dados; e\nsegurança e privacidade.\nCabe ao órgão propor, em seu PTD, a pactuação de entregas relacionadas a ações e serviços públicos digitais voltados aos usuários, que comporão, de forma detalhada o Anexo de Entregas, consignando as áreas responsáveis e as datas de previsão para o seu alcance.\nA seguir temos um referencial para os Eixos e uma respectiva lista de produtos relacionados.\nEixo 1 - Serviços Digitais e Melhoria da Qualidade\nAs entregas relacionadas a este eixo buscam:\nA ampliação do acesso a serviços públicos, oferecendo às pessoas opções de acesso digital aos serviços demandados por elas;\nA promoção da transformação digital de modo a aumentar a qualidade dos serviços públicos e a satisfação das pessoas, por meio da simplificação, facilidade e acessibilidade, aprimorando a experiência dos usuários de serviços públicos em canais digitais.\nProduto(s) relacionado(s) a este eixo:\nRevisão da descrição dos serviços\nDisponibilização em Acesso Digital\nEvolução do Serviço Digital\nIntegração à ferramenta de avaliação da satisfação dos usuários\nRealização de Autodiagnóstico de Qualidade\nImplementação das recomendações do Autodiagnóstico de Qualidade\nImplantação da Experiência LabQ\nImplementação do VLIBRAS\nEixo 2 - Unificação de Canais Digitais\nAs entregas relacionadas a este eixo buscam:\nCriar uma experiência única de navegação pelos canais digitais de governo, promovendo uma jornada agradável, simples, ágil, acessível, coerente e consistente para o usuário;\nPossibilitar que qualquer brasileiro possa acessar serviços digitais por meio da identificação digital única;\nSimplificar os pagamentos de valores devidos à Administração Pública em decorrência da prestação de serviços específicos.\nProduto(s) relacionado(s) a este eixo:\nImplementação da autenticação única para acesso aos serviços públicos;\nImplementação do Design System GOV.BR\nIntegração à plataforma oficial de pagamento do Governo Federal\nMigração de portais e APPs móveis institucionais para as plataformas centralizadas GOV.BR\nEixo 3 – Governança e Gestão de Dados\nAs entregas relacionadas a este eixo buscam:\nFomento da governança e da integração de dados nos Órgãos e Entidades da Administração Pública Federal, possibilitando os serviços proativos;\nAmpliação da análise de dados na gestão de políticas públicas, facilitando a descoberta de dados e promovendo o reuso para a melhoria dos serviços públicos;\nEmpoderamento do cidadão na gestão de seus dados.\nProduto(s) relacionado(s) a este eixo:\nDisponibilização de Base de Dados\nIntegração entre sistemas\nIntegração às bases de dados disponível no Conecta: https://www.gov.br/conecta/catalogo/\nEixo 4 – Segurança e Privacidade\nAs entregas relacionadas a este eixo buscam:\nGarantia de um governo digital seguro, aumentando a confiança nos serviços públicos;\nAmpliação das ações de educação nas temáticas de privacidade e segurança da informação, promovendo uma maior conscientização institucional;\nConsolidação da atuação do CISC gov.br no âmbito do SISP, fortalecendo a governança e a cooperação entre os órgãos para uma abordagem unificada e robusta de proteção de dados;\nAumento do número de publicações que apoiam a implementação do Framework de Privacidade e Segurança da Informação, oferecendo diretrizes claras e práticas;\nVisibilidade à alta administração sobre mecanismos de liderança, estratégia e controles, visando maximizar as ações do Plano de Proteção e Segurança da Informação (PPSI) e garantir alinhamento com as melhores práticas de segurança cibernética.\nProduto(s) relacionado(s) a este eixo:\nImplementações relacionadas ao Plano de Proteção e Segurança da Informação (PPSI)\nProjetos Especiais (facultativo)\nOs Projetos Especiais buscam impulsionar a inovação e a eficácia dos serviços públicos, transformando a maneira como o governo opera e interage com os cidadãos. Esses projetos visam criar soluções governamentais mais eficientes e responsivas às necessidades da população, promovendo uma cultura de inovação contínua dentro do setor público.\nEnglobam iniciativas de amplo espectro, visando resolver, com apoio da transformação digital, problemas complexos que afetam ao seu público-alvo, melhorando a qualidade de vida dos cidadãos e aumentando a transparência e a eficiência governamental, inclusive com aplicação de tecnologias emergentes.\nTais iniciativas podem ser desenvolvidas de forma autônoma ou com o apoio de programas, como o Startup Gov.br.",
    "consenso:ANAC": "O Plano de Transformação Digital conterá, no mínimo, as ações de:\na) serviços digitais e melhoria da qualidade;\nb) unificação de canais digitais;\nc) governança e gestão de dados; e\nd) segurança e privacidade.\nCabe ao órgão propor, em seu PTD, a pactuação de entregas relacionadas a ações e\nserviços públicos digitais voltados aos usuários, que comporão, de forma detalhada o Anexo de\nEntregas, consignando as áreas responsáveis e as datas de previsão para o seu alcance.\nA seguir temos um referencial para os Eixos e uma respectiva lista de produtos\nrelacionados.\nEixo 1 - Serviços Digitais e Melhoria da Qualidade\nAs entregas relacionadas a este eixo buscam:\n• A ampliação do acesso a serviços públicos, oferecendo às pessoas opções de acesso\ndigital aos serviços demandados por elas;\n• A promoção da transformação digital de modo a aumentar a qualidade dos serviços\npúblicos e a satisfação das pessoas, por meio da simplificação, facilidade e\nacessibilidade, aprimorando a experiência dos usuários de serviços públicos em canais\ndigitais.\nProduto(s) relacionado(s) a este eixo:\nRevisão da descrição dos serviços\nDisponibilização em Acesso Digital\nEvolução do Serviço Digital\nIntegração à ferramenta de avaliação da satisfação dos usuários\nRealização de Autodiagnóstico de Qualidade\nImplementação das recomendações do Autodiagnóstico de Qualidade\nImplantação da Experiência LabQ\nImplementação do VLIBRAS\nEixo 2 - Unificação de Canais Digitais\nAs entregas relacionadas a este eixo buscam:\n• Criar uma experiência única de navegação pelos canais digitais de governo,\npromovendo uma jornada agradável, simples, ágil, acessível, coerente e consistente\npara o usuário;\n• Possibilitar que qualquer brasileiro possa acessar serviços digitais por meio da\nidentificação digital única;\n• Simplificar os pagamentos de valores devidos à Administração Pública em decorrência\nda prestação de serviços específicos.\nProduto(s) relacionado(s) a este eixo:\nImplementação da autenticação única para acesso aos serviços públicos;\nImplementação do Design System GOV.BR\nIntegração à plataforma oficial de pagamento do Governo Federal\nMigração de portais e APPs móveis institucionais para as plataformas centralizadas\nGOV.BR\nEixo 3 – Governança e Gestão de Dados\nAs entregas relacionadas a este eixo buscam:\n• Fomento da governança e da integração de dados nos Órgãos e Entidades da\nAdministração Pública Federal, possibilitando os serviços proativos;\n• Ampliação da análise de dados na gestão de políticas públicas, facilitando a\ndescoberta de dados e promovendo o reuso para a melhoria dos serviços públicos;\n• Empoderamento do cidadão na gestão de seus dados.\nProduto(s) relacionado(s) a este eixo:\nDisponibilização de Base de Dados\nIntegração entre sistemas\nIntegração às bases de dados disponível no Conecta:\nhttps://www.gov.br/conecta/catalogo/\nEixo 4 – Segurança e Privacidade\nAs entregas relacionadas a este eixo buscam:\n• Garantia de um governo digital seguro, aumentando a confiança nos serviços públicos;\n• Ampliação das ações de educação nas temáticas de privacidade e segurança da\ninformação, promovendo uma maior conscientização institucional;\n• Consolidação da atuação do CISC gov.br no âmbito do SISP, fortalecendo a\ngovernança e a cooperação entre os órgãos para uma abordagem unificada e robusta\nde proteção de dados;\n• Aumento do número de publicações que apoiam a implementação do Framework de\nPrivacidade e Segurança da Informação, oferecendo diretrizes claras e práticas;\n• Visibilidade à alta administração sobre mecanismos de liderança, estratégia e\ncontroles, visando maximizar as ações do Plano de Proteção e Segurança da\nInformação (PPSI) e garantir alinhamento com as melhores práticas de segurança\ncibernética.\nProduto(s) relacionado(s) a este eixo:\nImplementações relacionadas ao Plano de Proteção e Segurança da Informação\n(PPSI).\nProjetos Especiais (facultativo)\nOs Projetos Especiais buscam impulsionar a inovação e a eficácia dos serviços públicos,\ntransformando a maneira como o governo opera e interage com os cidadãos. Esses projetos\nvisam criar soluções governamentais mais eficientes e responsivas às necessidades da\npopulação, promovendo uma cultura de inovação contínua dentro do setor público.\nEnglobam iniciativas de amplo espectro, visando resolver, com apoio da transformação\ndigital, problemas complexos que afetam ao seu público-alvo, melhorando a qualidade de vida dos\ncidadãos e aumentando a transparência e a eficiência governamental, inclusive com aplicação de\ntecnologias emergentes.\nTais iniciativas podem ser desenvolvidas de forma autônoma ou com o apoio de\nprogramas, como o Startup Gov.br.",
-   "consenso:MINC": "O Plano de Transformação Digital conterá, no mínimo, as ações de:\na) serviços digitais e melhoria da qualidade;\nb) unificação de canais digitais;\nc) governança e gestão de dados; e\nd) segurança e privacidade.\nCabe ao órgão propor, em seu PTD, a pactuação de entregas relacionadas a ações e\nserviços públicos digitais voltados aos usuários, que comporão, de forma detalhada o Anexo de\nEntregas, consignando as áreas responsáveis e as datas de previsão para o seu alcance.\nA seguir temos um referencial para os Eixos e uma respectiva lista de produtos relacionados.\nEixo 1 - Serviços Digitais e Melhoria da Qualidade\nAs entregas relacionadas a este eixo buscam:\n• A ampliação do acesso a serviços públicos, oferecendo às pessoas opções de\nacesso digital aos serviços demandados por elas;\n• A promoção da transformação digital de modo a aumentar a qualidade dos\nserviços públicos e a satisfação das pessoas, por meio da simplificação,\nfacilidade e acessibilidade, aprimorando a experiência dos usuários de serviços\npúblicos em canais digitais.\nProduto(s) relacionado(s) a este eixo:\nRevisão da descrição dos serviços\nDisponibilização em Acesso Digital\nEvolução do Serviço Digital\nIntegração à ferramenta de avaliação da satisfação dos usuários\nRealização de Autodiagnóstico de Qualidade\nImplementação das recomendações do Autodiagnóstico de Qualidade\nImplantação da Experiência LabQ\nImplementação do VLIBRAS\nEixo 2 - Unificação de Canais Digitais\nAs entregas relacionadas a este eixo buscam:\n• Criar uma experiência única de navegação pelos canais digitais de governo,\npromovendo uma jornada agradável, simples, ágil, acessível, coerente e\nconsistente para o usuário;\n• Possibilitar que qualquer brasileiro possa acessar serviços digitais por meio da\nidentificação digital única;\n• Simplificar os pagamentos de valores devidos à Administração Pública em\ndecorrência da prestação de serviços específicos.\nProduto(s) relacionado(s) a este eixo:\nImplementação da autenticação única para acesso aos serviços públicos;\nImplementação do Design System GOV.BR\nIntegração à plataforma oficial de pagamento do Governo Federal\nMigração de portais e APPs móveis institucionais para as plataformas\ncentralizadas GOV.BR\nEixo 3 – Governança e Gestão de Dados\nAs entregas relacionadas a este eixo buscam:\n• Fomento da governança e da integração de dados nos Órgãos e Entidades da\nAdministração Pública Federal, possibilitando os serviços proativos;\n• Ampliação da análise de dados na gestão de políticas públicas, facilitando a\ndescoberta de dados e promovendo o reuso para a melhoria dos serviços\npúblicos;\n• Empoderamento do cidadão na gestão de seus dados.\nProduto(s) relacionado(s) a este eixo:\nDisponibilização de Base de Dados\nIntegração entre sistemas\nIntegração às bases de dados disponível no Conecta:\nhttps://www.gov.br/conecta/catalogo/\nEixo 4 – Segurança e Privacidade\nAs entregas relacionadas a este eixo buscam:\n• Garantia de um governo digital seguro, aumentando a confiança nos serviços\npúblicos;\n• Ampliação das ações de educação nas temáticas de privacidade e segurança da\ninformação, promovendo uma maior conscientização institucional;\n• Consolidação da atuação do CISC gov.br no âmbito do SISP, fortalecendo a\ngovernança e a cooperação entre os órgãos para uma abordagem unificada e\nrobusta de proteção de dados;\n• Aumento do número de publicações que apoiam a implementação do Framework\nde Privacidade e Segurança da Informação, oferecendo diretrizes claras e\npráticas;\n• Visibilidade à alta administração sobre mecanismos de liderança, estratégia e\ncontroles, visando maximizar as ações do Plano de Proteção e Segurança da\nInformação (PPSI) e garantir alinhamento com as melhores práticas de\nsegurança cibernética.\nProduto(s) relacionado(s) a este eixo:\nImplementações relacionadas ao Plano de Proteção e Segurança da\nInformação (PPSI)\nProjetos Especiais (facultativo)\nOs Projetos Especiais buscam impulsionar a inovação e a eficácia dos serviços públicos,\ntransformando a maneira como o governo opera e interage com os cidadãos. Esses projetos visam\ncriar soluções governamentais mais eficientes e responsivas às necessidades da população,\npromovendo uma cultura de inovação contínua dentro do setor público.\nEnglobam iniciativas de amplo espectro, visando resolver, com apoio da transformação\ndigital, problemas complexos que afetam ao seu público-alvo, melhorando a qualidade de vida dos\ncidadãos e aumentando a transparência e a eficiência governamental, inclusive com aplicação de\ntecnologias emergentes.\nTais iniciativas podem ser desenvolvidas de forma autônoma ou com o apoio de programas,\ncomo o Startup Gov.br."
+   "consenso:ANTT": "O Plano de Transformação Digital conterá, no mínimo, as ações de:\na) serviços digitais e melhoria da qualidade;\nb) unificação de canais digitais;\nc) governança e gestão de dados; e\nd) segurança e privacidade.\nCabe ao órgão propor, em seu PTD, a pactuação de entregas relacionadas a ações e\nserviços públicos digitais voltados aos usuários, que comporão, de forma detalhada o Anexo de\nEntregas, consignando as áreas responsáveis e as datas de previsão para o seu alcance.\nA seguir temos um referencial para os Eixos e uma respectiva lista de produtos\nrelacionados.\nEixo 1 - Serviços Digitais e Melhoria da Qualidade\nAs entregas relacionadas a este eixo buscam:\n• A ampliação do acesso a serviços públicos, oferecendo às pessoas opções de acesso\ndigital aos serviços demandados por elas;\n• A promoção da transformação digital de modo a aumentar a qualidade dos serviços\npúblicos e a satisfação das pessoas, por meio da simplificação, facilidade e\nacessibilidade, aprimorando a experiência dos usuários de serviços públicos em canais\ndigitais.\nProduto(s) relacionado(s) a este eixo:\nRevisão da descrição dos serviços\nDisponibilização em Acesso Digital\nEvolução do Serviço Digital\nIntegração à ferramenta de avaliação da satisfação dos usuários\nRealização de Autodiagnóstico de Qualidade\nImplementação das recomendações do Autodiagnóstico de Qualidade\nImplantação da Experiência LabQ\nImplementação do VLIBRAS\nEixo 2 - Unificação de Canais Digitais\nAs entregas relacionadas a este eixo buscam:\n• Criar uma experiência única de navegação pelos canais digitais de governo,\npromovendo uma jornada agradável, simples, ágil, acessível, coerente e consistente\npara o usuário;\n• Possibilitar que qualquer brasileiro possa acessar serviços digitais por meio da\nidentificação digital única;\n• Simplificar os pagamentos de valores devidos à Administração Pública em decorrência\nda prestação de serviços específicos.\nProduto(s) relacionado(s) a este eixo:\nImplementação da autenticação única para acesso aos serviços públicos;\nImplementação do Design System GOV.BR\nIntegração à plataforma oficial de pagamento do Governo Federal\nMigração de portais e APPs móveis institucionais para as plataformas centralizadas\nGOV.BR\nEixo 3 – Governança e Gestão de Dados\nAs entregas relacionadas a este eixo buscam:\n• Fomento da governança e da integração de dados nos Órgãos e Entidades da\nAdministração Pública Federal, possibilitando os serviços proativos;\n• Ampliação da análise de dados na gestão de políticas públicas, facilitando a\ndescoberta de dados e promovendo o reuso para a melhoria dos serviços públicos;\n• Empoderamento do cidadão na gestão de seus dados.\nProduto(s) relacionado(s) a este eixo:\nDisponibilização de Base de Dados\nIntegração entre sistemas\nIntegração às bases de dados disponível no Conecta:\nhttps://www.gov.br/conecta/catalogo/\nEixo 4 – Segurança e Privacidade\nAs entregas relacionadas a este eixo buscam:\n• Garantia de um governo digital seguro, aumentando a confiança nos serviços públicos;\n• Ampliação das ações de educação nas temáticas de privacidade e segurança da\ninformação, promovendo uma maior conscientização institucional;\n• Consolidação da atuação do CISC gov.br no âmbito do SISP, fortalecendo a\ngovernança e a cooperação entre os órgãos para uma abordagem unificada e robusta\nde proteção de dados;\n• Aumento do número de publicações que apoiam a implementação do Framework de\nPrivacidade e Segurança da Informação, oferecendo diretrizes claras e práticas;\n• Visibilidade à alta administração sobre mecanismos de liderança, estratégia e\ncontroles, visando maximizar as ações do Plano de Proteção e Segurança da\nInformação (PPSI) e garantir alinhamento com as melhores práticas de segurança\ncibernética.\nProduto(s) relacionado(s) a este eixo:\nImplementações relacionadas ao Plano de Proteção e Segurança da Informação\n(PPSI)\nProjetos Especiais (facultativo)\nOs Projetos Especiais buscam impulsionar a inovação e a eficácia dos serviços públicos,\ntransformando a maneira como o governo opera e interage com os cidadãos. Esses projetos\nvisam criar soluções governamentais mais eficientes e responsivas às necessidades da\npopulação, promovendo uma cultura de inovação contínua dentro do setor público.\nEnglobam iniciativas de amplo espectro, visando resolver, com apoio da transformação\ndigital, problemas complexos que afetam ao seu público-alvo, melhorando a qualidade de vida dos\ncidadãos e aumentando a transparência e a eficiência governamental, inclusive com aplicação de\ntecnologias emergentes.\nTais iniciativas podem ser desenvolvidas de forma autônoma ou com o apoio de\nprogramas, como o Startup Gov.br"
   },
   "acompanhamento": {
    "template": "O Plano de Transformação Digital incluirá sua estratégia de acompanhamento com a realização de Pontos de Controle bimestrais entre Líder(es) do Plano de Transformação Digital do órgão e Gerente de Relacionamento da SGD/MGI e pontos focais das vinculadas (quando houver).\nA periodicidade das reuniões de acompanhamento pode sofrer ajustes conforme andamento e cronograma do Plano de Transformação Digital.",
@@ -46287,7 +46287,7 @@
  },
  "provenance": {
   "gerado_por": "build_text_analysis.py",
-  "fonte_blocos": "spike_s1/data/ (snapshot 2026-07-09)",
+  "fonte_blocos": "spike_s1/data/ (ptd_output/pdfs/diretivo (pipeline run 2026-07-10))",
   "embeddings": true
  }
 }

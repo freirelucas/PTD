@@ -388,7 +388,9 @@ def build_schema_org(citation, manifest):
                     for a in _authors(citation)],
         "publisher": {"@type": "Organization",
                       "name": "Instituto de Pesquisa Econômica Aplicada (Ipea)"},
-        "creativeWorkStatus": "Versão preliminar",
+        "creativeWorkStatus": ("Versão preliminar"
+                               if "preview" in str(citation.get("version", ""))
+                               else "Publicado"),
         "about": [{"@type": "Thing", "name": label, "@id": uri}
                   for uri, label in VCGE_THEMES],
         "isBasedOn": PORTAL_SGD,

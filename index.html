@@ -257,8 +257,8 @@ tr.freq-row:hover td{background:var(--light)}
   "description": "Pipeline de extração automatizada e corpus dos Planos de Transformação Digital (PTDs) instituídos pelo Decreto 12.198/2024 e pela Estratégia Federal de Governo Digital (EFGD) 2024-2027. Coleta os PTDs publicados no portal SGD/MGI (gov.br), extrai tabelas de entregas pactuadas e tabelas diretivas de gestão de riscos via PyMuPDF, padroniza vocabulário contra escalas e produtos canônicos definidos pela SGD, e disponibiliza os dados estruturados (CSV, JSON) e visualizações interativas para 95 órgãos signatários, ~5.2k entregas e ~700 riscos mapeados.",
   "url": "https://freirelucas.github.io/PTD",
   "sameAs": "https://github.com/freirelucas/PTD",
-  "version": "0.1.0-preview",
-  "datePublished": "2026-05-12",
+  "version": "1.0.0",
+  "datePublished": "2026-12-13",
   "inLanguage": "pt-BR",
   "isAccessibleForFree": true,
   "license": "https://creativecommons.org/licenses/by/4.0/",
@@ -306,7 +306,7 @@ tr.freq-row:hover td{background:var(--light)}
     "@type": "Organization",
     "name": "Instituto de Pesquisa Econômica Aplicada (Ipea)"
   },
-  "creativeWorkStatus": "Versão preliminar",
+  "creativeWorkStatus": "Publicado",
   "about": [
     {
       "@type": "Thing",
@@ -400,8 +400,8 @@ tr.freq-row:hover td{background:var(--light)}
 <body>
 
 <div class="preview-banner">
-  <span class="tag">Versão preliminar</span>
-  <span><strong>Documento preparatório.</strong> Dados extraídos automaticamente dos PTDs vigentes no portal SGD/MGI; <strong>~38 entries têm bugs de extração tabular conhecidos</strong> (DNOCS, MMULHERES, CADE) e <strong><span data-scanned-count>10</span> diretivos escaneados sem OCR</strong> não tiveram tabela de risco extraída (<span data-scanned-list>AGU, ANVISA, FBN, FCP, FUNAI, INCRA, ITI, MAPA, MCOM, PREVIC</span>). Não publicar ou citar sem consentimento dos autores.</span>
+  <span class="tag">Versão 1.0</span>
+  <span><strong>Corpus de dados abertos.</strong> Dados extraídos automaticamente dos PTDs vigentes no portal SGD/MGI, coleta de <strong data-stat="data_execucao_br">—</strong>. Limitações conhecidas (PDFs escaneados sem OCR, resíduo de canonização) estão descritas na <a href="https://github.com/freirelucas/PTD/blob/main/NOTA_TECNICA.md#6-limitações-declaradas" target="_blank">Nota Técnica, seção 6</a>.</span>
   <span style="margin-left:auto;white-space:nowrap"><a href="https://github.com/freirelucas/PTD/issues/new?title=Erro%20de%20extra%C3%A7%C3%A3o&body=%C3%93rg%C3%A3o%3A%20%0AField%3A%20%0AValor%20observado%3A%20%0AValor%20esperado%3A%20" target="_blank">Reportar erro &rarr;</a></span>
 </div>
 
@@ -862,12 +862,12 @@ tr.freq-row:hover td{background:var(--light)}
       <li><strong><span data-scanned-count>10</span> órgãos com diretivo escaneado</strong> (<span data-scanned-list>AGU, ANVISA, FBN, FCP, FUNAI, INCRA, ITI, MAPA, MCOM, PREVIC</span>) não tiveram a tabela de risco extraída. Requer OCR — viável com Docling no Colab mas não executado na versão atual do corpus.</li>
       <li><strong>Tabelas com formatação irregular</strong>: alguns PDFs (especialmente MMULHERES, com 86+ linhas) podem ter perdas parciais em tabelas muito longas que cruzam 3+ páginas.</li>
       <li><strong>Classificação autodeclarada de riscos</strong>: probabilidade e impacto são definidos pelo próprio órgão, sem validação externa. Possíveis vieses de sub ou superestimação.</li>
-      <li><strong>Snapshot temporal</strong>: o corpus reflete os PTDs vigentes na data de coleta (abril/2026). Repactuações subsequentes não são capturadas automaticamente.</li>
+      <li><strong>Snapshot temporal</strong>: o corpus reflete os PTDs vigentes na data de coleta (<span data-stat="data_execucao_br">—</span>). Repactuações subsequentes não são capturadas automaticamente.</li>
     </ul>
 
     <h3>8. Citação Sugerida</h3>
     <blockquote style="border-left:4px solid var(--primary);margin:12px 0;padding:16px 20px;background:var(--light);border-radius:0 var(--radius) var(--radius) 0;font-size:.88rem;line-height:1.7">
-      DIREITO, Denise; SILVA, Lucas; QUEIROZ, Sérgio. <em>Corpus dos Planos de Transformação Digital: extração, padronização e análise dos PTDs de <span data-stat="orgaos_total">91</span> órgãos federais brasileiros</em>. Brasília: Ipea, 2026. (Nota Técnica). Disponível em: <a href="https://github.com/freirelucas/PTD" target="_blank">https://github.com/freirelucas/PTD</a>.
+      DIREITO, Denise; SILVA, Lucas; QUEIROZ, Sérgio. <strong>Corpus dos Planos de Transformação Digital</strong>: extração, padronização e análise dos PTDs de <span data-stat="orgaos_total">91</span> órgãos federais brasileiros. Brasília: Ipea, 2026. (Nota Técnica). Disponível em: <a href="https://github.com/freirelucas/PTD" target="_blank">https://github.com/freirelucas/PTD</a>.
     </blockquote>
   </div>
 </div>
@@ -2438,6 +2438,10 @@ function showSection(id) {
 }
 
 function populateDataStats(){
+  // Data da coleta em dd/mm/aaaa (derivada; nunca hardcoded no HTML).
+  if(PTD_STATS && /^\d{4}-\d{2}-\d{2}$/.test(PTD_STATS.data_execucao||'')){
+    PTD_STATS.data_execucao_br=PTD_STATS.data_execucao.split('-').reverse().join('/');
+  }
   document.querySelectorAll('[data-stat]').forEach(el=>{
     const key=el.getAttribute('data-stat');
     if(PTD_STATS && PTD_STATS[key]!==undefined && PTD_STATS[key]!==null){

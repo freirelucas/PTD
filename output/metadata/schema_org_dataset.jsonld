@@ -5,8 +5,8 @@
   "description": "Pipeline de extração automatizada e corpus dos Planos de Transformação Digital (PTDs) instituídos pelo Decreto 12.198/2024 e pela Estratégia Federal de Governo Digital (EFGD) 2024-2027. Coleta os PTDs publicados no portal SGD/MGI (gov.br), extrai tabelas de entregas pactuadas e tabelas diretivas de gestão de riscos via PyMuPDF, padroniza vocabulário contra escalas e produtos canônicos definidos pela SGD, e disponibiliza os dados estruturados (CSV, JSON) e visualizações interativas para 95 órgãos signatários, ~5.2k entregas e ~700 riscos mapeados.",
   "url": "https://freirelucas.github.io/PTD",
   "sameAs": "https://github.com/freirelucas/PTD",
-  "version": "0.1.0-preview",
-  "datePublished": "2026-05-12",
+  "version": "1.0.0",
+  "datePublished": "2026-12-13",
   "inLanguage": "pt-BR",
   "isAccessibleForFree": true,
   "license": "https://creativecommons.org/licenses/by/4.0/",
@@ -54,7 +54,7 @@
     "@type": "Organization",
     "name": "Instituto de Pesquisa Econômica Aplicada (Ipea)"
   },
-  "creativeWorkStatus": "Versão preliminar",
+  "creativeWorkStatus": "Publicado",
   "about": [
     {
       "@type": "Thing",

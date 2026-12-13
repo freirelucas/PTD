@@ -69,7 +69,7 @@ executam exatamente o mesmo pipeline:
 |---|---|
 | **Colab** (badge acima) | Auditoria e reprodução por qualquer pessoa, no navegador, sem instalar nada |
 | **`run_pipeline.py`** | Mesma execução, headless, na sua máquina |
-| **CI mensal** (`monthly-refresh.yml`) | Mesma execução, agendada, com PR para revisão humana |
+| **CI sob demanda** (`monthly-refresh.yml`) | Mesma execução num runner do GitHub, por disparo manual, com PR para revisão humana |
 
 ### Google Colab
 
@@ -83,13 +83,17 @@ consistência do notebook, checksums do `validation_report.json`, derivados em
 dia), então um refresh parcial ou inconsistente é bloqueado antes de chegar ao
 site.
 
-**Via canônica — CI mensal.** O workflow
-[`monthly-refresh.yml`](.github/workflows/monthly-refresh.yml) roda o pipeline
-completo todo dia 2 do mês (06:17 UTC) num runner do GitHub, via
-`run_pipeline.py --sync`, e abre o PR `data-refresh/YYYY-MM` com `output/` +
-`index.html` — apenas se os CSVs sem timestamp mudaram de fato. Para um
-refresh fora do calendário: aba Actions → *monthly data refresh* → Run
-workflow. Não há passo manual.
+**Coleta automática desligada (dez/2026).** O corpus publicado é um
+snapshot fixo; o agendamento mensal foi removido. O workflow
+[`monthly-refresh.yml`](.github/workflows/monthly-refresh.yml) continua
+disponível **só por disparo manual** (aba Actions → *monthly data refresh* →
+Run workflow): roda `run_pipeline.py --sync` num runner do GitHub e abre o PR
+`data-refresh/YYYY-MM` com `output/` + `index.html` — apenas se os CSVs sem
+timestamp mudaram de fato. As branches `data-refresh/*` são preservadas como
+histórico de coletas. O workflow não roda em forks.
+
+- Para o PR ser aberto, a opção *Allow GitHub Actions to create and approve
+  pull requests* (Settings → Actions → General) precisa estar ligada.
 
 - Configure o secret `DATA_REFRESH_PAT` (fine-grained PAT com Contents +
   Pull requests RW) para os checks rodarem automaticamente no PR; o
@@ -132,7 +136,7 @@ pip install -r requirements.txt
 jupyter notebook ptd_scraper.ipynb
 ```
 
-Para rodar o pipeline inteiro sem Jupyter (headless, mesmo fluxo do workflow mensal):
+Para rodar o pipeline inteiro sem Jupyter (headless, mesmo fluxo do workflow de refresh):
 
 ```bash
 python run_pipeline.py          # executa as células em sequência; gate de qualidade no fim

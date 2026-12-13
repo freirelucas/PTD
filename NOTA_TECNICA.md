@@ -1,8 +1,7 @@
 # Nota Técnica — Corpus dos Planos de Transformação Digital
 
-> **Versão**: 0.1.0-preview (maio/2026)
-> **Status**: Versão preliminar. Conteúdo de domínio marcado `TODO:` ainda a preencher pelos autores.
-> **Como citar**: ver [`CITATION.cff`](CITATION.cff)
+> **Versão**: 1.0.0 (dezembro/2026)
+> **Como citar**: ver seção 9 e [`CITATION.cff`](CITATION.cff)
 
 ---
 
@@ -112,7 +111,7 @@ Cardinalidade do bucket de método é **fixa em 5** — não cresce com adição
 
 Para entregas, se o produto canonizado existe em `PRODUTO_TO_EIXO` (mapa produto→eixo definido pela SGD), o eixo é **forçado** ao canônico desse produto, mesmo que a coluna eixo original diferisse. No snapshot 2026-05, 2.209 entregas (48,3%) carregam esse flag (needs_review total: 58,6%) — o flag indica "eixo ajustado por cross-validation", não "entrega errada". Em 49,8% dos registros a coluna de eixo nem existe no PDF e o eixo é derivado inteiramente do produto.
 
-> TODO: explicar por que aceitamos essa intervenção (confiabilidade do mapeamento SGD) e qual o risco (perda de eixos não-padrão usados por órgãos específicos).
+A intervenção apoia-se no mapeamento produto→eixo que a própria SGD fixa no template do PTD. O custo é a perda, na coluna normalizada, de eixos não padronizados eventualmente declarados por órgãos específicos; o valor declarado permanece em `eixo_original` para auditoria.
 
 ### 4.4 Thresholds de qualidade (`QUALITY_THRESHOLDS`)
 
@@ -125,7 +124,7 @@ Asserts em `11b_statistics.py` abortam o pipeline se canonization rate cair abai
 
 Valores atuais (snapshot maio/2026): 97.6% / 97.1% / 94.3% — folga confortável.
 
-> TODO: justificar a escolha de 0.85/0.70 como cutoffs. Mencionar sensitivity analysis como follow-up (Seção 6).
+Os cortes 0,85 e 0,70 do *fuzzy match* foram fixados empiricamente, por inspeção da fila de revisão; não foi feita análise de sensibilidade (seção 6.6).
 
 ### 4.5 Publicação em padrões abertos e harmonização
 
@@ -233,7 +232,8 @@ python run_pipeline.py --sync    # roda as células em sequência, aplica o
                                  # derivados + index.html
 
 # Via C: CI — o workflow monthly-refresh.yml executa a Via B num runner
-# do GitHub todo mês e abre PR com o diff de dados para revisão humana.
+# do GitHub, por disparo manual, e abre PR com o diff de dados para
+# revisão humana (coleta automática desligada desde dez/2026).
 ```
 
 Métricas derivadas também são reproduzíveis isoladamente, sem rede:
@@ -268,8 +268,8 @@ As lacunas diferem por dimensão (snapshot 2026-07, `coverage_summary.csv`):
   (ANTT/DNIT/MT passaram a herdar dos grupos MT/MIDR).
   Cobertura: 79/95 (83,2%).
 
-Os casos aparecem no dashboard com a tag `⚠ extração falhou`. Note que as
-listas não coincidem (ANVISA tem o máximo de entregas do corpus e nenhuma
+Os casos aparecem no dashboard com a tag `⚠ extração falhou`. As listas
+não coincidem (ANVISA tem o máximo de entregas do corpus e nenhuma
 tabela de riscos; CODEVASF tem riscos e nenhuma entrega).
 
 ### 6.2 Tail de canonização não-resolvido
@@ -297,7 +297,7 @@ O pipeline **não captura data de assinatura real do PTD** — o portal gov.br n
 - Apenas **61 de 95 órgãos** têm 1ª data parseável após propagação por grupo. Os outros 34 têm PDF mas zero entries com `data_pactuada` populada — coluna vazia no PDF original.
 - 30 órgãos têm 1ª pactuação **anterior ao decreto** (24/09/2024). Investigação caso a caso mostra que vêm de entregas legadas retroativamente incluídas (predominantemente "PPSI Ciclo 1", política que antecede o PTD). Out/2023 tem cluster anômalo de 11 órgãos pela mesma razão.
 
-> TODO: discutir o impacto disso pra interpretação do gráfico. Sugerir como mitigar em v2 (scraping da data de publicação do portal).
+O gráfico deve ser lido como cronologia da primeira entrega pactuada conhecida, não da assinatura do PTD. A captura da data de publicação no portal não foi implementada nesta versão.
 
 ### 6.5 Validação externa ausente
 
@@ -305,13 +305,12 @@ A canonização não foi cross-validada contra:
 - Relatório oficial SGD/MGI (se existir)
 - Amostra revisada manualmente com inter-rater reliability (Cohen's κ)
 
-> TODO: incluir validação cruzada antes de submissão a revista. Amostra de 10-15 PDFs revisados por humano com cálculo de precision/recall por campo é viável em ~4h.
+Nenhuma das duas validações foi realizada nesta versão.
 
 ### 6.6 Sensitivity dos thresholds
 
 Os thresholds de canonização (0.85 / 0.70) e os limites de regressão em `QUALITY_THRESHOLDS` foram escolhidos empiricamente. **Não há sensitivity analysis** mostrando como métricas variam com thresholds diferentes.
 
-> TODO: incluir em v2.
 
 ### 6.7 Texto livre subutilizado
 

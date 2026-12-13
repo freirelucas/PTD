@@ -310,10 +310,20 @@ def analyze():
     result["agregados"] = aggregates
     result["provenance"] = {
         "gerado_por": "build_text_analysis.py",
-        "fonte_blocos": "spike_s1/data/ (snapshot 2026-07-09)",
+        "fonte_blocos": f"spike_s1/data/ ({_snapshot_label()})",
         "embeddings": bool(emb),
     }
     return result
+
+
+def _snapshot_label() -> str:
+    """Rótulo do snapshot a partir do download_report (sem data fixa no código)."""
+    try:
+        with open(os.path.join(DATA, "download_report.json"),
+                  encoding="utf-8") as fh:
+            return json.load(fh).get("_fonte", "snapshot sem carimbo")
+    except (OSError, json.JSONDecodeError):
+        return "snapshot sem carimbo"
 
 
 def render_js(result: dict) -> str:
