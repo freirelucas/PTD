@@ -8,21 +8,21 @@ Pipeline para coleta, extração e análise dos **Planos de Transformação Digi
 
 ## O que o corpus contém
 
-95 órgãos federais signatários (decreto 12.198/2024). Para cada órgão são extraídos dois documentos do portal:
+96 órgãos federais signatários (decreto 12.198/2024). Para cada órgão são extraídos dois documentos do portal:
 
 - **Anexo de Entregas** — tabela de produtos pactuados com a SGD/MGI, classificados por eixo da EFGD 2024-2027
 - **Documento Diretivo** — tabela de gestão de riscos com probabilidade, impacto e ações de tratamento
 
-Resultado consolidado (corpus atual):
+Resultado consolidado (corpus atual, coleta de 13/12/2026):
 
 | Métrica | Valor |
 |---|---|
-| Órgãos signatários | 95 |
-| Entregas pactuadas | **5.168** |
-| Riscos identificados | **704** |
-| Cobertura entregas | 84/95 órgãos (62 próprios + 22 compartilhados) |
-| Cobertura riscos | 79/95 órgãos (56 próprios + 23 compartilhados) |
-| PDFs com falha de extração (provavelmente escaneados) | 10 |
+| Órgãos signatários | 96 |
+| Entregas pactuadas | **5.125** |
+| Riscos identificados | **674** |
+| Cobertura entregas | 83/96 órgãos (61 próprios + 22 compartilhados) |
+| Cobertura riscos | 82/96 órgãos (55 próprios + 27 compartilhados) |
+| Diretivos sem tabela de risco extraível | 11 |
 
 Sete grupos ministeriais publicam um único PDF para múltiplos órgãos (MD/MEC/MF/MMA/MT/MIDR/MDA). O pipeline detecta isso por **hash MD5** e registra os dados uma única vez sob a sigla alfabeticamente menor; os demais membros são marcados como `compartilhado` na cobertura.
 
@@ -190,8 +190,8 @@ A extração de tabelas em PDFs governamentais não é trivial — cada órgão 
 
 Resíduos marcados `needs_review=True`:
 
-- 10 PDFs diretivos sem tabela de risco extraível (provavelmente escaneados sem OCR): AGU, ANVISA, FBN, FCP, FUNAI, INCRA, ITI, MAPA, MCOM, PREVIC. Lista completa em `output/error_report.csv`.
-- 36 riscos (6%) com probabilidade/impacto fora da escala canônica — casos genuinamente fragmentados em DNOCS, MPOR, CVM, CADE, MJSP. Texto bruto preservado em `*_original`
+- 11 PDFs diretivos sem tabela de risco extraível: 10 escaneados sem OCR (AGU, ANVISA, FBN, FCP, FUNAI, INCRA, ITI, MAPA, MCOM, PREVIC) e a ANS, cujo link "Documento Diretivo" no portal aponta para o Anexo de Entregas. Lista completa em `output/error_report.csv`.
+- 30 riscos (4,5% de 674) com probabilidade/impacto fora da escala canônica — casos genuinamente fragmentados em DNOCS, INMETRO, MPOR, CVM, CADE, PRF e outros 4 órgãos. Texto bruto preservado em `*_original`
 
 Detalhes e histórico dos fixes em [`DECISIONS.md`](DECISIONS.md).
 
@@ -261,7 +261,7 @@ Ambos têm modo `--check` (usado no `pytest`) que falha se os artefatos commitad
 
 ## Citação
 
-DIREITO, Denise; SILVA, Lucas; QUEIROZ, Sérgio. *Corpus dos Planos de Transformação Digital: extração, padronização e análise dos PTDs de 95 órgãos federais brasileiros*. Brasília: Ipea, 2026. (Nota Técnica).
+DIREITO, Denise; SILVA, Lucas; QUEIROZ, Sérgio. **Corpus dos Planos de Transformação Digital**: extração, padronização e análise dos PTDs de 96 órgãos federais brasileiros. Brasília: Ipea, 2026. (Nota Técnica).
 
 ## Licença
 

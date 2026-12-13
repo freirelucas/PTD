@@ -23,22 +23,24 @@ portal** — que muda de estrutura (ex.: defeso eleitoral) e renomeia arquivos.
 - `manifest.json` — por órgão: arquivo canônico, MD5, siglas que compartilham
   o PDF e URL original no portal.
 
-## Lacunas conhecidas (snapshot 2026-07-10)
+## Lacunas conhecidas (snapshot 2026-12-13)
 
 - **ABIN e MDIC**: sem Documento Diretivo publicado no portal (só Anexo de
-  Entregas). ANTT/DNIT/MT herdam o PTD dos grupos ministeriais.
-- 14 diretivos são digitalizações sem OCR (AGU, ANVISA, CODEVASF, FBN, FCP,
-  INCRA, ITI, MAPA, MCOM, MIDR, PREVIC, SUDAM, SUDECO, SUDENE) — presentes
-  no cache, mas sem prosa extraível. O grupo MIDR re-publicou o diretivo
-  como digitalização em jul/2026; a FUNAI saiu da lista com PDF pesquisável.
-- **SUSEP**: o PDF renomeado no defeso foi recuperado pelo scraper de
-  listagem — está no cache normalmente.
+  Entregas). **INCA**: listado no portal sem nenhum PDF. ANTT/DNIT/MT herdam
+  o PTD dos grupos ministeriais.
+- 10 diretivos são digitalizações sem OCR (AGU, ANVISA, FBN, FCP, FUNAI,
+  INCRA, ITI, MAPA, MCOM, PREVIC) — presentes no cache, mas sem prosa
+  extraível. O grupo MIDR (com CODEVASF, SUDAM, SUDECO, SUDENE) voltou a
+  publicar diretivo pesquisável; a FUNAI passou a publicar uma digitalização.
+- **ANS**: o link "Documento Diretivo" do portal aponta para o Anexo de
+  Entregas v4.0 da ANS; o arquivo em `diretivo/ANS_diretivo.pdf` é esse
+  anexo, tal como publicado.
 
 ## Proveniência e integridade
 
-Baixados em 2026-07-10 pelo pipeline (`run_pipeline.py`), com o portal em
-defeso eleitoral (modo listagem paginada; URLs na forma
-`planos-transformacao-digital`, sem `-de-`). Verifique a integridade com os MD5 do `manifest.json`:
+Baixados em 2026-12-13 pelo pipeline (`run_pipeline.py`), com o portal em
+modo estruturado (página `planos-de-transformacao-digital`; PDFs sob
+`planos-transformacao-digital/ptds-vigentes`). Verifique a integridade com os MD5 do `manifest.json`:
 
 ```bash
 python3 - <<'EOF'

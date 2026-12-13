@@ -1,7 +1,7 @@
 {
   "name": "ptd-corpus",
   "title": "PTD — Corpus dos Planos de Transformação Digital",
-  "description": "Pipeline de extração automatizada e corpus dos Planos de Transformação Digital (PTDs) instituídos pelo Decreto 12.198/2024 e pela Estratégia Federal de Governo Digital (EFGD) 2024-2027. Coleta os PTDs publicados no portal SGD/MGI (gov.br), extrai tabelas de entregas pactuadas e tabelas diretivas de gestão de riscos via PyMuPDF, padroniza vocabulário contra escalas e produtos canônicos definidos pela SGD, e disponibiliza os dados estruturados (CSV, JSON) e visualizações interativas para 95 órgãos signatários, ~5.2k entregas e ~700 riscos mapeados.",
+  "description": "Pipeline de extração automatizada e corpus dos Planos de Transformação Digital (PTDs) instituídos pelo Decreto 12.198/2024 e pela Estratégia Federal de Governo Digital (EFGD) 2024-2027. Coleta os PTDs publicados no portal SGD/MGI (gov.br), extrai tabelas de entregas pactuadas e tabelas diretivas de gestão de riscos via PyMuPDF, padroniza vocabulário contra escalas e produtos canônicos definidos pela SGD, e disponibiliza os dados estruturados (CSV, JSON) e visualizações interativas para 96 órgãos signatários, ~5,1 mil entregas e ~670 riscos mapeados.",
   "version": "1.0.0",
   "created": "2026-12-13T00:00:00Z",
   "homepage": "https://freirelucas.github.io/PTD",

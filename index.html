@@ -254,7 +254,7 @@ tr.freq-row:hover td{background:var(--light)}
   "@context": "https://schema.org/",
   "@type": "Dataset",
   "name": "PTD — Corpus dos Planos de Transformação Digital",
-  "description": "Pipeline de extração automatizada e corpus dos Planos de Transformação Digital (PTDs) instituídos pelo Decreto 12.198/2024 e pela Estratégia Federal de Governo Digital (EFGD) 2024-2027. Coleta os PTDs publicados no portal SGD/MGI (gov.br), extrai tabelas de entregas pactuadas e tabelas diretivas de gestão de riscos via PyMuPDF, padroniza vocabulário contra escalas e produtos canônicos definidos pela SGD, e disponibiliza os dados estruturados (CSV, JSON) e visualizações interativas para 95 órgãos signatários, ~5.2k entregas e ~700 riscos mapeados.",
+  "description": "Pipeline de extração automatizada e corpus dos Planos de Transformação Digital (PTDs) instituídos pelo Decreto 12.198/2024 e pela Estratégia Federal de Governo Digital (EFGD) 2024-2027. Coleta os PTDs publicados no portal SGD/MGI (gov.br), extrai tabelas de entregas pactuadas e tabelas diretivas de gestão de riscos via PyMuPDF, padroniza vocabulário contra escalas e produtos canônicos definidos pela SGD, e disponibiliza os dados estruturados (CSV, JSON) e visualizações interativas para 96 órgãos signatários, ~5,1 mil entregas e ~670 riscos mapeados.",
   "url": "https://freirelucas.github.io/PTD",
   "sameAs": "https://github.com/freirelucas/PTD",
   "version": "1.0.0",
@@ -421,7 +421,7 @@ tr.freq-row:hover td{background:var(--light)}
     <a href="#methodology" onclick="showSection('methodology')"><span class="icon">&#9998;</span><span>Nota Técnica</span></a>
     <a href="#export" onclick="showSection('export')"><span class="icon">&#8681;</span><span>Exportar</span></a>
   </nav>
-  <div class="info">Direito, D.; Silva, L.; Queiroz, S.<br>Ipea · 2026<br><br><em style="color:rgba(255,200,200,.7);font-size:.65rem">Documento preparatório. Não publicar ou citar sem consentimento dos autores.</em></div>
+  <div class="info">Direito, D.; Silva, L.; Queiroz, S.<br>Ipea · 2026<br><br><em style="color:rgba(255,255,255,.6);font-size:.65rem">Versão 1.0 · dados abertos (CC BY 4.0)</em></div>
 </aside>
 
 <main class="main">
@@ -435,7 +435,7 @@ tr.freq-row:hover td{background:var(--light)}
   <div class="kpi-row" id="kpi-cards"></div>
   <div class="chart-container">
     <h3>Cronologia de Adesão dos Órgãos <small>(proxy: 1ª entrega pactuada conhecida)</small></h3>
-    <p class="desc" style="margin-bottom:8px">Cada órgão entra <strong>uma única vez</strong>, no mês da sua primeira entrega com <code>data_pactuada</code> parseável. <strong>Propagação por grupo ministerial</strong>: como o dedup MD5 atribui o PDF compartilhado a um único owner alfabético, a 1ª data desse owner é propagada para todos os membros do grupo (MEC/MF/MD/MMA/MT/MIDR/MDA). Não é a data de assinatura do PTD (não scraped do portal gov.br nem extraída do texto do PDF). <strong>Datas pré-decreto (antes de set/2024)</strong> vêm de entregas legadas retroativamente incluídas: na maioria <em>"PPSI Ciclo 1"</em>, programa de privacidade que antecede o PTD. <strong>~61 de 95 órgãos</strong> aparecem aqui; os ~34 ausentes não têm nenhuma <code>data_pactuada</code> parseável nos PDFs (coluna vazia ou formato não reconhecido — limitação de extração).</p>
+    <p class="desc" style="margin-bottom:8px">Cada órgão entra <strong>uma única vez</strong>, no mês da sua primeira entrega com <code>data_pactuada</code> parseável. <strong>Propagação por grupo ministerial</strong>: como o dedup MD5 atribui o PDF compartilhado a um único owner alfabético, a 1ª data desse owner é propagada para todos os membros do grupo (MEC/MF/MD/MMA/MT/MIDR/MDA). Não é a data de assinatura do PTD (não scraped do portal gov.br nem extraída do texto do PDF). <strong>Datas pré-decreto (antes de set/2024)</strong> vêm de entregas legadas retroativamente incluídas: na maioria <em>"PPSI Ciclo 1"</em>, programa de privacidade que antecede o PTD. <strong><span data-timeline-n>—</span> de <span data-stat="orgaos_total">—</span> órgãos</strong> aparecem aqui; os <span data-timeline-ausentes>—</span> ausentes não têm nenhuma <code>data_pactuada</code> parseável (coluna vazia ou formato não reconhecido no PDF, ou nenhuma entrega extraída).</p>
     <canvas id="chart-signatures"></canvas>
     <div id="signatures-insight" style="margin-top:12px"></div>
   </div>
@@ -2441,6 +2441,12 @@ function populateDataStats(){
   // Data da coleta em dd/mm/aaaa (derivada; nunca hardcoded no HTML).
   if(PTD_STATS && /^\d{4}-\d{2}-\d{2}$/.test(PTD_STATS.data_execucao||'')){
     PTD_STATS.data_execucao_br=PTD_STATS.data_execucao.split('-').reverse().join('/');
+  }
+  // Cronologia de adesão: órgãos com 1ª data_pactuada (derivado, sem número fixo).
+  if(typeof PTD_TIMELINE_SIGNATURES!=='undefined' && PTD_STATS){
+    const n=Object.values(PTD_TIMELINE_SIGNATURES).reduce((a,b)=>a+b,0);
+    document.querySelectorAll('[data-timeline-n]').forEach(el=>{el.textContent=n;});
+    document.querySelectorAll('[data-timeline-ausentes]').forEach(el=>{el.textContent=PTD_STATS.orgaos_total-n;});
   }
   document.querySelectorAll('[data-stat]').forEach(el=>{
     const key=el.getAttribute('data-stat');
