@@ -310,7 +310,7 @@ def analyze():
     result["agregados"] = aggregates
     result["provenance"] = {
         "gerado_por": "build_text_analysis.py",
-        "fonte_blocos": f"spike_s1/data/ ({_snapshot_label()})",
+        "fonte_blocos": f"spike_s1/data/ — {_snapshot_label()}",
         "embeddings": bool(emb),
     }
     return result

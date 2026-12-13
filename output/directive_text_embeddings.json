@@ -75,17 +75,9 @@
    "riscos": 0.6369,
    "papeis": 0.9203
   },
-  "ANS": {
-   "escopo": 0.9713,
-   "visao": 0.2655,
-   "eixos": 0.9934,
-   "acompanhamento": 1.0,
-   "riscos": 0.6228,
-   "papeis": 0.9267
-  },
   "ANTAQ": {
    "escopo": 0.9672,
-   "visao": 0.4011,
+   "visao": 0.382,
    "eixos": 0.9934,
    "acompanhamento": 1.0,
    "riscos": 0.5974,
@@ -107,12 +99,12 @@
    "papeis": 0.9299
   },
   "CAPES": {
-   "escopo": 0.9536,
-   "visao": 0.2702,
-   "eixos": 0.8404,
-   "acompanhamento": 0.7863,
-   "riscos": 0.3047,
-   "papeis": 0.8517
+   "escopo": 0.953,
+   "visao": 0.3181,
+   "eixos": 0.8339,
+   "acompanhamento": 0.7855,
+   "riscos": 0.6109,
+   "papeis": 0.8902
   },
   "CENSIPAM": {
    "escopo": 0.9567,
@@ -139,12 +131,20 @@
    "papeis": 0.9398
   },
   "COAF": {
-   "escopo": 0.9745,
-   "visao": 0.3778,
-   "eixos": 0.9932,
+   "escopo": 0.9542,
+   "visao": 0.3905,
+   "eixos": 0.9969,
    "acompanhamento": 1.0,
-   "riscos": 0.5181,
-   "papeis": 0.8983
+   "riscos": 0.6296,
+   "papeis": 0.8314
+  },
+  "CODEVASF": {
+   "escopo": 0.931,
+   "visao": 0.3482,
+   "eixos": 0.9934,
+   "acompanhamento": 0.9876,
+   "riscos": 0.5681,
+   "papeis": 0.9254
   },
   "CONAB": {
    "escopo": 0.9735,
@@ -183,14 +183,6 @@
    "eixos": 0.9934,
    "acompanhamento": 1.0,
    "papeis": 0.8428
-  },
-  "FUNAI": {
-   "escopo": 0.9645,
-   "visao": 0.4027,
-   "eixos": 0.9934,
-   "acompanhamento": 1.0,
-   "riscos": 0.5684,
-   "papeis": 0.833
   },
   "FUNARTE": {
    "escopo": 0.9811,
@@ -415,12 +407,12 @@
    "papeis": 0.8256
   },
   "PRF": {
-   "escopo": 0.9716,
+   "escopo": 0.9714,
    "visao": 0.3687,
-   "eixos": 0.9905,
-   "acompanhamento": 1.0,
+   "eixos": 0.9947,
+   "acompanhamento": 0.9608,
    "riscos": 0.6263,
-   "papeis": 0.8408
+   "papeis": 0.8037
   },
   "SGPR": {
    "escopo": 0.9819,
