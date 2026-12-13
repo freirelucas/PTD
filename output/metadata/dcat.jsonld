@@ -11,7 +11,7 @@
   "dct:title": "PTD — Corpus dos Planos de Transformação Digital",
   "dct:description": "Pipeline de extração automatizada e corpus dos Planos de Transformação Digital (PTDs) instituídos pelo Decreto 12.198/2024 e pela Estratégia Federal de Governo Digital (EFGD) 2024-2027. Coleta os PTDs publicados no portal SGD/MGI (gov.br), extrai tabelas de entregas pactuadas e tabelas diretivas de gestão de riscos via PyMuPDF, padroniza vocabulário contra escalas e produtos canônicos definidos pela SGD, e disponibiliza os dados estruturados (CSV, JSON) e visualizações interativas para 95 órgãos signatários, ~5.2k entregas e ~700 riscos mapeados.",
   "dct:issued": "2026-12-13",
-  "dct:modified": "2026-07-10",
+  "dct:modified": "2026-12-13",
   "dcat:version": "1.0.0",
   "dct:language": "pt-BR",
   "dct:accrualPeriodicity": "http://purl.org/cld/freq/irregular",
@@ -66,7 +66,7 @@
   ],
   "dct:provenance": {
     "@type": "dct:ProvenanceStatement",
-    "rdfs:label": "Extraído automaticamente dos PTDs publicados no portal SGD/MGI via pipeline PyMuPDF (commit 1fe31ba717), execução de 2026-07-10."
+    "rdfs:label": "Extraído automaticamente dos PTDs publicados no portal SGD/MGI via pipeline PyMuPDF (commit 293eccc286), execução de 2026-12-13."
   },
   "dct:source": {
     "@id": "https://www.gov.br/governodigital/pt-br/estrategias-e-governanca-digital/planos-de-transformacao-digital"
@@ -85,7 +85,7 @@
       "spdx:checksum": {
         "@type": "spdx:Checksum",
         "spdx:algorithm": "spdx:checksumAlgorithm_sha256",
-        "spdx:checksumValue": "f9b8028c7007aebf993de028b9e082447055ed3ed88a3b28d1e5d47409afe880"
+        "spdx:checksumValue": "bd0bdf92860a3ac84d57cf7681c5e341b2b98db5ba37185d30964d696137bef6"
       }
     },
     {
@@ -101,7 +101,7 @@
       "spdx:checksum": {
         "@type": "spdx:Checksum",
         "spdx:algorithm": "spdx:checksumAlgorithm_sha256",
-        "spdx:checksumValue": "cfb5fc0f463c7c8f352797e1306fe82858de36fd8ecdfb6fd36961a5d2bfa75c"
+        "spdx:checksumValue": "61d347644c3bc3eb4251181a7d904e48f37712714bc8b6921ec2e31fe11f5fdb"
       }
     },
     {
@@ -117,7 +117,7 @@
       "spdx:checksum": {
         "@type": "spdx:Checksum",
         "spdx:algorithm": "spdx:checksumAlgorithm_sha256",
-        "spdx:checksumValue": "1e5e7973a2c7a76a3fc514f1db7ea00ca23b90c064710e6b449ed622372be278"
+        "spdx:checksumValue": "1b37534d8bdb5c4c39165ed5f0607266be88745eeb6b715b680489e2c178a931"
       }
     },
     {
@@ -133,7 +133,7 @@
       "spdx:checksum": {
         "@type": "spdx:Checksum",
         "spdx:algorithm": "spdx:checksumAlgorithm_sha256",
-        "spdx:checksumValue": "c2df9473c671c75f1d3c07168b03f06cece9d5a338e83bd2103bb770db38c682"
+        "spdx:checksumValue": "3b60b4fa550ec73c24dbd4fed4f44723d5d7a16233ca75e8a86354b282d0d0bf"
       }
     },
     {
@@ -149,7 +149,7 @@
       "spdx:checksum": {
         "@type": "spdx:Checksum",
         "spdx:algorithm": "spdx:checksumAlgorithm_sha256",
-        "spdx:checksumValue": "11c7c1b8e61fb83ea5f7fd8aa6b88955c56e66b2d1a60291c730ac0cba55bd33"
+        "spdx:checksumValue": "76e2eac22f2349ae10a7d9f8de601573adbf439fa1769ce823c72adfffbbd31c"
       }
     },
     {
@@ -165,7 +165,7 @@
       "spdx:checksum": {
         "@type": "spdx:Checksum",
         "spdx:algorithm": "spdx:checksumAlgorithm_sha256",
-        "spdx:checksumValue": "637e8dea7f162389dca7957f0bd1aaf24cf3c00aee91abcb7e477eb4370f5776"
+        "spdx:checksumValue": "879ede27f7d75db332643bacf7f5dad03b2a180738da6f56f72cce3de6dd2bf4"
       }
     },
     {
@@ -181,7 +181,7 @@
       "spdx:checksum": {
         "@type": "spdx:Checksum",
         "spdx:algorithm": "spdx:checksumAlgorithm_sha256",
-        "spdx:checksumValue": "45aadc8eff71e2adc2ced2d9fa7bbb21da0c54148bc571ea7963bcf21238c82d"
+        "spdx:checksumValue": "98833024f59680fb31e31bc55542976feac8febf2c326a7cef5d401b36610c09"
       }
     },
     {
@@ -197,7 +197,7 @@
       "spdx:checksum": {
         "@type": "spdx:Checksum",
         "spdx:algorithm": "spdx:checksumAlgorithm_sha256",
-        "spdx:checksumValue": "6d31344d3de8726928a9d3ffb61b18d7c4d058481b551a890f77caf72f0cdc97"
+        "spdx:checksumValue": "1cff339d1bee1343f35588362aee9befd8fc1c2302daa50b79efa980c5198da9"
       }
     },
     {
@@ -213,7 +213,7 @@
       "spdx:checksum": {
         "@type": "spdx:Checksum",
         "spdx:algorithm": "spdx:checksumAlgorithm_sha256",
-        "spdx:checksumValue": "4361cd99a9265bace2bc8537b38c3b301467613aaebfc736a12d1474b2fd8e9f"
+        "spdx:checksumValue": "b50213b5cd937da0a44aa480a1f6aa7edbb3b3373bf3c59c67a2b7f7d54d9eee"
       }
     },
     {
@@ -229,7 +229,7 @@
       "spdx:checksum": {
         "@type": "spdx:Checksum",
         "spdx:algorithm": "spdx:checksumAlgorithm_sha256",
-        "spdx:checksumValue": "43d71b157fc30bd216214eb0e8eab6d0b903fa22018375de340a4d2c083a9682"
+        "spdx:checksumValue": "cdd827747f9cdb60f18cb31b3af0223cfd5b23010eb9f978a6693ae271d8c025"
       }
     },
     {
@@ -245,7 +245,7 @@
       "spdx:checksum": {
         "@type": "spdx:Checksum",
         "spdx:algorithm": "spdx:checksumAlgorithm_sha256",
-        "spdx:checksumValue": "36332f375d2550d4ca3f26b1592496da025dfcca58fb41235c401fb3fc532774"
+        "spdx:checksumValue": "9e044480b119590520f8bfec286e77eb6385c863beba91aa67c30ca1ac08cc33"
       }
     }
   ]

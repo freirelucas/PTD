@@ -1,9 +1,10 @@
 ﻿priority,orgao,type,issue,original_value,current_value,confidence
 1,AGU,error (diretivo),[extraction] no_risk_table: Nenhuma tabela de risco encontrada em AGU_diretivo.pdf,,,failed
+1,ANS,error (diretivo),[extraction] no_risk_table: Nenhuma tabela de risco encontrada em ANS_diretivo.pdf,,,failed
 1,ANVISA,error (diretivo),[extraction] no_risk_table: Nenhuma tabela de risco encontrada em ANVISA_diretivo.pdf,,,failed
-1,CODEVASF,error (diretivo),[extraction] no_risk_table: Nenhuma tabela de risco encontrada em CODEVASF_diretivo.pdf,,,failed
 1,FBN,error (diretivo),[extraction] no_risk_table: Nenhuma tabela de risco encontrada em FBN_diretivo.pdf,,,failed
 1,FCP,error (diretivo),[extraction] no_risk_table: Nenhuma tabela de risco encontrada em FCP_diretivo.pdf,,,failed
+1,FUNAI,error (diretivo),[extraction] no_risk_table: Nenhuma tabela de risco encontrada em FUNAI_diretivo.pdf,,,failed
 1,INCRA,error (diretivo),[extraction] no_risk_table: Nenhuma tabela de risco encontrada em INCRA_diretivo.pdf,,,failed
 1,ITI,error (diretivo),[extraction] no_risk_table: Nenhuma tabela de risco encontrada em ITI_diretivo.pdf,,,failed
 1,MAPA,error (diretivo),[extraction] no_risk_table: Nenhuma tabela de risco encontrada em MAPA_diretivo.pdf,,,failed
@@ -11,8 +12,9 @@
 1,PREVIC,error (diretivo),[extraction] no_risk_table: Nenhuma tabela de risco encontrada em PREVIC_diretivo.pdf,,,failed
 2,CADE,risk,recuperado de header de coluna; probabilidade não reconhecida (score: 0.40),P:1-Alto | I:2-Alto | T:3-Mitigar,P:1-Alto | I:alto | T:mitigar,low
 2,CADE,risk,probabilidade: 'Médio'; probabilidade: column-shift (casa em 'impacto'); probabilidade não reconhecida (score: 0.26),P:Médio | I:Alto | T:Transferir,P:Médio | I:alto | T:transferir,low
-2,CAPES,risk,risco vazio; probabilidade não reconhecida (score: 0.00),P: | I:muito baixo; | T:,P: | I:muito baixo | T:,low
-2,CAPES,risk,impacto não reconhecido (score: 0.00),P: | I: | T:,P: | I: | T:,low
+2,CENSIPAM,risk,probabilidade não reconhecida (score: 0.00); impacto não reconhecido (score: 0.00),P: | I: | T:,P: | I: | T:,low
+2,COAF,risk,tratamento: bleed de coluna (37 chars); tratamento 'Reduzir ou mitigar o risco Reduzir ou' não reconhecido (score: 0.32),P:Pouco provável | I:Muito alto | T:Reduzir ou mitigar o risco Reduzir ou,P:pouco provável | I:muito alto | T:Reduzir ou mitigar o risco Reduzir ou,low
+2,COAF,risk,tratamento 'mitigar o risco Reduzir ou' não reconhecido (score: 0.42),P:provável Pouco | I:Muito alto | T:mitigar o risco Reduzir ou,P:pouco provável | I:muito alto | T:mitigar o risco Reduzir ou,low
 2,DNOCS,risk,tratamento: bleed de coluna (45 chars); tratamento 'Avaliar o impacto de cada cenário no Plano de' não reconhecido (score: 0.23),P:Pouco provável | I:Alto | T:Avaliar o impacto de cada cenário no Plano de,P:pouco provável | I:alto | T:Avaliar o impacto de cada cenário no Plano de,low
 2,DNOCS,risk,impacto: 'Investir em programas de capacitação e t'; impacto: bleed de coluna (157 chars); impacto: bleed de coluna (157 chars); impacto não reconhecido (score: 0.10),"P:Provável | I:Investir em programas de capacitação e treinamento para as equipes de TI existentes, aprimorando suas habilidades e conheciment os em tecnologias emergentes. | T:Mitigar","P:provável | I:Investir em programas de capacitação e treinamento para as equipes de TI existentes, aprimorando suas habilidades e conheciment os em tecnologias emergentes. | T:mitigar",low
 2,DNOCS,risk,impacto: 'Desenvolver planos de contingência detal'; impacto: bleed de coluna (100 chars); impacto não reconhecido (score: 0.09),P:Muito provável | I:Desenvolver planos de contingência detalhados para lidar com falhas ou interrupções nos serviços dos | T:Mitigar,P:muito provável | I:Desenvolver planos de contingência detalhados para lidar com falhas ou interrupções nos serviços dos | T:mitigar,low
@@ -44,6 +46,7 @@
 2,MPOR,risk,"impacto: 'Governanç a bem definida, com alinhament'; impacto: bleed de coluna (55 chars); impacto não reconhecido (score: 0.18)","P:Raro | I:Governanç a bem definida, com alinhament o estratégico, | T:Eliminar","P:raro | I:Governanç a bem definida, com alinhament o estratégico, | T:eliminar",low
 2,MPOR,risk,impacto: 'Negociar para minimizar os impactos; Ide'; impacto: bleed de coluna (171 chars); impacto: bleed de coluna (171 chars); impacto não reconhecido (score: 0.07),P:Pouco provável | I:Negociar para minimizar os impactos; Identificaçã o de dependênci as com fornecedor es para o planejamen to preventivo para a contratação ou migração de soluções visando a | T:Mitigar,P:pouco provável | I:Negociar para minimizar os impactos; Identificaçã o de dependênci as com fornecedor es para o planejamen to preventivo para a contratação ou migração de soluções visando a | T:mitigar,low
 2,MPOR,risk,impacto: 'Sensibiliza ção das áreas de negócio par'; impacto: bleed de coluna (136 chars); impacto: bleed de coluna (136 chars); impacto não reconhecido (score: 0.12),P:Provável | I:Sensibiliza ção das áreas de negócio para a importância do plano digital; Prospecçã o de formas alternativas para viabilizar a composiçã | T:Mitigar,P:provável | I:Sensibiliza ção das áreas de negócio para a importância do plano digital; Prospecçã o de formas alternativas para viabilizar a composiçã | T:mitigar,low
+2,PRF,risk,probabilidade: 'RARO POUCO'; probabilidade não reconhecida (score: 0.57),P:RARO POUCO | I:ALTO | T:MITIGAR,P:RARO POUCO | I:alto | T:mitigar,low
 3,ABIN,delivery,produto Outros; eixo corrigido: '' → 'Projetos Especiais',Outros,Outros,high
 3,ABIN,delivery,produto Outros; eixo corrigido: '' → 'Projetos Especiais',Outros,Outros,high
 3,ABIN,delivery,produto Outros; eixo corrigido: '' → 'Projetos Especiais',Outros,Outros,high
@@ -63,60 +66,13 @@
 3,ANA,delivery,eixo corrigido por cross-validation: 'Serviços Digitais e Melhoria da Qualidade' → 'Unificação de Canais Digitais',Implantação do Design System,Implantação do Design System,high
 3,ANA,delivery,eixo corrigido por cross-validation: 'Serviços Digitais e Melhoria da Qualidade' → 'Unificação de Canais Digitais',Integração ao Pagtesouro,Integração ao Pagtesouro,high
 3,ANAC,delivery,eixo corrigido por cross-validation: 'Serviços Digitais e Melhoria da Qualidade' → 'Unificação de Canais Digitais',Migração de Serviço para Plataforma Unificada,Migração de Serviço para Plataforma Unificada,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Interoperabilidade de Sistemas,Interoperabilidade de Sistemas,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',"Auto-avaliação, análise de lacunas e planejamento do PPSI","Auto-avaliação, análise de lacunas e planejamento do PPSI",high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',"Auto-avaliação, análise de lacunas e planejamento do PPSI","Auto-avaliação, análise de lacunas e planejamento do PPSI",high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',"Auto-avaliação, análise de lacunas e planejamento do PPSI","Auto-avaliação, análise de lacunas e planejamento do PPSI",high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',"Auto-avaliação, análise de lacunas e planejamento do PPSI","Auto-avaliação, análise de lacunas e planejamento do PPSI",high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',"Auto-avaliação, análise de lacunas e planejamento do PPSI","Auto-avaliação, análise de lacunas e planejamento do PPSI",high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',"Auto-avaliação, análise de lacunas e planejamento do PPSI","Auto-avaliação, análise de lacunas e planejamento do PPSI",high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',"Auto-avaliação, análise de lacunas e planejamento do PPSI","Auto-avaliação, análise de lacunas e planejamento do PPSI",high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Implementação do VLIBRAS,Implementação do VLIBRAS,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Implementação do VLIBRAS,Implementação do VLIBRAS,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Implementação do VLIBRAS,Implementação do VLIBRAS,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Realização de Autodiagnóstico de Qualidade,Realização de Autodiagnóstico de Qualidade,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Implantação do Design System,Implantação do Design System,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
-3,ANATEL,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Pagtesouro,Integração ao Pagtesouro,high
+3,ANATEL,delivery,eixo corrigido por cross-validation: 'Serviços Digitais e Melhoria da Qualidade' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
+3,ANATEL,delivery,eixo corrigido por cross-validation: 'Serviços Digitais e Melhoria da Qualidade' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
+3,ANATEL,delivery,eixo corrigido por cross-validation: 'Serviços Digitais e Melhoria da Qualidade' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
+3,ANATEL,delivery,eixo corrigido por cross-validation: 'Serviços Digitais e Melhoria da Qualidade' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
+3,ANATEL,delivery,eixo corrigido por cross-validation: 'Serviços Digitais e Melhoria da Qualidade' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
+3,ANATEL,delivery,eixo corrigido por cross-validation: 'Serviços Digitais e Melhoria da Qualidade' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
+3,ANATEL,delivery,eixo corrigido por cross-validation: 'Serviços Digitais e Melhoria da Qualidade' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
 3,ANEEL,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',"Auto-avaliação, análise de lacunas e planejamento do PPSI","Auto-avaliação, análise de lacunas e planejamento do PPSI",high
 3,ANM,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Integração à base de dados (OUTROS),Integração à base de dados,high
 3,ANM,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',"Auto-avaliação, análise de lacunas e planejamento do PPSI","Auto-avaliação, análise de lacunas e planejamento do PPSI",high
@@ -525,50 +481,18 @@
 3,ANP,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Pagtesouro,Integração ao Pagtesouro,high
 3,ANP,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Pagtesouro,Integração ao Pagtesouro,high
 3,ANP,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Pagtesouro,Integração ao Pagtesouro,high
-3,ANS,delivery,produto Outros; eixo corrigido: '' → 'Projetos Especiais',Outros,Outros,high
-3,ANS,delivery,produto Outros; eixo corrigido: '' → 'Projetos Especiais',Outros,Outros,high
-3,ANS,delivery,produto Outros; eixo corrigido: '' → 'Projetos Especiais',Outros,Outros,high
-3,ANS,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',"Auto-avaliação, análise de lacunas e planejamento do PPSI","Auto-avaliação, análise de lacunas e planejamento do PPSI",high
-3,ANS,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',"Auto-avaliação, análise de lacunas e planejamento do PPSI","Auto-avaliação, análise de lacunas e planejamento do PPSI",high
-3,ANS,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',"Auto-avaliação, análise de lacunas e planejamento do PPSI","Auto-avaliação, análise de lacunas e planejamento do PPSI",high
-3,ANS,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',"Auto-avaliação, análise de lacunas e planejamento do PPSI","Auto-avaliação, análise de lacunas e planejamento do PPSI",high
-3,ANS,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
-3,ANS,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
-3,ANS,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
-3,ANS,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
-3,ANS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
-3,ANS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
-3,ANS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Evolução do Serviço,Evolução do Serviço,high
-3,ANS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
-3,ANS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
-3,ANS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
-3,ANS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
-3,ANS,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Implantação do Design System,Implantação do Design System,high
-3,ANS,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
-3,ANS,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Migração de APPs móveis para a loja do Gov.br,Migração de APPs móveis para a loja do Gov.br,high
 3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Integração à base de dados (OUTROS),Integração à base de dados,high
-3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Integração à base de dados (OUTROS),Integração à base de dados,high
-3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Interoperabilidade de Sistemas,Interoperabilidade de Sistemas,high
-3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Interoperabilidade de Sistemas,Interoperabilidade de Sistemas,high
-3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Interoperabilidade de Sistemas,Interoperabilidade de Sistemas,high
-3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Interoperabilidade de Sistemas,Interoperabilidade de Sistemas,high
-3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Interoperabilidade de Sistemas,Interoperabilidade de Sistemas,high
-3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Interoperabilidade de Sistemas,Interoperabilidade de Sistemas,high
-3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Interoperabilidade de Sistemas,Interoperabilidade de Sistemas,high
-3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Interoperabilidade de Sistemas,Interoperabilidade de Sistemas,high
-3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Interoperabilidade de Sistemas,Interoperabilidade de Sistemas,high
-3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Interoperabilidade de Sistemas,Interoperabilidade de Sistemas,high
-3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Interoperabilidade de Sistemas,Interoperabilidade de Sistemas,high
-3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Interoperabilidade de Sistemas,Interoperabilidade de Sistemas,high
-3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Interoperabilidade de Sistemas,Interoperabilidade de Sistemas,high
-3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Interoperabilidade de Sistemas,Interoperabilidade de Sistemas,high
-3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
-3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
-3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
-3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
-3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
-3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
-3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',"Auto-avaliação, análise de lacunas e planejamento do PPSI","Auto-avaliação, análise de lacunas e planejamento do PPSI",high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',"Auto-avaliação, análise de lacunas e planejamento do PPSI","Auto-avaliação, análise de lacunas e planejamento do PPSI",high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',"Auto-avaliação, análise de lacunas e planejamento do PPSI","Auto-avaliação, análise de lacunas e planejamento do PPSI",high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',"Auto-avaliação, análise de lacunas e planejamento do PPSI","Auto-avaliação, análise de lacunas e planejamento do PPSI",high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',"Auto-avaliação, análise de lacunas e planejamento do PPSI","Auto-avaliação, análise de lacunas e planejamento do PPSI",high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
 3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
 3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
 3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
@@ -598,6 +522,67 @@
 3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Evolução do Serviço,Evolução do Serviço,high
 3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
 3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Realização de Autodiagnóstico de Qualidade,Realização de Autodiagnóstico de Qualidade,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Realização de Autodiagnóstico de Qualidade,Realização de Autodiagnóstico de Qualidade,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Realização de Autodiagnóstico de Qualidade,Realização de Autodiagnóstico de Qualidade,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Realização de Autodiagnóstico de Qualidade,Realização de Autodiagnóstico de Qualidade,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Realização de Autodiagnóstico de Qualidade,Realização de Autodiagnóstico de Qualidade,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Realização de Autodiagnóstico de Qualidade,Realização de Autodiagnóstico de Qualidade,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Realização de Autodiagnóstico de Qualidade,Realização de Autodiagnóstico de Qualidade,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Realização de Autodiagnóstico de Qualidade,Realização de Autodiagnóstico de Qualidade,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Realização de Autodiagnóstico de Qualidade,Realização de Autodiagnóstico de Qualidade,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Realização de Autodiagnóstico de Qualidade,Realização de Autodiagnóstico de Qualidade,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Realização de Autodiagnóstico de Qualidade,Realização de Autodiagnóstico de Qualidade,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Realização de Autodiagnóstico de Qualidade,Realização de Autodiagnóstico de Qualidade,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Realização de Autodiagnóstico de Qualidade,Realização de Autodiagnóstico de Qualidade,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Realização de Autodiagnóstico de Qualidade,Realização de Autodiagnóstico de Qualidade,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Realização de Autodiagnóstico de Qualidade,Realização de Autodiagnóstico de Qualidade,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Realização de Autodiagnóstico de Qualidade,Realização de Autodiagnóstico de Qualidade,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Realização de Autodiagnóstico de Qualidade,Realização de Autodiagnóstico de Qualidade,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Realização de Autodiagnóstico de Qualidade,Realização de Autodiagnóstico de Qualidade,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Realização de Autodiagnóstico de Qualidade,Realização de Autodiagnóstico de Qualidade,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Realização de Autodiagnóstico de Qualidade,Realização de Autodiagnóstico de Qualidade,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Realização de Autodiagnóstico de Qualidade,Realização de Autodiagnóstico de Qualidade,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Realização de Autodiagnóstico de Qualidade,Realização de Autodiagnóstico de Qualidade,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Realização de Autodiagnóstico de Qualidade,Realização de Autodiagnóstico de Qualidade,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Realização de Autodiagnóstico de Qualidade,Realização de Autodiagnóstico de Qualidade,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Realização de Autodiagnóstico de Qualidade,Realização de Autodiagnóstico de Qualidade,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
 3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
 3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
 3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
@@ -608,7 +593,8 @@
 3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Pagtesouro,Integração ao Pagtesouro,high
 3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Pagtesouro,Integração ao Pagtesouro,high
 3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Pagtesouro,Integração ao Pagtesouro,high
-3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração com Assinatura Digital Gov.br,Integração com Assinatura Digital Gov.br,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Pagtesouro,Integração ao Pagtesouro,high
+3,ANTT,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Pagtesouro,Integração ao Pagtesouro,high
 3,ANVISA,delivery,produto Outros; eixo corrigido: '' → 'Projetos Especiais',Outros,Outros,high
 3,ANVISA,delivery,produto Outros; eixo corrigido: '' → 'Projetos Especiais',Outros,Outros,high
 3,ANVISA,delivery,produto Outros; eixo corrigido: '' → 'Projetos Especiais',Outros,Outros,high
@@ -1324,85 +1310,23 @@
 3,CENSIPAM,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao PagTesouro,Integração ao Pagtesouro,high
 3,CENSIPAM,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Pagtesouro,Integração ao Pagtesouro,high
 3,CENSIPAM,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Pagtesouro,Integração ao Pagtesouro,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Integração à base de dados (OUTROS),Integração à base de dados,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Integração à base de dados (OUTROS),Integração à base de dados,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Integração à base de dados (OUTROS),Integração à base de dados,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Integração à base de dados (OUTROS),Integração à base de dados,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Integração à base de dados (OUTROS),Integração à base de dados,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Integração à base de dados (OUTROS),Integração à base de dados,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Integração à base de dados (OUTROS),Integração à base de dados,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Integração à base de dados (OUTROS),Integração à base de dados,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Integração à base de dados (OUTROS),Integração à base de dados,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Integração à base de dados (OUTROS),Integração à base de dados,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Integração à base de dados (OUTROS),Integração à base de dados,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Integração à base de dados (OUTROS),Integração à base de dados,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Integração à base de dados (OUTROS),Integração à base de dados,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Integração à base de dados (OUTROS),Integração à base de dados,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Integração à base de dados (OUTROS),Integração à base de dados,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Integração à base de dados (OUTROS),Integração à base de dados,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Integração à base de dados (OUTROS),Integração à base de dados,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
+3,COAF,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',"Autoavaliação, análise de lacunas e planejamento do PPSI","Auto-avaliação, análise de lacunas e planejamento do PPSI",high
+3,COAF,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',"Autoavaliação, análise de lacunas e planejamento do PPSI","Auto-avaliação, análise de lacunas e planejamento do PPSI",high
+3,COAF,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
+3,COAF,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
+3,COAF,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Realização de Autodiagnóstico de Qualidade,Realização de Autodiagnóstico de Qualidade,high
+3,COAF,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Realização de Autodiagnóstico de Qualidade,Realização de Autodiagnóstico de Qualidade,high
+3,COAF,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Realização de Autodiagnóstico de Qualidade,Realização de Autodiagnóstico de Qualidade,high
+3,COAF,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Realização de Autodiagnóstico de Qualidade,Realização de Autodiagnóstico de Qualidade,high
+3,COAF,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
+3,COAF,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
 3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Evolução do serviço,Evolução do Serviço,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da,Integração à ferramenta de avaliação da satisfação dos usuários,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Implantação do Design System,Implantação do Design System,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Implantação do Design System,Implantação do Design System,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Implantação do Design System,Implantação do Design System,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Implantação do Design System,Implantação do Design System,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Pagtesouro,Integração ao Pagtesouro,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração com Assinatura Digital Gov.br,Integração com Assinatura Digital Gov.br,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Migração de Portal Institucional,Migração de Portal Institucional,high
-3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Migração de Serviço para Plataforma,Migração de Serviço para Plataforma Unificada,high
+3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Evolução do Serviço Digital,Evolução do Serviço,high
+3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Implantação da Experiência LabQ,Implantação da Experiência LabQ,high
+3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Implementação do VLIBRAS,Implementação do VLIBRAS,high
+3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Integração à ferramenta de avaliação da satisfação dos usuários,Integração à ferramenta de avaliação da satisfação dos usuários,high
+3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Realização de Autodiagnóstico de Qualidade,Realização de Autodiagnóstico de Qualidade,high
+3,CONAB,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
 3,CVM,delivery,eixo corrigido por cross-validation: '' → 'Governança e Gestão de Dados',Integração à base de dados (OUTROS),Integração à base de dados,high
 3,CVM,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',"Autoavaliação, análise de lacunas e planejamento do PPSI","Auto-avaliação, análise de lacunas e planejamento do PPSI",high
 3,CVM,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',"Autoavaliação, análise de lacunas e planejamento do PPSI","Auto-avaliação, análise de lacunas e planejamento do PPSI",high
@@ -1418,63 +1342,6 @@
 3,CVM,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
 3,CVM,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
 3,CVM,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',"Auto-avaliação, análise de lacunas e planejamento do","Auto-avaliação, análise de lacunas e planejamento do PPSI",high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',"Auto-avaliação, análise de lacunas e planejamento do","Auto-avaliação, análise de lacunas e planejamento do PPSI",high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',"Auto-avaliação, análise de lacunas e planejamento do","Auto-avaliação, análise de lacunas e planejamento do PPSI",high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',Implementação do PPSI,Implementação do PPSI,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Disponibilização em Acesso Digital,Disponibilização em Acesso Digital,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Evolução do Serviço,Evolução do Serviço,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Evolução do Serviço,Evolução do Serviço,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Evolução do Serviço,Evolução do Serviço,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Evolução do Serviço,Evolução do Serviço,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Evolução do Serviço,Evolução do Serviço,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Evolução do Serviço,Evolução do Serviço,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Evolução do Serviço,Evolução do Serviço,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Evolução do Serviço,Evolução do Serviço,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Evolução do Serviço,Evolução do Serviço,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Evolução do Serviço,Evolução do Serviço,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Evolução do Serviço,Evolução do Serviço,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Evolução do Serviço,Evolução do Serviço,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Evolução do Serviço,Evolução do Serviço,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Evolução do Serviço,Evolução do Serviço,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Evolução do Serviço,Evolução do Serviço,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Evolução do Serviço,Evolução do Serviço,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Evolução do Serviço,Evolução do Serviço,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Evolução do Serviço,Evolução do Serviço,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Evolução do Serviço,Evolução do Serviço,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Evolução do Serviço,Evolução do Serviço,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Implantação da Experiência LabQ,Implantação da Experiência LabQ,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Serviços Digitais e Melhoria da Qualidade',Revisão da descrição dos serviços,Revisão da descrição dos serviços,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Login Único,Integração ao Login Único,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração ao Pagtesouro,Integração ao Pagtesouro,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração com Assinatura Digital GOV.BR,Integração com Assinatura Digital Gov.br,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração com Assinatura Digital GOV.BR,Integração com Assinatura Digital Gov.br,high
-3,DNOCS,delivery,eixo corrigido por cross-validation: '' → 'Unificação de Canais Digitais',Integração com Assinatura Digital Gov.br,Integração com Assinatura Digital Gov.br,high
 3,FBN,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',"Auto-avaliação, análise de lacunas e planejamento do PPSI","Auto-avaliação, análise de lacunas e planejamento do PPSI",high
 3,FBN,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',"Auto-avaliação, análise de lacunas e planejamento do PPSI","Auto-avaliação, análise de lacunas e planejamento do PPSI",high
 3,FBN,delivery,eixo corrigido por cross-validation: '' → 'Segurança e Privacidade',"Auto-avaliação, análise de lacunas e planejamento do PPSI","Auto-avaliação, análise de lacunas e planejamento do PPSI",high
@@ -2879,31 +2746,16 @@
 4,ANEEL,risk,recuperado de header de coluna,P:provável | I:muito alto | T:mitigar,P:provável | I:muito alto | T:mitigar,medium
 4,ANM,risk,needs review,P:pouco provável | I:muito alto | T:,P:pouco provável | I:muito alto | T:,low
 4,ANP,risk,recuperado de header de coluna,P:Muito provável | I:Médio | T:mitigar,P:muito provável | I:médio | T:mitigar,medium
-4,ANS,delivery,needs review,Integração à ferramenta de avaliação da satisfação dos,Integração à ferramenta de avaliação da satisfação dos usuários,medium
-4,ANS,delivery,needs review,Integração à ferramenta de avaliação da satisfação dos,Integração à ferramenta de avaliação da satisfação dos usuários,medium
-4,ANS,delivery,needs review,Integração à ferramenta de avaliação da satisfação dos,Integração à ferramenta de avaliação da satisfação dos usuários,medium
-4,ANS,delivery,needs review,Integração à ferramenta de avaliação da satisfação dos,Integração à ferramenta de avaliação da satisfação dos usuários,medium
-4,ANS,delivery,needs review,Integração à ferramenta de avaliação da satisfação dos,Integração à ferramenta de avaliação da satisfação dos usuários,medium
-4,ANS,delivery,needs review,Integração à ferramenta de avaliação da satisfação dos,Integração à ferramenta de avaliação da satisfação dos usuários,medium
-4,ANS,delivery,needs review,Integração à ferramenta de avaliação da satisfação dos,Integração à ferramenta de avaliação da satisfação dos usuários,medium
-4,ANS,delivery,needs review,Integração à ferramenta de avaliação da satisfação dos,Integração à ferramenta de avaliação da satisfação dos usuários,medium
-4,ANS,delivery,needs review,Integração à ferramenta de avaliação da satisfação dos,Integração à ferramenta de avaliação da satisfação dos usuários,medium
-4,ANS,delivery,needs review,Integração à ferramenta de avaliação da satisfação dos,Integração à ferramenta de avaliação da satisfação dos usuários,medium
-4,ANS,delivery,needs review,Integração à ferramenta de avaliação da satisfação dos,Integração à ferramenta de avaliação da satisfação dos usuários,medium
-4,ANS,delivery,needs review,Integração à ferramenta de avaliação da satisfação dos,Integração à ferramenta de avaliação da satisfação dos usuários,medium
-4,ANS,delivery,needs review,Integração à ferramenta de avaliação da satisfação dos,Integração à ferramenta de avaliação da satisfação dos usuários,medium
-4,ANS,delivery,needs review,Integração à ferramenta de avaliação da satisfação dos,Integração à ferramenta de avaliação da satisfação dos usuários,medium
-4,ANS,delivery,needs review,Integração à ferramenta de avaliação da satisfação dos,Integração à ferramenta de avaliação da satisfação dos usuários,medium
-4,ANS,delivery,needs review,Integração à ferramenta de avaliação da satisfação dos,Integração à ferramenta de avaliação da satisfação dos usuários,medium
-4,ANS,delivery,needs review,Integração à ferramenta de avaliação da satisfação dos,Integração à ferramenta de avaliação da satisfação dos usuários,medium
-4,ANS,delivery,needs review,Integração à ferramenta de avaliação da satisfação dos,Integração à ferramenta de avaliação da satisfação dos usuários,medium
-4,ANS,risk,recuperado de header de coluna,P:provável | I:alto | T:mitigar,P:provável | I:alto | T:mitigar,medium
+4,ANS,delivery,produto Outros,Outros,Outros,high
+4,ANS,delivery,produto Outros,Outros,Outros,high
+4,ANS,delivery,produto Outros,Outros,Outros,high
+4,ANS,delivery,produto Outros,Outros,Outros,high
+4,ANS,delivery,produto Outros,Outros,Outros,high
 4,ANTAQ,risk,probabilidade: column-shift (casa em 'impacto'),P:Muito baixa | I:Baixo | T:Aceitar,P:raro | I:baixo | T:aceitar,low
 4,ANTAQ,risk,probabilidade: column-shift (casa em 'impacto'),P:Muito baixa | I:Baixo | T:Aceitar,P:raro | I:baixo | T:aceitar,low
 4,ANTAQ,risk,recuperado de header de coluna,P:Média | I:Moderado | T:Aceitar,P:provável | I:médio | T:aceitar,medium
 4,ANTAQ,risk,probabilidade: column-shift (casa em 'impacto'),P:Muito baixa | I:Baixo | T:Aceitar,P:raro | I:baixo | T:aceitar,low
-4,ANTT,delivery,needs review,Integração à base de dados(OUTROS),Integração à base de dados,medium
-4,ANTT,delivery,needs review,do framework de Privacidade e Segurança da Informação.,Adequação ao Framework de Privacidade e Segurança da Informação,medium
+4,ANTT,delivery,fuzzy=0.95; eixo corrigido: '' → 'Serviços Digitais e Melhoria da Qualidade',Evolução de Serviço,Evolução do Serviço,medium
 4,ANTT,risk,recuperado de header de coluna,P:Provável | I:Muito alto | T:Reduzir ou mitigar o risco,P:provável | I:muito alto | T:mitigar,medium
 4,CADE,delivery,needs review,"Auto-avaliação, análise de lacunas e planejamento","Auto-avaliação, análise de lacunas e planejamento do PPSI",medium
 4,CADE,delivery,needs review,"Auto-avaliação, análise de lacunas e planejamento","Auto-avaliação, análise de lacunas e planejamento do PPSI",medium
@@ -2914,32 +2766,14 @@
 4,CADE,delivery,needs review,"Auto-avaliação, análise de lacunas e planejamento","Auto-avaliação, análise de lacunas e planejamento do PPSI",medium
 4,CADE,risk,probabilidade: column-shift (casa em 'impacto'),P:Baixo | I:Alto | T:Mitigar,P:pouco provável | I:alto | T:mitigar,low
 4,CADE,risk,probabilidade: 'Médio'; probabilidade: column-shift (casa em 'impacto'),P:Médio | I:Médio | T:Mitigar,P:Médio | I:médio | T:mitigar,low
-4,CAPES,risk,risco vazio; tratamento múltiplo/composto ('mitigar; eliminar'),P:pouco provável; | I:baixo; | T:mitigar; eliminar;,P:pouco provável | I:baixo | T:mitigar; eliminar,medium
-4,CAPES,risk,risco vazio; tratamento múltiplo/composto ('transferir; aceitar'),P:provável; | I:médio; | T:transferir; aceitar;,P:provável | I:médio | T:transferir; aceitar,medium
-4,CAPES,risk,risco vazio,P:muito provável; | I:alto; | T:,P:muito provável | I:alto | T:,low
-4,CAPES,risk,risco vazio,P:praticamente certo | I:muito alto | T:,P:praticamente certo | I:muito alto | T:,low
-4,CAPES,risk,needs review,P: | I: | T:,P: | I: | T:,low
-4,CAPES,risk,needs review,P: | I: | T:,P: | I: | T:,low
-4,CAPES,risk,needs review,P: | I: | T:,P: | I: | T:,low
-4,CAPES,risk,needs review,P: | I: | T:,P: | I: | T:,low
-4,CAPES,risk,needs review,P: | I: | T:,P: | I: | T:,low
-4,CAPES,risk,needs review,P: | I: | T:,P: | I: | T:,low
-4,CAPES,risk,needs review,P: | I: | T:,P: | I: | T:,low
-4,CAPES,risk,needs review,P: | I: | T:,P: | I: | T:,low
-4,CAPES,risk,needs review,P: | I: | T:,P: | I: | T:,low
-4,CAPES,risk,needs review,P: | I: | T:,P: | I: | T:,low
-4,CAPES,risk,needs review,P: | I: | T:,P: | I: | T:,low
-4,CAPES,risk,needs review,P: | I: | T:,P: | I: | T:,low
-4,CAPES,risk,needs review,P: | I: | T:,P: | I: | T:,low
-4,CAPES,risk,needs review,P: | I: | T:,P: | I: | T:,low
-4,CAPES,risk,needs review,P: | I: | T:,P: | I: | T:,low
-4,CAPES,risk,needs review,P: | I: | T:,P: | I: | T:,low
-4,CENSIPAM,risk,needs review,P: | I: | T:,P: | I: | T:,low
 4,CGU,risk,recuperado de header de coluna,P:Pouco provável | I:Muito alto | T:Mitigar,P:pouco provável | I:muito alto | T:mitigar,medium
 4,CNPQ,risk,recuperado de header de coluna,P:Pouco provável | I:Alto | T:Mitigar,P:pouco provável | I:alto | T:mitigar,medium
-4,CONAB,delivery,needs review,Integração à base de dados do SNCR,Integração à base de dados,medium
-4,CONAB,delivery,needs review,Migração de APPs móveis para a loja do,Migração de APPs móveis para a loja do Gov.br,medium
-4,CONAB,delivery,needs review,Migração de APPs móveis para a loja do,Migração de APPs móveis para a loja do Gov.br,medium
+4,COAF,risk,needs review,P:provável Pouco | I:Muito alto | T:mitigar o risco Reduzir ou,P:pouco provável | I:muito alto | T:mitigar o risco Reduzir ou,low
+4,COAF,risk,needs review,P:Provável | I:Médio | T:mitigar o risco Reduzir ou,P:provável | I:médio | T:mitigar o risco Reduzir ou,low
+4,COAF,risk,needs review,P:Provável Pouco | I:Médio | T:mitigar o risco Reduzir ou,P:pouco provável | I:médio | T:mitigar o risco Reduzir ou,low
+4,COAF,risk,needs review,P:provável Pouco | I:Muito alto | T:mitigar o risco Reduzir ou,P:pouco provável | I:muito alto | T:mitigar o risco Reduzir ou,low
+4,COAF,risk,needs review,P:provável | I:Muito alto | T:mitigar o risco Reduzir ou,P:provável | I:muito alto | T:mitigar o risco Reduzir ou,low
+4,CODEVASF,risk,recuperado de header de coluna,P:Muito provável | I:Alto | T:Mitigar,P:muito provável | I:alto | T:mitigar,medium
 4,CVM,delivery,fuzzy=0.89; eixo corrigido: '' → 'Segurança e Privacidade',"Autoavaliação, análise de lacunas e planejamen","Auto-avaliação, análise de lacunas e planejamento do PPSI",medium
 4,CVM,delivery,fuzzy=0.89; eixo corrigido: '' → 'Segurança e Privacidade',"Autoavaliação, análise de lacunas e planejamen","Auto-avaliação, análise de lacunas e planejamento do PPSI",medium
 4,CVM,delivery,fuzzy=0.89; eixo corrigido: '' → 'Segurança e Privacidade',"Autoavaliação, análise de lacunas e planejamen","Auto-avaliação, análise de lacunas e planejamento do PPSI",medium
@@ -2948,11 +2782,6 @@
 4,CVM,risk,needs review,P: | I:Muito Alto | T:Mitigar,P: | I:muito alto | T:mitigar,low
 4,CVM,risk,needs review,P: | I:Alto | T:Mitigar,P: | I:alto | T:mitigar,low
 4,CVM,risk,needs review,P: | I:Alto | T:Mitigar,P: | I:alto | T:mitigar,low
-4,DNOCS,delivery,needs review,"Auto-avaliação, análise de lacunas e planejamento","Auto-avaliação, análise de lacunas e planejamento do PPSI",medium
-4,DNOCS,delivery,needs review,"Auto-avaliação, análise de lacunas e planejamento","Auto-avaliação, análise de lacunas e planejamento do PPSI",medium
-4,DNOCS,delivery,needs review,"Auto-avaliação, análise de lacunas e planejamento","Auto-avaliação, análise de lacunas e planejamento do PPSI",medium
-4,DNOCS,delivery,needs review,"Auto-avaliação, análise de lacunas e planejamento","Auto-avaliação, análise de lacunas e planejamento do PPSI",medium
-4,DNOCS,delivery,needs review,Integração à ferramenta de avaliação da satisfação dos,Integração à ferramenta de avaliação da satisfação dos usuários,medium
 4,FCP,delivery,fuzzy=0.92,Evolução de Serviços,Evolução do Serviço,medium
 4,FCP,delivery,fuzzy=0.92,Evolução de Serviços,Evolução do Serviço,medium
 4,FCRB,delivery,fuzzy=0.92,"Auto-avaliação, análise de lacunas e planejamento","Auto-avaliação, análise de lacunas e planejamento do PPSI",medium
@@ -2962,13 +2791,6 @@
 4,FCRB,risk,recuperado de header de coluna,P:Pouco provável | I:Muito alto | T:Compartilh ar,P:pouco provável | I:muito alto | T:transferir,medium
 4,FIOCRUZ,delivery,produto Outros,Outros,Outros,high
 4,FIOCRUZ,delivery,produto Outros,Outros,Outros,high
-4,FUNAI,delivery,fuzzy=0.90,Disponibilidade em acesso digital,Disponibilização em Acesso Digital,medium
-4,FUNAI,delivery,fuzzy=0.90,Disponibilidade em acesso digital,Disponibilização em Acesso Digital,medium
-4,FUNAI,delivery,fuzzy=0.90,Disponibilidade em acesso digital,Disponibilização em Acesso Digital,medium
-4,FUNAI,delivery,fuzzy=0.90,Disponibilidade em acesso digital,Disponibilização em Acesso Digital,medium
-4,FUNAI,delivery,fuzzy=0.90,Disponibilidade em acesso digital,Disponibilização em Acesso Digital,medium
-4,FUNAI,delivery,fuzzy=0.90,Disponibilidade em acesso digital,Disponibilização em Acesso Digital,medium
-4,FUNAI,delivery,fuzzy=0.90,Disponibilidade em acesso digital,Disponibilização em Acesso Digital,medium
 4,FUNARTE,delivery,needs review,Integração à base de dados do,Integração à base de dados,medium
 4,FUNARTE,delivery,needs review,Integração à base de dados do,Integração à base de dados,medium
 4,FUNARTE,delivery,needs review,Integração à base de dados do,Integração à base de dados,medium
@@ -3271,6 +3093,9 @@
 4,PGFN,delivery,produto Outros,Outros,Outros,high
 4,PGFN,delivery,produto Outros,Outros,Outros,high
 4,PGFN,delivery,fuzzy=0.94,Revisão da descrição dos serv,Revisão da descrição dos serviços,medium
+4,PRF,risk,probabilidade: 'RARO POUCO',P:RARO POUCO | I:ALTO | T:MITIGAR,P:RARO POUCO | I:alto | T:mitigar,low
+4,PRF,risk,probabilidade: 'RARO POUCO',P:RARO POUCO | I:ALTO | T:MITIGAR,P:RARO POUCO | I:alto | T:mitigar,low
+4,PRF,risk,probabilidade fuzzy (0.82),P:POUCO PROVÁVEL POUCO | I:MÉDIO | T:MITIGAR,P:pouco provável | I:médio | T:mitigar,medium
 4,SGPR,risk,recuperado de header de coluna,P:pouco provável | I:muito alto | T:mitigar,P:pouco provável | I:muito alto | T:mitigar,medium
 4,SUSEP,risk,needs review,P:3 | I:3 | T:,P:provável | I:médio | T:,low
 4,SUSEP,risk,needs review,P:2 | I:3 | T:,P:pouco provável | I:médio | T:,low

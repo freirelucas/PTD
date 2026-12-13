@@ -1,29 +1,29 @@
 {
   "schema_version": 1,
-  "timestamp_utc": "2026-07-10T13:19:54+00:00",
+  "timestamp_utc": "2026-12-13T22:16:37+00:00",
   "counts": {
-    "orgaos": 95,
-    "entregas": 5168,
-    "riscos": 704,
-    "errors": 10,
-    "needs_review_entregas": 3164,
-    "needs_review_riscos": 108
+    "orgaos": 96,
+    "entregas": 5125,
+    "riscos": 674,
+    "errors": 11,
+    "needs_review_entregas": 2999,
+    "needs_review_riscos": 97
   },
   "canonization": {
     "probabilidade": {
-      "ok": 670,
-      "total": 704,
-      "rate": 0.9517
+      "ok": 655,
+      "total": 674,
+      "rate": 0.9718
     },
     "impacto": {
-      "ok": 674,
-      "total": 704,
-      "rate": 0.9574
+      "ok": 661,
+      "total": 674,
+      "rate": 0.9807
     },
     "tratamento": {
-      "ok": 651,
-      "total": 704,
-      "rate": 0.9247
+      "ok": 634,
+      "total": 674,
+      "rate": 0.9407
     }
   },
   "non_canonical_top20": {
@@ -31,6 +31,10 @@
       {
         "value": "Médio",
         "count": 7
+      },
+      {
+        "value": "RARO POUCO",
+        "count": 3
       },
       {
         "value": "1-Alto",
@@ -92,6 +96,14 @@
       }
     ],
     "tratamento": [
+      {
+        "value": "mitigar o risco Reduzir ou",
+        "count": 6
+      },
+      {
+        "value": "Reduzir ou mitigar o risco Reduzir ou",
+        "count": 1
+      },
       {
         "value": "Avaliar o impacto de cada cenário no Plano de",
         "count": 1
@@ -163,33 +175,29 @@
       {
         "value": "Fortalecer a conformidade com a LGPD e a melhoria contínua do fluxo de tratamento dos dados. 15. Implementação dos controles previstos nos frameworks do PPSI. 16. Alinhamento com os princípios, objetivos e iniciativas da EFGD e com a legislação relativa ao atendimento aos usuários dos serviços públicos.",
         "count": 1
-      },
-      {
-        "value": "Identificaçã o de dependênci as com fornecedor es para o planejamen to preventivo para a contratação ou migração de soluções visando a continuidad e do negócio;",
-        "count": 1
       }
     ]
   },
   "distributions_normalized": {
     "probabilidade": {
-      "raro": 38,
-      "pouco provável": 271,
+      "raro": 34,
+      "pouco provável": 261,
       "provável": 265,
-      "praticamente certo": 25,
-      "muito provável": 71,
+      "praticamente certo": 23,
+      "muito provável": 72,
       "1-Alto": 1,
       "Médio": 7,
-      "": 24,
+      "": 6,
       "Medio": 1,
-      "rência": 1
+      "rência": 1,
+      "RARO POUCO": 3
     },
     "impacto": {
-      "médio": 183,
-      "baixo": 56,
-      "alto": 288,
-      "muito alto": 146,
-      "muito baixo": 1,
-      "": 19,
+      "médio": 175,
+      "baixo": 58,
+      "alto": 289,
+      "muito alto": 139,
+      "": 2,
       "Investir em programas de capacitação e treinamento para as equipes de TI existentes, aprimorando suas habilidades e conheciment os em tecnologias emergentes.": 1,
       "Desenvolver planos de contingência detalhados para lidar com falhas ou interrupções nos serviços dos": 1,
       "estabelecer canais de comunicação direta para garantir o alinhamento de expectativas e a troca de informações": 1,
@@ -203,15 +211,15 @@
       "Sensibiliza ção das áreas de negócio para a importância do plano digital; Prospecçã o de formas alternativas para viabilizar a composiçã": 1
     },
     "tratamento": {
-      "transferir": 21,
-      "mitigar": 542,
-      "aceitar": 68,
+      "transferir": 19,
+      "mitigar": 530,
+      "aceitar": 67,
       "mitigar; transferir": 4,
       "transferir; transferir": 1,
       "eliminar": 13,
-      "": 34,
-      "mitigar; eliminar": 1,
-      "transferir; aceitar": 1,
+      "": 14,
+      "mitigar o risco Reduzir ou": 6,
+      "Reduzir ou mitigar o risco Reduzir ou": 1,
       "Avaliar o impacto de cada cenário no Plano de": 1,
       "- Sensibilização para apoio da alta administração; | - Alinhamento contínuo com as diretrizes do governo. | - Monitoramento das propostas legislativas e participação": 1,
       "orçamento digital. | - Adoção de princípios de acessibilidade digital": 1,
@@ -236,44 +244,44 @@
   "thresholds": {
     "max_entregas": {
       "limit": 5700,
-      "actual": 5168,
+      "actual": 5125,
       "passed": true
     },
     "max_riscos": {
       "limit": 780,
-      "actual": 704,
+      "actual": 674,
       "passed": true
     },
     "min_prob_canonica_ratio": {
       "limit": 0.85,
-      "actual": 0.9517,
+      "actual": 0.9718,
       "passed": true
     },
     "min_imp_canonica_ratio": {
       "limit": 0.85,
-      "actual": 0.9574,
+      "actual": 0.9807,
       "passed": true
     },
     "min_trat_canonica_ratio": {
       "limit": 0.8,
-      "actual": 0.9247,
+      "actual": 0.9407,
       "passed": true
     }
   },
   "all_thresholds_passed": true,
   "output_checksums_md5": {
-    "risks.csv": "f4ad6fb75420280198dabb4f62f7c31c",
-    "deliveries.csv": "eed645ca24678b3e9bd447b422428341",
-    "organs.csv": "94be47507d7395b5f168d147d1dc7f66",
-    "risks.json": "cd9313d564f2c51587980068b2cb34f4",
-    "deliveries.json": "46b63e2e4375605a8dedcc6b94cf25a8",
-    "statistics_summary.json": "b3ad7b025b9d0f9df88db25c55a71bd2",
-    "error_report.csv": "6360a261c8d94091d47a38f87fe3d5e6"
+    "risks.csv": "d6af537f977904f7d03cb1bfa878eeba",
+    "deliveries.csv": "5e19d92801dbecafb030113ed7a7a157",
+    "organs.csv": "1f4623acd2ee2b3c6abdf7745c629ed7",
+    "risks.json": "c5f4ee54a3cfd794c906527fe73592ba",
+    "deliveries.json": "6999ee50068ad95582ed3953a7bc559c",
+    "statistics_summary.json": "09538c2634e3f5debf42c5adb799fd4c",
+    "error_report.csv": "9229dc176a29aae8d9f63cc2e20889a4"
   },
   "checkpoint_fingerprints": {
-    "deliveries_raw": "b346de1960e6",
-    "deliveries_standardized": "2ca19a9bbadb",
-    "risks_raw": "6b5b5465b040",
-    "risks_standardized": "022314afa556"
+    "deliveries_raw": "db70501dbbf3",
+    "deliveries_standardized": "6e292c0885cb",
+    "risks_raw": "3dd8eee87081",
+    "risks_standardized": "19ada12b2cd6"
   }
 }

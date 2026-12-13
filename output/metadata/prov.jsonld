@@ -19,149 +19,149 @@
       "prov:label": "PTDs publicados no portal SGD/MGI"
     },
     {
-      "@id": "https://freirelucas.github.io/PTD#execucao-2026-07-10",
+      "@id": "https://freirelucas.github.io/PTD#execucao-2026-12-13",
       "@type": "prov:Activity",
       "prov:label": "Extração, padronização e exportação do corpus",
-      "prov:endedAtTime": "2026-07-10",
+      "prov:endedAtTime": "2026-12-13",
       "prov:wasAssociatedWith": {
         "@id": "https://freirelucas.github.io/PTD#pipeline"
       },
       "prov:used": {
         "@id": "https://www.gov.br/governodigital/pt-br/estrategias-e-governanca-digital/planos-de-transformacao-digital"
       },
-      "ptd:commit": "1fe31ba717a46db3c802d5b079140181b54d0f1b"
+      "ptd:commit": "293eccc286885d5708a6d0ecd940f000a6b4062e"
     },
     {
       "@id": "https://freirelucas.github.io/PTD/output/coverage_summary.csv",
       "@type": "prov:Entity",
       "prov:label": "coverage_summary.csv",
       "prov:wasGeneratedBy": {
-        "@id": "https://freirelucas.github.io/PTD#execucao-2026-07-10"
+        "@id": "https://freirelucas.github.io/PTD#execucao-2026-12-13"
       },
       "prov:wasDerivedFrom": {
         "@id": "https://www.gov.br/governodigital/pt-br/estrategias-e-governanca-digital/planos-de-transformacao-digital"
       },
-      "ptd:sha256": "f9b8028c7007aebf993de028b9e082447055ed3ed88a3b28d1e5d47409afe880"
+      "ptd:sha256": "bd0bdf92860a3ac84d57cf7681c5e341b2b98db5ba37185d30964d696137bef6"
     },
     {
       "@id": "https://freirelucas.github.io/PTD/output/deliveries.csv",
       "@type": "prov:Entity",
       "prov:label": "deliveries.csv",
       "prov:wasGeneratedBy": {
-        "@id": "https://freirelucas.github.io/PTD#execucao-2026-07-10"
+        "@id": "https://freirelucas.github.io/PTD#execucao-2026-12-13"
       },
       "prov:wasDerivedFrom": {
         "@id": "https://www.gov.br/governodigital/pt-br/estrategias-e-governanca-digital/planos-de-transformacao-digital"
       },
-      "ptd:sha256": "cfb5fc0f463c7c8f352797e1306fe82858de36fd8ecdfb6fd36961a5d2bfa75c"
+      "ptd:sha256": "61d347644c3bc3eb4251181a7d904e48f37712714bc8b6921ec2e31fe11f5fdb"
     },
     {
       "@id": "https://freirelucas.github.io/PTD/output/deliveries.json",
       "@type": "prov:Entity",
       "prov:label": "deliveries.json",
       "prov:wasGeneratedBy": {
-        "@id": "https://freirelucas.github.io/PTD#execucao-2026-07-10"
+        "@id": "https://freirelucas.github.io/PTD#execucao-2026-12-13"
       },
       "prov:wasDerivedFrom": {
         "@id": "https://www.gov.br/governodigital/pt-br/estrategias-e-governanca-digital/planos-de-transformacao-digital"
       },
-      "ptd:sha256": "1e5e7973a2c7a76a3fc514f1db7ea00ca23b90c064710e6b449ed622372be278"
+      "ptd:sha256": "1b37534d8bdb5c4c39165ed5f0607266be88745eeb6b715b680489e2c178a931"
     },
     {
       "@id": "https://freirelucas.github.io/PTD/output/error_report.csv",
       "@type": "prov:Entity",
       "prov:label": "error_report.csv",
       "prov:wasGeneratedBy": {
-        "@id": "https://freirelucas.github.io/PTD#execucao-2026-07-10"
+        "@id": "https://freirelucas.github.io/PTD#execucao-2026-12-13"
       },
       "prov:wasDerivedFrom": {
         "@id": "https://www.gov.br/governodigital/pt-br/estrategias-e-governanca-digital/planos-de-transformacao-digital"
       },
-      "ptd:sha256": "c2df9473c671c75f1d3c07168b03f06cece9d5a338e83bd2103bb770db38c682"
+      "ptd:sha256": "3b60b4fa550ec73c24dbd4fed4f44723d5d7a16233ca75e8a86354b282d0d0bf"
     },
     {
       "@id": "https://freirelucas.github.io/PTD/output/organs.csv",
       "@type": "prov:Entity",
       "prov:label": "organs.csv",
       "prov:wasGeneratedBy": {
-        "@id": "https://freirelucas.github.io/PTD#execucao-2026-07-10"
+        "@id": "https://freirelucas.github.io/PTD#execucao-2026-12-13"
       },
       "prov:wasDerivedFrom": {
         "@id": "https://www.gov.br/governodigital/pt-br/estrategias-e-governanca-digital/planos-de-transformacao-digital"
       },
-      "ptd:sha256": "11c7c1b8e61fb83ea5f7fd8aa6b88955c56e66b2d1a60291c730ac0cba55bd33"
+      "ptd:sha256": "76e2eac22f2349ae10a7d9f8de601573adbf439fa1769ce823c72adfffbbd31c"
     },
     {
       "@id": "https://freirelucas.github.io/PTD/output/pdf_metadata.csv",
       "@type": "prov:Entity",
       "prov:label": "pdf_metadata.csv",
       "prov:wasGeneratedBy": {
-        "@id": "https://freirelucas.github.io/PTD#execucao-2026-07-10"
+        "@id": "https://freirelucas.github.io/PTD#execucao-2026-12-13"
       },
       "prov:wasDerivedFrom": {
         "@id": "https://www.gov.br/governodigital/pt-br/estrategias-e-governanca-digital/planos-de-transformacao-digital"
       },
-      "ptd:sha256": "637e8dea7f162389dca7957f0bd1aaf24cf3c00aee91abcb7e477eb4370f5776"
+      "ptd:sha256": "879ede27f7d75db332643bacf7f5dad03b2a180738da6f56f72cce3de6dd2bf4"
     },
     {
       "@id": "https://freirelucas.github.io/PTD/output/review_queue.csv",
       "@type": "prov:Entity",
       "prov:label": "review_queue.csv",
       "prov:wasGeneratedBy": {
-        "@id": "https://freirelucas.github.io/PTD#execucao-2026-07-10"
+        "@id": "https://freirelucas.github.io/PTD#execucao-2026-12-13"
       },
       "prov:wasDerivedFrom": {
         "@id": "https://www.gov.br/governodigital/pt-br/estrategias-e-governanca-digital/planos-de-transformacao-digital"
       },
-      "ptd:sha256": "45aadc8eff71e2adc2ced2d9fa7bbb21da0c54148bc571ea7963bcf21238c82d"
+      "ptd:sha256": "98833024f59680fb31e31bc55542976feac8febf2c326a7cef5d401b36610c09"
     },
     {
       "@id": "https://freirelucas.github.io/PTD/output/risks.csv",
       "@type": "prov:Entity",
       "prov:label": "risks.csv",
       "prov:wasGeneratedBy": {
-        "@id": "https://freirelucas.github.io/PTD#execucao-2026-07-10"
+        "@id": "https://freirelucas.github.io/PTD#execucao-2026-12-13"
       },
       "prov:wasDerivedFrom": {
         "@id": "https://www.gov.br/governodigital/pt-br/estrategias-e-governanca-digital/planos-de-transformacao-digital"
       },
-      "ptd:sha256": "6d31344d3de8726928a9d3ffb61b18d7c4d058481b551a890f77caf72f0cdc97"
+      "ptd:sha256": "1cff339d1bee1343f35588362aee9befd8fc1c2302daa50b79efa980c5198da9"
     },
     {
       "@id": "https://freirelucas.github.io/PTD/output/risks.json",
       "@type": "prov:Entity",
       "prov:label": "risks.json",
       "prov:wasGeneratedBy": {
-        "@id": "https://freirelucas.github.io/PTD#execucao-2026-07-10"
+        "@id": "https://freirelucas.github.io/PTD#execucao-2026-12-13"
       },
       "prov:wasDerivedFrom": {
         "@id": "https://www.gov.br/governodigital/pt-br/estrategias-e-governanca-digital/planos-de-transformacao-digital"
       },
-      "ptd:sha256": "4361cd99a9265bace2bc8537b38c3b301467613aaebfc736a12d1474b2fd8e9f"
+      "ptd:sha256": "b50213b5cd937da0a44aa480a1f6aa7edbb3b3373bf3c59c67a2b7f7d54d9eee"
     },
     {
       "@id": "https://freirelucas.github.io/PTD/output/statistics_summary.json",
       "@type": "prov:Entity",
       "prov:label": "statistics_summary.json",
       "prov:wasGeneratedBy": {
-        "@id": "https://freirelucas.github.io/PTD#execucao-2026-07-10"
+        "@id": "https://freirelucas.github.io/PTD#execucao-2026-12-13"
       },
       "prov:wasDerivedFrom": {
         "@id": "https://www.gov.br/governodigital/pt-br/estrategias-e-governanca-digital/planos-de-transformacao-digital"
       },
-      "ptd:sha256": "43d71b157fc30bd216214eb0e8eab6d0b903fa22018375de340a4d2c083a9682"
+      "ptd:sha256": "cdd827747f9cdb60f18cb31b3af0223cfd5b23010eb9f978a6693ae271d8c025"
     },
     {
       "@id": "https://freirelucas.github.io/PTD/output/vocabulary_mapping.csv",
       "@type": "prov:Entity",
       "prov:label": "vocabulary_mapping.csv",
       "prov:wasGeneratedBy": {
-        "@id": "https://freirelucas.github.io/PTD#execucao-2026-07-10"
+        "@id": "https://freirelucas.github.io/PTD#execucao-2026-12-13"
       },
       "prov:wasDerivedFrom": {
         "@id": "https://www.gov.br/governodigital/pt-br/estrategias-e-governanca-digital/planos-de-transformacao-digital"
       },
-      "ptd:sha256": "36332f375d2550d4ca3f26b1592496da025dfcca58fb41235c401fb3fc532774"
+      "ptd:sha256": "9e044480b119590520f8bfec286e77eb6385c863beba91aa67c30ca1ac08cc33"
     }
   ]
 }

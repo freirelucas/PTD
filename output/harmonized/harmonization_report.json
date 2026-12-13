@@ -1,14 +1,14 @@
 {
   "gerado_de": "output/*.csv",
-  "total_alteracoes": 47,
+  "total_alteracoes": 55,
   "por_motivo": {
-    "multiplos_valores": 6,
+    "multiplos_valores": 4,
     "deduplicado": 1,
-    "column_bleed": 40
+    "column_bleed": 50
   },
   "por_tabela": {
     "organs": 0,
-    "risks": 47,
+    "risks": 55,
     "deliveries": 0
   },
   "alteracoes": {
@@ -55,7 +55,7 @@
         "motivo": "deduplicado"
       },
       {
-        "row": 173,
+        "row": 159,
         "orgao": "CADE",
         "campo": "probabilidade_normalizada",
         "original_normalizado": "1-Alto",
@@ -63,7 +63,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 176,
+        "row": 162,
         "orgao": "CADE",
         "campo": "probabilidade_normalizada",
         "original_normalizado": "Médio",
@@ -71,7 +71,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 177,
+        "row": 163,
         "orgao": "CADE",
         "campo": "probabilidade_normalizada",
         "original_normalizado": "Médio",
@@ -79,23 +79,63 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 179,
-        "orgao": "CAPES",
+        "row": 216,
+        "orgao": "COAF",
         "campo": "tratamento_normalizado",
-        "original_normalizado": "mitigar; eliminar",
+        "original_normalizado": "mitigar o risco Reduzir ou",
         "harmonizado": "",
-        "motivo": "multiplos_valores"
+        "motivo": "column_bleed"
       },
       {
-        "row": 180,
-        "orgao": "CAPES",
+        "row": 217,
+        "orgao": "COAF",
         "campo": "tratamento_normalizado",
-        "original_normalizado": "transferir; aceitar",
+        "original_normalizado": "Reduzir ou mitigar o risco Reduzir ou",
         "harmonizado": "",
-        "motivo": "multiplos_valores"
+        "motivo": "column_bleed"
       },
       {
-        "row": 271,
+        "row": 219,
+        "orgao": "COAF",
+        "campo": "tratamento_normalizado",
+        "original_normalizado": "mitigar o risco Reduzir ou",
+        "harmonizado": "",
+        "motivo": "column_bleed"
+      },
+      {
+        "row": 220,
+        "orgao": "COAF",
+        "campo": "tratamento_normalizado",
+        "original_normalizado": "mitigar o risco Reduzir ou",
+        "harmonizado": "",
+        "motivo": "column_bleed"
+      },
+      {
+        "row": 222,
+        "orgao": "COAF",
+        "campo": "tratamento_normalizado",
+        "original_normalizado": "mitigar o risco Reduzir ou",
+        "harmonizado": "",
+        "motivo": "column_bleed"
+      },
+      {
+        "row": 224,
+        "orgao": "COAF",
+        "campo": "tratamento_normalizado",
+        "original_normalizado": "mitigar o risco Reduzir ou",
+        "harmonizado": "",
+        "motivo": "column_bleed"
+      },
+      {
+        "row": 225,
+        "orgao": "COAF",
+        "campo": "tratamento_normalizado",
+        "original_normalizado": "mitigar o risco Reduzir ou",
+        "harmonizado": "",
+        "motivo": "column_bleed"
+      },
+      {
+        "row": 255,
         "orgao": "DNOCS",
         "campo": "tratamento_normalizado",
         "original_normalizado": "Avaliar o impacto de cada cenário no Plano de",
@@ -103,7 +143,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 276,
+        "row": 260,
         "orgao": "DNOCS",
         "campo": "impacto_normalizado",
         "original_normalizado": "Investir em programas de capacitação e treinamento para as equipes de TI existentes, aprimorando suas habilidades e conheciment os em tecnologias emergentes.",
@@ -111,7 +151,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 278,
+        "row": 262,
         "orgao": "DNOCS",
         "campo": "impacto_normalizado",
         "original_normalizado": "Desenvolver planos de contingência detalhados para lidar com falhas ou interrupções nos serviços dos",
@@ -119,7 +159,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 280,
+        "row": 264,
         "orgao": "DNOCS",
         "campo": "impacto_normalizado",
         "original_normalizado": "estabelecer canais de comunicação direta para garantir o alinhamento de expectativas e a troca de informações",
@@ -127,7 +167,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 284,
+        "row": 268,
         "orgao": "DNOCS",
         "campo": "impacto_normalizado",
         "original_normalizado": "Documentar e comunicar claramente o impacto de qualquer mudança estratégica no PTD, buscando soluções colaborativas para minimizar os efeitos adversos",
@@ -135,7 +175,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 288,
+        "row": 272,
         "orgao": "DNOCS",
         "campo": "impacto_normalizado",
         "original_normalizado": "Implantar controles de acesso rigorosos, limitando o acesso a dados apenas a usuários autorizados",
@@ -143,7 +183,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 289,
+        "row": 273,
         "orgao": "DNOCS",
         "campo": "impacto_normalizado",
         "original_normalizado": "Implementar um sistema de gestão do conheciment o para documentar e compartilhar as melhores práticas, os",
@@ -151,7 +191,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 359,
+        "row": 328,
         "orgao": "IBAMA",
         "campo": "probabilidade_normalizada",
         "original_normalizado": "Médio",
@@ -159,7 +199,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 385,
+        "row": 354,
         "orgao": "INMETRO",
         "campo": "probabilidade_normalizada",
         "original_normalizado": "Médio",
@@ -167,7 +207,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 386,
+        "row": 355,
         "orgao": "INMETRO",
         "campo": "probabilidade_normalizada",
         "original_normalizado": "Médio",
@@ -175,7 +215,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 388,
+        "row": 357,
         "orgao": "INMETRO",
         "campo": "probabilidade_normalizada",
         "original_normalizado": "Médio",
@@ -183,7 +223,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 389,
+        "row": 358,
         "orgao": "INMETRO",
         "campo": "probabilidade_normalizada",
         "original_normalizado": "Medio",
@@ -191,7 +231,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 390,
+        "row": 359,
         "orgao": "INMETRO",
         "campo": "probabilidade_normalizada",
         "original_normalizado": "Médio",
@@ -199,7 +239,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 523,
+        "row": 492,
         "orgao": "MJSP",
         "campo": "probabilidade_normalizada",
         "original_normalizado": "rência",
@@ -207,7 +247,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 541,
+        "row": 510,
         "orgao": "MMULHERES",
         "campo": "tratamento_normalizado",
         "original_normalizado": "- Sensibilização para apoio da alta administração; | - Alinhamento contínuo com as diretrizes do governo. | - Monitoramento das propostas legislativas e participação",
@@ -215,7 +255,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 542,
+        "row": 511,
         "orgao": "MMULHERES",
         "campo": "tratamento_normalizado",
         "original_normalizado": "orçamento digital. | - Adoção de princípios de acessibilidade digital",
@@ -223,7 +263,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 543,
+        "row": 512,
         "orgao": "MMULHERES",
         "campo": "tratamento_normalizado",
         "original_normalizado": "- Parcerias estratégicas para expansão da infraestrutura | digital. | - Criação de estratégias de acesso inclusivo",
@@ -231,7 +271,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 544,
+        "row": 513,
         "orgao": "MMULHERES",
         "campo": "tratamento_normalizado",
         "original_normalizado": "acessibilidade; | - Campanhas de conscientização. | - Aprimoramento das políticas de conformidade com a | LGPD e ao PPSI",
@@ -239,7 +279,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 545,
+        "row": 514,
         "orgao": "MMULHERES",
         "campo": "tratamento_normalizado",
         "original_normalizado": "- Implementação de protocolos avançados de proteção; | - Monitoramento contínuo de ameaças. | - Sensibilização da alta administração para priorização de",
@@ -247,7 +287,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 546,
+        "row": 515,
         "orgao": "MMULHERES",
         "campo": "tratamento_normalizado",
         "original_normalizado": "- Desenvolvimento de soluções internas; | - Planejamento de migração tecnológica sustentável. | - Reuniões estratégicas de alinhamento com a alta | administração",
@@ -255,7 +295,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 547,
+        "row": 516,
         "orgao": "MMULHERES",
         "campo": "tratamento_normalizado",
         "original_normalizado": "- Desenvolvimento de plataformas adaptáveis a diferentes | contextos socioculturais. | - Sensibilização e capacitação das equipes",
@@ -263,7 +303,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 548,
+        "row": 517,
         "orgao": "MMULHERES",
         "campo": "tratamento_normalizado",
         "original_normalizado": "- Estratégias de governança de dados eficazes; | - Adoção de protocolos de segurança cibernética. | - Capacitação contínua dos servidores",
@@ -271,7 +311,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 550,
+        "row": 519,
         "orgao": "MMULHERES",
         "campo": "tratamento_normalizado",
         "original_normalizado": "- Parcerias interministeriais para alinhamento técnico. | - Documentação robusta dos processos e entregas",
@@ -279,7 +319,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 552,
+        "row": 521,
         "orgao": "MMULHERES",
         "campo": "tratamento_normalizado",
         "original_normalizado": "- Fortalecimento da institucionalização das políticas | digitais. | - Mapeamento e priorização de investimentos",
@@ -287,7 +327,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 553,
+        "row": 522,
         "orgao": "MMULHERES",
         "campo": "tratamento_normalizado",
         "original_normalizado": "ativa em discussões estratégicas; | - Reporte à alta administração. | - Desenvolvimento de iniciativas de capacitação digital; | - Criação de canais híbridos de atendimento para garantir",
@@ -295,7 +335,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 554,
+        "row": 523,
         "orgao": "MMULHERES",
         "campo": "tratamento_normalizado",
         "original_normalizado": "- Parcerias com instituições para oferta de treinamentos; | - Planejamento de contratações estratégicas. | - Diversificação de fornecedores",
@@ -303,7 +343,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 555,
+        "row": 524,
         "orgao": "MMULHERES",
         "campo": "tratamento_normalizado",
         "original_normalizado": "- Design inclusivo; | - Testes com usuárias reais.",
@@ -311,7 +351,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 556,
+        "row": 525,
         "orgao": "MMULHERES",
         "campo": "tratamento_normalizado",
         "original_normalizado": "- Governança bem definida; | - Comunicação contínua. | - Fortalecimento da segurança cibernética",
@@ -319,7 +359,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 557,
+        "row": 526,
         "orgao": "MMULHERES",
         "campo": "tratamento_normalizado",
         "original_normalizado": "- Relatórios periódicos demonstrando impacto e ganhos | das iniciativas. | - Adoção de padrões abertos de integração",
@@ -327,7 +367,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 559,
+        "row": 528,
         "orgao": "MPA",
         "campo": "tratamento_normalizado",
         "original_normalizado": "Reuniões periódicas de acompanhamento e reportar continuamente a alta gestão. 4. Prospecção de formas alternativas para a composição da força de trabalho. 7. Alinhamento com as estratégias e planos de Governo. 9. Reuniões periódicas de divulgação de informações do Plano e entregas realizadas.",
@@ -335,7 +375,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 572,
+        "row": 541,
         "orgao": "MPA",
         "campo": "tratamento_normalizado",
         "original_normalizado": "Fortalecer a conformidade com a LGPD e a melhoria contínua do fluxo de tratamento dos dados. 15. Implementação dos controles previstos nos frameworks do PPSI. 16. Alinhamento com os princípios; objetivos e iniciativas da EFGD e com a legislação relativa ao atendimento aos usuários dos serviços públicos.",
@@ -343,7 +383,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 592,
+        "row": 561,
         "orgao": "MPOR",
         "campo": "impacto_normalizado",
         "original_normalizado": "Prospecçã o de formas alternativas para viabilizar a composiçã o e a manutençã o da força de trabalho; Utilizar melhores práticas de gerenciame nto de projetos registrando as etapas.",
@@ -351,7 +391,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 594,
+        "row": 563,
         "orgao": "MPOR",
         "campo": "impacto_normalizado",
         "original_normalizado": "Identificaçã o de dependênci as com fornecedor es para o planejamen to preventivo para a contratação ou migração de soluções visando a continuidad e do negócio;",
@@ -359,7 +399,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 594,
+        "row": 563,
         "orgao": "MPOR",
         "campo": "tratamento_normalizado",
         "original_normalizado": "Identificaçã o de dependênci as com fornecedor es para o planejamen to preventivo para a contratação ou migração de soluções visando a continuidad e do negócio",
@@ -367,7 +407,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 595,
+        "row": 564,
         "orgao": "MPOR",
         "campo": "impacto_normalizado",
         "original_normalizado": "Governanç a bem definida, com alinhament o estratégico,",
@@ -375,7 +415,7 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 598,
+        "row": 567,
         "orgao": "MPOR",
         "campo": "impacto_normalizado",
         "original_normalizado": "Negociar para minimizar os impactos; Identificaçã o de dependênci as com fornecedor es para o planejamen to preventivo para a contratação ou migração de soluções visando a",
@@ -383,10 +423,34 @@
         "motivo": "column_bleed"
       },
       {
-        "row": 605,
+        "row": 574,
         "orgao": "MPOR",
         "campo": "impacto_normalizado",
         "original_normalizado": "Sensibiliza ção das áreas de negócio para a importância do plano digital; Prospecçã o de formas alternativas para viabilizar a composiçã",
+        "harmonizado": "",
+        "motivo": "column_bleed"
+      },
+      {
+        "row": 639,
+        "orgao": "PRF",
+        "campo": "probabilidade_normalizada",
+        "original_normalizado": "RARO POUCO",
+        "harmonizado": "",
+        "motivo": "column_bleed"
+      },
+      {
+        "row": 644,
+        "orgao": "PRF",
+        "campo": "probabilidade_normalizada",
+        "original_normalizado": "RARO POUCO",
+        "harmonizado": "",
+        "motivo": "column_bleed"
+      },
+      {
+        "row": 647,
+        "orgao": "PRF",
+        "campo": "probabilidade_normalizada",
+        "original_normalizado": "RARO POUCO",
         "harmonizado": "",
         "motivo": "column_bleed"
       }
