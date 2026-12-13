@@ -110,12 +110,15 @@ def build_idf(docs: list) -> dict:
 def cosine(c1: Counter, c2: Counter, idf: dict) -> float:
     # Somas em ordem LEXICOGRÁFICA: a ordem de iteração de sets/dicts varia
     # com o hash seed e mudaria o arredondamento float entre execuções —
-    # quebraria o modo --check (determinismo bit a bit).
+    # quebraria o modo --check (determinismo bit a bit). math.fsum (soma
+    # corretamente arredondada) em vez de sum(): o sum() de floats mudou no
+    # Python 3.12 (soma compensada), e o medoide virava em quase-empates
+    # conforme a versão (3.11 na CI × 3.13 local).
     v1 = {t: n * idf.get(t, 0.0) for t, n in c1.items()}
     v2 = {t: n * idf.get(t, 0.0) for t, n in c2.items()}
-    dot = sum(v1[t] * v2[t] for t in sorted(v1.keys() & v2.keys()))
-    n1 = math.sqrt(sum(v1[t] * v1[t] for t in sorted(v1)))
-    n2 = math.sqrt(sum(v2[t] * v2[t] for t in sorted(v2)))
+    dot = math.fsum(v1[t] * v2[t] for t in sorted(v1.keys() & v2.keys()))
+    n1 = math.sqrt(math.fsum(v1[t] * v1[t] for t in sorted(v1)))
+    n2 = math.sqrt(math.fsum(v2[t] * v2[t] for t in sorted(v2)))
     return dot / (n1 * n2) if n1 and n2 else 0.0
 
 
@@ -127,8 +130,8 @@ def medoid(tok_by_sigla: dict, idf: dict) -> str:
     counters = {s: Counter(tok_by_sigla[s]) for s in siglas}
     best, best_avg = siglas[0], -1.0
     for s in siglas:
-        avg = sum(cosine(counters[s], counters[o], idf)
-                  for o in siglas if o != s) / (len(siglas) - 1)
+        avg = math.fsum(cosine(counters[s], counters[o], idf)
+                        for o in siglas if o != s) / (len(siglas) - 1)
         if avg > best_avg:
             best, best_avg = s, avg
     return best
