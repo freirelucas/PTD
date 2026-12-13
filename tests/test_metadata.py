@@ -134,6 +134,12 @@ def test_schema_org_has_vcge_theme(citation, manifest):
 def test_schema_org_no_duplicate_status_key(citation, manifest):
     # Regressão: 'creativeWorkStatus' estava duplicado.
     so = bm.build_schema_org(citation, manifest)
+    assert so["creativeWorkStatus"] == "Publicado"
+
+
+def test_schema_org_status_follows_version(citation, manifest):
+    # Status deriva da versão do CITATION.cff: "-preview" → preliminar.
+    so = bm.build_schema_org({**citation, "version": "0.1.0-preview"}, manifest)
     assert so["creativeWorkStatus"] == "Versão preliminar"
 
 

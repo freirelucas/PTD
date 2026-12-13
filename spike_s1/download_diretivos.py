@@ -81,6 +81,14 @@ def main() -> int:
         time.sleep(DELAY)
 
     report["skipped_no_url"] = [r["sigla"] for r in rows if not r.get("url_diretivo")]
+    # Carimbo do snapshot: data do run do pipeline que produziu organs.csv.
+    try:
+        with open(os.path.join(REPO, "output", "statistics_summary.json"),
+                  encoding="utf-8") as fh:
+            run_date = json.load(fh)["data_execucao"]
+        report["_fonte"] = f"ptd_output/pdfs/diretivo (pipeline run {run_date})"
+    except (OSError, KeyError, json.JSONDecodeError):
+        pass
     with open(REPORT, "w", encoding="utf-8") as fh:
         json.dump(report, fh, ensure_ascii=False, indent=2)
     print(f"\nOK={len(report['ok'])} FALHA={len(report['failed'])} "

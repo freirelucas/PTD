@@ -22,7 +22,7 @@ abstract: >-
   tabelas diretivas de gestão de riscos via PyMuPDF, padroniza vocabulário
   contra escalas e produtos canônicos definidos pela SGD, e disponibiliza
   os dados estruturados (CSV, JSON) e visualizações interativas para
-  95 órgãos signatários, ~5.2k entregas e ~700 riscos mapeados.
+  96 órgãos signatários, ~5,1 mil entregas e ~670 riscos mapeados.
 keywords:
   - PTD
   - Plano de Transformação Digital
@@ -37,13 +37,11 @@ keywords:
   - administração pública federal
   - Brasil
 license: CC-BY-4.0
-version: "0.1.0-preview"
-date-released: "2026-05-12"
-# Após criar release v1.0 no GitHub e conectar repo ao Zenodo:
-# 1) Substituir version pela tag (ex: "1.0.0")
-# 2) Adicionar:
-#    doi: "10.5281/zenodo.XXXXXXX"
-# 3) Atualizar date-released
+version: "1.0.0"
+date-released: "2026-12-13"
+# Ao criar a release v1.0.0 no GitHub com o repositório conectado ao Zenodo:
+# 1) Adicionar doi: "10.5281/zenodo.XXXXXXX" (atribuído pelo Zenodo)
+# 2) Ajustar date-released para a data da release, se diferente
 preferred-citation:
   type: generic
   authors:
@@ -53,7 +51,7 @@ preferred-citation:
       given-names: Lucas
     - family-names: Queiroz
       given-names: Sérgio
-  title: "Corpus dos Planos de Transformação Digital: extração, padronização e análise dos PTDs de 95 órgãos federais brasileiros"
+  title: "Corpus dos Planos de Transformação Digital: extração, padronização e análise dos PTDs de 96 órgãos federais brasileiros"
   year: 2026
   publisher:
     name: "Instituto de Pesquisa Econômica Aplicada (Ipea)"

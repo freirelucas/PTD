@@ -8,21 +8,21 @@ Pipeline para coleta, extração e análise dos **Planos de Transformação Digi
 
 ## O que o corpus contém
 
-95 órgãos federais signatários (decreto 12.198/2024). Para cada órgão são extraídos dois documentos do portal:
+96 órgãos federais signatários (decreto 12.198/2024). Para cada órgão são extraídos dois documentos do portal:
 
 - **Anexo de Entregas** — tabela de produtos pactuados com a SGD/MGI, classificados por eixo da EFGD 2024-2027
 - **Documento Diretivo** — tabela de gestão de riscos com probabilidade, impacto e ações de tratamento
 
-Resultado consolidado (corpus atual):
+Resultado consolidado (corpus atual, coleta de 13/12/2026):
 
 | Métrica | Valor |
 |---|---|
-| Órgãos signatários | 95 |
-| Entregas pactuadas | **5.168** |
-| Riscos identificados | **704** |
-| Cobertura entregas | 84/95 órgãos (62 próprios + 22 compartilhados) |
-| Cobertura riscos | 79/95 órgãos (56 próprios + 23 compartilhados) |
-| PDFs com falha de extração (provavelmente escaneados) | 10 |
+| Órgãos signatários | 96 |
+| Entregas pactuadas | **5.125** |
+| Riscos identificados | **674** |
+| Cobertura entregas | 83/96 órgãos (61 próprios + 22 compartilhados) |
+| Cobertura riscos | 82/96 órgãos (55 próprios + 27 compartilhados) |
+| Diretivos sem tabela de risco extraível | 11 |
 
 Sete grupos ministeriais publicam um único PDF para múltiplos órgãos (MD/MEC/MF/MMA/MT/MIDR/MDA). O pipeline detecta isso por **hash MD5** e registra os dados uma única vez sob a sigla alfabeticamente menor; os demais membros são marcados como `compartilhado` na cobertura.
 
@@ -69,7 +69,7 @@ executam exatamente o mesmo pipeline:
 |---|---|
 | **Colab** (badge acima) | Auditoria e reprodução por qualquer pessoa, no navegador, sem instalar nada |
 | **`run_pipeline.py`** | Mesma execução, headless, na sua máquina |
-| **CI mensal** (`monthly-refresh.yml`) | Mesma execução, agendada, com PR para revisão humana |
+| **CI sob demanda** (`monthly-refresh.yml`) | Mesma execução num runner do GitHub, por disparo manual, com PR para revisão humana |
 
 ### Google Colab
 
@@ -83,13 +83,17 @@ consistência do notebook, checksums do `validation_report.json`, derivados em
 dia), então um refresh parcial ou inconsistente é bloqueado antes de chegar ao
 site.
 
-**Via canônica — CI mensal.** O workflow
-[`monthly-refresh.yml`](.github/workflows/monthly-refresh.yml) roda o pipeline
-completo todo dia 2 do mês (06:17 UTC) num runner do GitHub, via
-`run_pipeline.py --sync`, e abre o PR `data-refresh/YYYY-MM` com `output/` +
-`index.html` — apenas se os CSVs sem timestamp mudaram de fato. Para um
-refresh fora do calendário: aba Actions → *monthly data refresh* → Run
-workflow. Não há passo manual.
+**Coleta automática desligada (dez/2026).** O corpus publicado é um
+snapshot fixo; o agendamento mensal foi removido. O workflow
+[`monthly-refresh.yml`](.github/workflows/monthly-refresh.yml) continua
+disponível **só por disparo manual** (aba Actions → *monthly data refresh* →
+Run workflow): roda `run_pipeline.py --sync` num runner do GitHub e abre o PR
+`data-refresh/YYYY-MM` com `output/` + `index.html` — apenas se os CSVs sem
+timestamp mudaram de fato. As branches `data-refresh/*` são preservadas como
+histórico de coletas. O workflow não roda em forks.
+
+- Para o PR ser aberto, a opção *Allow GitHub Actions to create and approve
+  pull requests* (Settings → Actions → General) precisa estar ligada.
 
 - Configure o secret `DATA_REFRESH_PAT` (fine-grained PAT com Contents +
   Pull requests RW) para os checks rodarem automaticamente no PR; o
@@ -132,7 +136,7 @@ pip install -r requirements.txt
 jupyter notebook ptd_scraper.ipynb
 ```
 
-Para rodar o pipeline inteiro sem Jupyter (headless, mesmo fluxo do workflow mensal):
+Para rodar o pipeline inteiro sem Jupyter (headless, mesmo fluxo do workflow de refresh):
 
 ```bash
 python run_pipeline.py          # executa as células em sequência; gate de qualidade no fim
@@ -186,8 +190,8 @@ A extração de tabelas em PDFs governamentais não é trivial — cada órgão 
 
 Resíduos marcados `needs_review=True`:
 
-- 10 PDFs diretivos sem tabela de risco extraível (provavelmente escaneados sem OCR): AGU, ANVISA, FBN, FCP, FUNAI, INCRA, ITI, MAPA, MCOM, PREVIC. Lista completa em `output/error_report.csv`.
-- 36 riscos (6%) com probabilidade/impacto fora da escala canônica — casos genuinamente fragmentados em DNOCS, MPOR, CVM, CADE, MJSP. Texto bruto preservado em `*_original`
+- 11 PDFs diretivos sem tabela de risco extraível: 10 escaneados sem OCR (AGU, ANVISA, FBN, FCP, FUNAI, INCRA, ITI, MAPA, MCOM, PREVIC) e a ANS, cujo link "Documento Diretivo" no portal aponta para o Anexo de Entregas. Lista completa em `output/error_report.csv`.
+- 30 riscos (4,5% de 674) com probabilidade/impacto fora da escala canônica — casos genuinamente fragmentados em DNOCS, INMETRO, MPOR, CVM, CADE, PRF e outros 4 órgãos. Texto bruto preservado em `*_original`
 
 Detalhes e histórico dos fixes em [`DECISIONS.md`](DECISIONS.md).
 
@@ -257,7 +261,7 @@ Ambos têm modo `--check` (usado no `pytest`) que falha se os artefatos commitad
 
 ## Citação
 
-DIREITO, Denise; SILVA, Lucas; QUEIROZ, Sérgio. *Corpus dos Planos de Transformação Digital: extração, padronização e análise dos PTDs de 95 órgãos federais brasileiros*. Brasília: Ipea, 2026. (Nota Técnica).
+DIREITO, Denise; SILVA, Lucas; QUEIROZ, Sérgio. **Corpus dos Planos de Transformação Digital**: extração, padronização e análise dos PTDs de 96 órgãos federais brasileiros. Brasília: Ipea, 2026. (Nota Técnica).
 
 ## Licença
 

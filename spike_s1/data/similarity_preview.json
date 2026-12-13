@@ -1,1133 +1,1223 @@
 {
  "escopo": {
   "AEB": {
-   "cosine_tpl": 0.8218,
+   "cosine_tpl": 0.8187,
    "novelty": 0.0455,
    "n_tokens": 110
   },
   "ANAC": {
-   "cosine_tpl": 0.7696,
+   "cosine_tpl": 0.7657,
    "novelty": 0.0545,
    "n_tokens": 110
   },
   "ANATEL": {
-   "cosine_tpl": 0.7984,
+   "cosine_tpl": 0.7948,
    "novelty": 0.0459,
    "n_tokens": 109
   },
   "ANA": {
-   "cosine_tpl": 0.7437,
+   "cosine_tpl": 0.7396,
    "novelty": 0.0631,
    "n_tokens": 111
   },
   "ANCINE": {
-   "cosine_tpl": 0.7984,
+   "cosine_tpl": 0.7948,
    "novelty": 0.0459,
    "n_tokens": 109
   },
   "ANEEL": {
-   "cosine_tpl": 0.8035,
+   "cosine_tpl": 0.8,
    "novelty": 0.0459,
    "n_tokens": 109
   },
   "ANM": {
-   "cosine_tpl": 0.7984,
+   "cosine_tpl": 0.7948,
    "novelty": 0.0459,
    "n_tokens": 109
   },
   "ANPD": {
-   "cosine_tpl": 0.7992,
+   "cosine_tpl": 0.7956,
    "novelty": 0.0459,
    "n_tokens": 109
   },
-  "ANS": {
-   "cosine_tpl": 0.7696,
-   "novelty": 0.0545,
-   "n_tokens": 110
+  "ANP": {
+   "cosine_tpl": 0.7159,
+   "novelty": 0.0714,
+   "n_tokens": 112
   },
   "ANTAQ": {
-   "cosine_tpl": 0.8101,
+   "cosine_tpl": 0.807,
    "novelty": 0.0459,
    "n_tokens": 109
   },
   "BCB": {
-   "cosine_tpl": 0.8235,
+   "cosine_tpl": 0.82,
    "novelty": 0.037,
    "n_tokens": 108
   },
   "CADE": {
-   "cosine_tpl": 0.7554,
+   "cosine_tpl": 0.7512,
    "novelty": 0.0545,
    "n_tokens": 110
   },
   "CAPES": {
-   "cosine_tpl": 0.2877,
+   "cosine_tpl": 0.2833,
    "novelty": 0.5924,
    "n_tokens": 449
   },
   "CENSIPAM": {
-   "cosine_tpl": 0.8197,
+   "cosine_tpl": 0.8161,
    "novelty": 0.0351,
    "n_tokens": 114
   },
   "CEX": {
-   "cosine_tpl": 0.8197,
+   "cosine_tpl": 0.8161,
    "novelty": 0.0351,
    "n_tokens": 114
   },
   "CGU": {
-   "cosine_tpl": 0.7877,
+   "cosine_tpl": 0.7841,
    "novelty": 0.037,
    "n_tokens": 108
   },
   "CM": {
-   "cosine_tpl": 0.8197,
+   "cosine_tpl": 0.8161,
    "novelty": 0.0351,
    "n_tokens": 114
   },
   "CNPQ": {
-   "cosine_tpl": 0.758,
+   "cosine_tpl": 0.7541,
    "novelty": 0.0684,
    "n_tokens": 117
   },
   "COAF": {
-   "cosine_tpl": 0.7417,
+   "cosine_tpl": 0.7375,
    "novelty": 0.0545,
    "n_tokens": 110
   },
   "CODEVASF": {
-   "cosine_tpl": 0.4295,
+   "cosine_tpl": 0.4239,
    "novelty": 0.1732,
    "n_tokens": 127
   },
   "COMAER": {
-   "cosine_tpl": 0.8197,
+   "cosine_tpl": 0.8161,
    "novelty": 0.0351,
    "n_tokens": 114
   },
   "CONAB": {
-   "cosine_tpl": 0.7654,
+   "cosine_tpl": 0.7612,
    "novelty": 0.0541,
    "n_tokens": 111
   },
   "CVM": {
-   "cosine_tpl": 0.7327,
+   "cosine_tpl": 0.7284,
    "novelty": 0.0561,
    "n_tokens": 107
   },
   "DNOCS": {
-   "cosine_tpl": 0.8536,
+   "cosine_tpl": 0.8509,
    "novelty": 0.0189,
    "n_tokens": 106
   },
   "EBSERH": {
-   "cosine_tpl": 0.2877,
+   "cosine_tpl": 0.2833,
    "novelty": 0.5924,
    "n_tokens": 449
   },
   "FCRB": {
-   "cosine_tpl": 0.7712,
+   "cosine_tpl": 0.7673,
    "novelty": 0.0459,
    "n_tokens": 109
   },
   "FIOCRUZ": {
-   "cosine_tpl": 0.7736,
+   "cosine_tpl": 0.7697,
    "novelty": 0.0455,
    "n_tokens": 110
   },
   "FNDE": {
-   "cosine_tpl": 0.2877,
+   "cosine_tpl": 0.2833,
    "novelty": 0.5924,
    "n_tokens": 449
   },
   "FOSORIO": {
-   "cosine_tpl": 0.8197,
+   "cosine_tpl": 0.8161,
    "novelty": 0.0351,
    "n_tokens": 114
   },
   "FUNARTE": {
-   "cosine_tpl": 0.8254,
+   "cosine_tpl": 0.8222,
    "novelty": 0.037,
    "n_tokens": 108
   },
   "FUNDACENTRO": {
-   "cosine_tpl": 0.6993,
+   "cosine_tpl": 0.6946,
    "novelty": 0.0796,
    "n_tokens": 113
   },
   "FUNDAJ": {
-   "cosine_tpl": 0.2877,
+   "cosine_tpl": 0.2833,
    "novelty": 0.5924,
    "n_tokens": 449
   },
   "HFA": {
-   "cosine_tpl": 0.8197,
+   "cosine_tpl": 0.8161,
    "novelty": 0.0351,
    "n_tokens": 114
   },
   "IBAMA": {
-   "cosine_tpl": 0.8334,
+   "cosine_tpl": 0.83,
    "novelty": 0.0364,
    "n_tokens": 110
   },
   "IBC": {
-   "cosine_tpl": 0.2877,
+   "cosine_tpl": 0.2833,
    "novelty": 0.5924,
    "n_tokens": 449
   },
   "IBGE": {
-   "cosine_tpl": 0.7435,
+   "cosine_tpl": 0.7406,
    "novelty": 0.0631,
    "n_tokens": 111
   },
   "ICMBIO": {
-   "cosine_tpl": 0.8334,
+   "cosine_tpl": 0.83,
    "novelty": 0.0364,
    "n_tokens": 110
   },
   "INEP": {
-   "cosine_tpl": 0.2877,
+   "cosine_tpl": 0.2833,
    "novelty": 0.5924,
    "n_tokens": 449
   },
   "INES": {
-   "cosine_tpl": 0.2877,
+   "cosine_tpl": 0.2833,
    "novelty": 0.5924,
    "n_tokens": 449
   },
+  "INMETRO": {
+   "cosine_tpl": 0.7687,
+   "novelty": 0.0541,
+   "n_tokens": 111
+  },
   "INPI": {
-   "cosine_tpl": 0.7919,
+   "cosine_tpl": 0.7901,
    "novelty": 0.0459,
    "n_tokens": 109
   },
   "INSS": {
-   "cosine_tpl": 0.8095,
+   "cosine_tpl": 0.808,
    "novelty": 0.0455,
    "n_tokens": 110
   },
   "IPHAN": {
-   "cosine_tpl": 0.7638,
+   "cosine_tpl": 0.7615,
    "novelty": 0.0545,
    "n_tokens": 110
   },
   "JBRJ": {
-   "cosine_tpl": 0.8334,
+   "cosine_tpl": 0.83,
    "novelty": 0.0364,
    "n_tokens": 110
   },
   "MCTI": {
-   "cosine_tpl": 0.7889,
+   "cosine_tpl": 0.7885,
    "novelty": 0.0367,
    "n_tokens": 109
   },
   "MDA": {
-   "cosine_tpl": 0.7654,
+   "cosine_tpl": 0.7612,
    "novelty": 0.0541,
    "n_tokens": 111
   },
   "MDHC": {
-   "cosine_tpl": 0.8536,
+   "cosine_tpl": 0.8509,
    "novelty": 0.0189,
    "n_tokens": 106
   },
   "MD": {
-   "cosine_tpl": 0.8197,
+   "cosine_tpl": 0.8161,
    "novelty": 0.0351,
    "n_tokens": 114
   },
   "MEC": {
-   "cosine_tpl": 0.2877,
+   "cosine_tpl": 0.2833,
    "novelty": 0.5924,
    "n_tokens": 449
   },
   "MEMP": {
-   "cosine_tpl": 0.7651,
+   "cosine_tpl": 0.7616,
    "novelty": 0.0536,
    "n_tokens": 112
   },
   "MESP": {
-   "cosine_tpl": 0.8523,
+   "cosine_tpl": 0.8496,
    "novelty": 0.0187,
    "n_tokens": 107
   },
   "MF": {
-   "cosine_tpl": 0.8413,
+   "cosine_tpl": 0.8382,
    "novelty": 0.0275,
    "n_tokens": 109
   },
   "MGI": {
-   "cosine_tpl": 0.8836,
+   "cosine_tpl": 0.8816,
    "novelty": 0.009,
    "n_tokens": 111
   },
   "MIDR": {
-   "cosine_tpl": 0.4295,
+   "cosine_tpl": 0.4239,
    "novelty": 0.1732,
    "n_tokens": 127
   },
   "MINC": {
-   "cosine_tpl": 0.8752,
+   "cosine_tpl": 0.8727,
    "novelty": 0.0187,
    "n_tokens": 107
   },
   "MJSP": {
-   "cosine_tpl": 0.7956,
+   "cosine_tpl": 0.7926,
    "novelty": 0.0342,
    "n_tokens": 117
   },
   "MMA": {
-   "cosine_tpl": 0.8334,
+   "cosine_tpl": 0.83,
    "novelty": 0.0364,
    "n_tokens": 110
   },
   "MME": {
-   "cosine_tpl": 0.7743,
+   "cosine_tpl": 0.7711,
    "novelty": 0.036,
    "n_tokens": 111
   },
   "MMULHERES": {
-   "cosine_tpl": 0.8523,
+   "cosine_tpl": 0.8496,
    "novelty": 0.0187,
    "n_tokens": 107
   },
+  "MPA": {
+   "cosine_tpl": 0.8146,
+   "novelty": 0.0278,
+   "n_tokens": 108
+  },
   "MPI": {
-   "cosine_tpl": 0.7872,
+   "cosine_tpl": 0.7836,
    "novelty": 0.0367,
    "n_tokens": 109
   },
   "MPOR": {
-   "cosine_tpl": 0.7921,
+   "cosine_tpl": 0.7885,
    "novelty": 0.0367,
    "n_tokens": 109
   },
   "MPO": {
-   "cosine_tpl": 0.8222,
+   "cosine_tpl": 0.819,
    "novelty": 0.0275,
    "n_tokens": 109
   },
   "MPS": {
-   "cosine_tpl": 0.4445,
+   "cosine_tpl": 0.44,
    "novelty": 0.2972,
    "n_tokens": 212
   },
   "MRE": {
-   "cosine_tpl": 0.8043,
+   "cosine_tpl": 0.8008,
    "novelty": 0.0367,
    "n_tokens": 109
   },
+  "MS": {
+   "cosine_tpl": 0.8496,
+   "novelty": 0.0187,
+   "n_tokens": 107
+  },
   "MTE": {
-   "cosine_tpl": 0.8052,
+   "cosine_tpl": 0.8016,
    "novelty": 0.0367,
    "n_tokens": 109
   },
   "MTUR": {
-   "cosine_tpl": 0.8178,
+   "cosine_tpl": 0.8146,
    "novelty": 0.0278,
    "n_tokens": 108
   },
   "PF": {
-   "cosine_tpl": 0.8596,
+   "cosine_tpl": 0.8569,
    "novelty": 0.0187,
    "n_tokens": 107
   },
   "PGFN": {
-   "cosine_tpl": 0.8413,
+   "cosine_tpl": 0.8382,
    "novelty": 0.0275,
    "n_tokens": 109
   },
   "PRF": {
-   "cosine_tpl": 0.8099,
+   "cosine_tpl": 0.8068,
    "novelty": 0.0442,
    "n_tokens": 113
   },
   "RFB": {
-   "cosine_tpl": 0.8413,
+   "cosine_tpl": 0.8382,
    "novelty": 0.0275,
    "n_tokens": 109
   },
   "SFB": {
-   "cosine_tpl": 0.8334,
+   "cosine_tpl": 0.83,
    "novelty": 0.0364,
    "n_tokens": 110
   },
   "SGPR": {
-   "cosine_tpl": 0.845,
+   "cosine_tpl": 0.8422,
    "novelty": 0.0278,
    "n_tokens": 108
   },
   "STN": {
-   "cosine_tpl": 0.8413,
+   "cosine_tpl": 0.8382,
    "novelty": 0.0275,
    "n_tokens": 109
   },
   "SUDAM": {
-   "cosine_tpl": 0.4295,
+   "cosine_tpl": 0.4239,
    "novelty": 0.1732,
    "n_tokens": 127
   },
   "SUDECO": {
-   "cosine_tpl": 0.4295,
+   "cosine_tpl": 0.4239,
    "novelty": 0.1732,
    "n_tokens": 127
   },
   "SUDENE": {
-   "cosine_tpl": 0.4295,
+   "cosine_tpl": 0.4239,
    "novelty": 0.1732,
    "n_tokens": 127
+  },
+  "SUSEP": {
+   "cosine_tpl": 0.8509,
+   "novelty": 0.0189,
+   "n_tokens": 106
   }
  },
  "visao": {
   "AEB": {
-   "cosine_tpl": 0.0204,
-   "novelty": 0.9892,
-   "n_tokens": 557
+   "cosine_tpl": 0.0221,
+   "novelty": 0.9767,
+   "n_tokens": 215
   },
   "ANAC": {
-   "cosine_tpl": 0.0219,
-   "novelty": 0.9903,
-   "n_tokens": 517
+   "cosine_tpl": 0.0294,
+   "novelty": 0.9643,
+   "n_tokens": 112
   },
   "ANATEL": {
-   "cosine_tpl": 0.0307,
-   "novelty": 0.9885,
-   "n_tokens": 433
+   "cosine_tpl": 0.0886,
+   "novelty": 0.8571,
+   "n_tokens": 28
   },
   "ANA": {
-   "cosine_tpl": 0.0278,
-   "novelty": 0.9845,
-   "n_tokens": 776
+   "cosine_tpl": 0.0291,
+   "novelty": 0.9666,
+   "n_tokens": 329
   },
   "ANCINE": {
-   "cosine_tpl": 0.0151,
-   "novelty": 0.9933,
-   "n_tokens": 449
+   "cosine_tpl": 0.0289,
+   "novelty": 0.9545,
+   "n_tokens": 44
   },
   "ANEEL": {
-   "cosine_tpl": 0.0252,
-   "novelty": 0.9876,
-   "n_tokens": 1049
+   "cosine_tpl": 0.0231,
+   "novelty": 0.9822,
+   "n_tokens": 674
   },
   "ANM": {
-   "cosine_tpl": 0.0248,
-   "novelty": 0.9869,
-   "n_tokens": 916
+   "cosine_tpl": 0.0259,
+   "novelty": 0.9785,
+   "n_tokens": 511
   },
   "ANPD": {
-   "cosine_tpl": 0.0341,
-   "novelty": 0.9868,
-   "n_tokens": 455
+   "cosine_tpl": 0.0904,
+   "novelty": 0.8718,
+   "n_tokens": 39
   },
-  "ANS": {
-   "cosine_tpl": 0.0255,
-   "novelty": 0.9893,
-   "n_tokens": 468
+  "ANP": {
+   "cosine_tpl": 0.0822,
+   "novelty": 0.9048,
+   "n_tokens": 105
   },
   "ANTAQ": {
-   "cosine_tpl": 0.0221,
-   "novelty": 0.9914,
-   "n_tokens": 463
+   "cosine_tpl": 0.0409,
+   "novelty": 0.9483,
+   "n_tokens": 58
+  },
+  "ANTT": {
+   "cosine_tpl": 0.0575,
+   "novelty": 0.9551,
+   "n_tokens": 156
   },
   "BCB": {
-   "cosine_tpl": 0.0281,
-   "novelty": 0.9889,
-   "n_tokens": 452
+   "cosine_tpl": 0.0723,
+   "novelty": 0.8889,
+   "n_tokens": 36
   },
   "CADE": {
-   "cosine_tpl": 0.018,
-   "novelty": 0.993,
-   "n_tokens": 426
+   "cosine_tpl": 0.0405,
+   "novelty": 0.9048,
+   "n_tokens": 21
   },
   "CAPES": {
-   "cosine_tpl": 0.0143,
+   "cosine_tpl": 0.0129,
    "novelty": 0.9922,
    "n_tokens": 645
   },
   "CENSIPAM": {
-   "cosine_tpl": 0.0263,
-   "novelty": 0.9898,
-   "n_tokens": 488
+   "cosine_tpl": 0.055,
+   "novelty": 0.9518,
+   "n_tokens": 83
   },
   "CEX": {
-   "cosine_tpl": 0.0263,
-   "novelty": 0.9898,
-   "n_tokens": 488
+   "cosine_tpl": 0.055,
+   "novelty": 0.9518,
+   "n_tokens": 83
   },
   "CGU": {
-   "cosine_tpl": 0.0151,
-   "novelty": 0.9937,
-   "n_tokens": 476
+   "cosine_tpl": 0.0191,
+   "novelty": 0.9718,
+   "n_tokens": 71
   },
   "CM": {
-   "cosine_tpl": 0.0263,
-   "novelty": 0.9898,
-   "n_tokens": 488
+   "cosine_tpl": 0.055,
+   "novelty": 0.9518,
+   "n_tokens": 83
   },
   "CNPQ": {
-   "cosine_tpl": 0.0222,
-   "novelty": 0.9912,
-   "n_tokens": 453
+   "cosine_tpl": 0.0362,
+   "novelty": 0.9375,
+   "n_tokens": 48
   },
   "COAF": {
-   "cosine_tpl": 0.0161,
-   "novelty": 0.9915,
-   "n_tokens": 585
+   "cosine_tpl": 0.0179,
+   "novelty": 0.9778,
+   "n_tokens": 180
   },
   "CODEVASF": {
-   "cosine_tpl": 0.0039,
-   "novelty": 0.9979,
-   "n_tokens": 477
+   "cosine_tpl": 0.0,
+   "novelty": 1.0,
+   "n_tokens": 72
   },
   "COMAER": {
-   "cosine_tpl": 0.0263,
-   "novelty": 0.9898,
-   "n_tokens": 488
+   "cosine_tpl": 0.055,
+   "novelty": 0.9518,
+   "n_tokens": 83
   },
   "CONAB": {
-   "cosine_tpl": 0.031,
-   "novelty": 0.9882,
-   "n_tokens": 422
+   "cosine_tpl": 0.1184,
+   "novelty": 0.7647,
+   "n_tokens": 17
   },
   "CVM": {
-   "cosine_tpl": 0.0256,
-   "novelty": 0.989,
-   "n_tokens": 453
+   "cosine_tpl": 0.0398,
+   "novelty": 0.9167,
+   "n_tokens": 48
+  },
+  "DNIT": {
+   "cosine_tpl": 0.0575,
+   "novelty": 0.9551,
+   "n_tokens": 156
   },
   "DNOCS": {
-   "cosine_tpl": 0.0231,
-   "novelty": 0.9904,
-   "n_tokens": 625
+   "cosine_tpl": 0.0286,
+   "novelty": 0.9773,
+   "n_tokens": 220
   },
   "EBSERH": {
-   "cosine_tpl": 0.0143,
+   "cosine_tpl": 0.0129,
    "novelty": 0.9922,
    "n_tokens": 645
   },
   "FCRB": {
-   "cosine_tpl": 0.0261,
-   "novelty": 0.9891,
-   "n_tokens": 460
+   "cosine_tpl": 0.046,
+   "novelty": 0.9273,
+   "n_tokens": 55
   },
   "FIOCRUZ": {
-   "cosine_tpl": 0.0175,
-   "novelty": 0.993,
-   "n_tokens": 429
+   "cosine_tpl": 0.0426,
+   "novelty": 0.9167,
+   "n_tokens": 24
   },
   "FNDE": {
-   "cosine_tpl": 0.0143,
+   "cosine_tpl": 0.0129,
    "novelty": 0.9922,
    "n_tokens": 645
   },
   "FOSORIO": {
-   "cosine_tpl": 0.0263,
-   "novelty": 0.9898,
-   "n_tokens": 488
+   "cosine_tpl": 0.055,
+   "novelty": 0.9518,
+   "n_tokens": 83
   },
   "FUNARTE": {
-   "cosine_tpl": 0.0074,
-   "novelty": 0.996,
-   "n_tokens": 504
+   "cosine_tpl": 0.0057,
+   "novelty": 0.9899,
+   "n_tokens": 99
   },
   "FUNDACENTRO": {
-   "cosine_tpl": 0.0235,
-   "novelty": 0.9906,
-   "n_tokens": 424
+   "cosine_tpl": 0.0519,
+   "novelty": 0.8421,
+   "n_tokens": 19
   },
   "FUNDAJ": {
-   "cosine_tpl": 0.0143,
+   "cosine_tpl": 0.0129,
    "novelty": 0.9922,
    "n_tokens": 645
   },
   "HFA": {
-   "cosine_tpl": 0.0263,
-   "novelty": 0.9898,
-   "n_tokens": 488
+   "cosine_tpl": 0.055,
+   "novelty": 0.9518,
+   "n_tokens": 83
   },
   "IBAMA": {
-   "cosine_tpl": 0.0044,
-   "novelty": 0.9976,
-   "n_tokens": 420
+   "cosine_tpl": 0.0,
+   "novelty": 1.0,
+   "n_tokens": 15
   },
   "IBC": {
-   "cosine_tpl": 0.0143,
+   "cosine_tpl": 0.0129,
    "novelty": 0.9922,
    "n_tokens": 645
   },
   "IBGE": {
-   "cosine_tpl": 0.047,
-   "novelty": 0.9815,
-   "n_tokens": 487
+   "cosine_tpl": 0.082,
+   "novelty": 0.9036,
+   "n_tokens": 83
   },
   "ICMBIO": {
-   "cosine_tpl": 0.0044,
-   "novelty": 0.9976,
-   "n_tokens": 420
+   "cosine_tpl": 0.0,
+   "novelty": 1.0,
+   "n_tokens": 15
   },
   "INEP": {
-   "cosine_tpl": 0.0143,
+   "cosine_tpl": 0.0129,
    "novelty": 0.9922,
    "n_tokens": 645
   },
   "INES": {
-   "cosine_tpl": 0.0143,
+   "cosine_tpl": 0.0129,
    "novelty": 0.9922,
    "n_tokens": 645
   },
+  "INMETRO": {
+   "cosine_tpl": 0.025,
+   "novelty": 0.9508,
+   "n_tokens": 61
+  },
   "INPI": {
-   "cosine_tpl": 0.015,
-   "novelty": 0.9928,
-   "n_tokens": 552
+   "cosine_tpl": 0.0149,
+   "novelty": 0.9796,
+   "n_tokens": 147
   },
   "INSS": {
-   "cosine_tpl": 0.0233,
-   "novelty": 0.9899,
-   "n_tokens": 594
+   "cosine_tpl": 0.029,
+   "novelty": 0.9735,
+   "n_tokens": 189
   },
   "IPHAN": {
-   "cosine_tpl": 0.0283,
-   "novelty": 0.9889,
-   "n_tokens": 449
+   "cosine_tpl": 0.0589,
+   "novelty": 0.9091,
+   "n_tokens": 44
   },
   "JBRJ": {
-   "cosine_tpl": 0.0044,
-   "novelty": 0.9976,
-   "n_tokens": 420
+   "cosine_tpl": 0.0,
+   "novelty": 1.0,
+   "n_tokens": 15
   },
   "MCTI": {
-   "cosine_tpl": 0.0281,
-   "novelty": 0.9884,
-   "n_tokens": 516
+   "cosine_tpl": 0.0441,
+   "novelty": 0.955,
+   "n_tokens": 111
   },
   "MDA": {
-   "cosine_tpl": 0.031,
-   "novelty": 0.9882,
-   "n_tokens": 422
+   "cosine_tpl": 0.1184,
+   "novelty": 0.7647,
+   "n_tokens": 17
   },
   "MDHC": {
-   "cosine_tpl": 0.0185,
-   "novelty": 0.9901,
-   "n_tokens": 708
+   "cosine_tpl": 0.0282,
+   "novelty": 0.9755,
+   "n_tokens": 204
   },
   "MD": {
-   "cosine_tpl": 0.0263,
-   "novelty": 0.9898,
-   "n_tokens": 488
+   "cosine_tpl": 0.055,
+   "novelty": 0.9518,
+   "n_tokens": 83
   },
   "MEC": {
-   "cosine_tpl": 0.0143,
+   "cosine_tpl": 0.0129,
    "novelty": 0.9922,
    "n_tokens": 645
   },
   "MEMP": {
-   "cosine_tpl": 0.0163,
-   "novelty": 0.9934,
-   "n_tokens": 453
+   "cosine_tpl": 0.0264,
+   "novelty": 0.9583,
+   "n_tokens": 48
   },
   "MESP": {
-   "cosine_tpl": 0.0231,
-   "novelty": 0.9893,
-   "n_tokens": 652
+   "cosine_tpl": 0.0276,
+   "novelty": 0.9757,
+   "n_tokens": 247
   },
   "MF": {
-   "cosine_tpl": 0.0147,
-   "novelty": 0.9938,
-   "n_tokens": 483
+   "cosine_tpl": 0.0348,
+   "novelty": 0.9565,
+   "n_tokens": 46
   },
   "MGI": {
-   "cosine_tpl": 0.0212,
-   "novelty": 0.9915,
-   "n_tokens": 586
+   "cosine_tpl": 0.0295,
+   "novelty": 0.978,
+   "n_tokens": 182
   },
   "MIDR": {
-   "cosine_tpl": 0.0039,
-   "novelty": 0.9979,
-   "n_tokens": 477
+   "cosine_tpl": 0.0,
+   "novelty": 1.0,
+   "n_tokens": 72
   },
   "MINC": {
-   "cosine_tpl": 0.0152,
-   "novelty": 0.9935,
-   "n_tokens": 465
+   "cosine_tpl": 0.0287,
+   "novelty": 0.9667,
+   "n_tokens": 60
   },
   "MJSP": {
-   "cosine_tpl": 0.0269,
-   "novelty": 0.9888,
-   "n_tokens": 445
+   "cosine_tpl": 0.0522,
+   "novelty": 0.9,
+   "n_tokens": 40
   },
   "MMA": {
-   "cosine_tpl": 0.0044,
-   "novelty": 0.9976,
-   "n_tokens": 420
+   "cosine_tpl": 0.0,
+   "novelty": 1.0,
+   "n_tokens": 15
   },
   "MME": {
-   "cosine_tpl": 0.0212,
-   "novelty": 0.9902,
-   "n_tokens": 614
+   "cosine_tpl": 0.0245,
+   "novelty": 0.9762,
+   "n_tokens": 210
   },
   "MMULHERES": {
-   "cosine_tpl": 0.0187,
-   "novelty": 0.9907,
-   "n_tokens": 535
+   "cosine_tpl": 0.0219,
+   "novelty": 0.9799,
+   "n_tokens": 199
+  },
+  "MPA": {
+   "cosine_tpl": 0.0581,
+   "novelty": 0.9231,
+   "n_tokens": 52
   },
   "MPI": {
-   "cosine_tpl": 0.0142,
-   "novelty": 0.9934,
-   "n_tokens": 458
+   "cosine_tpl": 0.0156,
+   "novelty": 0.9623,
+   "n_tokens": 53
   },
   "MPOR": {
-   "cosine_tpl": 0.0214,
-   "novelty": 0.9913,
-   "n_tokens": 577
+   "cosine_tpl": 0.0305,
+   "novelty": 0.9769,
+   "n_tokens": 173
   },
   "MPO": {
-   "cosine_tpl": 0.0166,
-   "novelty": 0.9932,
-   "n_tokens": 443
+   "cosine_tpl": 0.0259,
+   "novelty": 0.9474,
+   "n_tokens": 38
   },
   "MPS": {
-   "cosine_tpl": 0.0315,
-   "novelty": 0.9874,
-   "n_tokens": 556
+   "cosine_tpl": 0.0392,
+   "novelty": 0.9603,
+   "n_tokens": 151
   },
   "MRE": {
-   "cosine_tpl": 0.024,
-   "novelty": 0.9897,
-   "n_tokens": 484
+   "cosine_tpl": 0.0374,
+   "novelty": 0.95,
+   "n_tokens": 80
+  },
+  "MS": {
+   "cosine_tpl": 0.0142,
+   "novelty": 0.9798,
+   "n_tokens": 494
   },
   "MTE": {
-   "cosine_tpl": 0.0039,
-   "novelty": 0.9978,
-   "n_tokens": 451
+   "cosine_tpl": 0.0,
+   "novelty": 1.0,
+   "n_tokens": 47
   },
   "MTUR": {
-   "cosine_tpl": 0.0255,
-   "novelty": 0.9893,
-   "n_tokens": 468
+   "cosine_tpl": 0.0427,
+   "novelty": 0.9365,
+   "n_tokens": 63
+  },
+  "MT": {
+   "cosine_tpl": 0.0575,
+   "novelty": 0.9551,
+   "n_tokens": 156
   },
   "PF": {
-   "cosine_tpl": 0.0251,
-   "novelty": 0.9902,
-   "n_tokens": 509
+   "cosine_tpl": 0.0409,
+   "novelty": 0.9615,
+   "n_tokens": 104
   },
   "PGFN": {
-   "cosine_tpl": 0.0147,
-   "novelty": 0.9938,
-   "n_tokens": 483
+   "cosine_tpl": 0.0348,
+   "novelty": 0.9565,
+   "n_tokens": 46
   },
   "PRF": {
-   "cosine_tpl": 0.0274,
-   "novelty": 0.9825,
-   "n_tokens": 285
+   "cosine_tpl": 0.0303,
+   "novelty": 0.9701,
+   "n_tokens": 134
   },
   "RFB": {
-   "cosine_tpl": 0.0147,
-   "novelty": 0.9938,
-   "n_tokens": 483
+   "cosine_tpl": 0.0348,
+   "novelty": 0.9565,
+   "n_tokens": 46
   },
   "SFB": {
-   "cosine_tpl": 0.0044,
-   "novelty": 0.9976,
-   "n_tokens": 420
+   "cosine_tpl": 0.0,
+   "novelty": 1.0,
+   "n_tokens": 15
   },
   "SGPR": {
-   "cosine_tpl": 0.021,
-   "novelty": 0.9897,
-   "n_tokens": 581
+   "cosine_tpl": 0.0245,
+   "novelty": 0.9716,
+   "n_tokens": 176
   },
   "STN": {
-   "cosine_tpl": 0.0147,
-   "novelty": 0.9938,
-   "n_tokens": 483
+   "cosine_tpl": 0.0348,
+   "novelty": 0.9565,
+   "n_tokens": 46
   },
   "SUDAM": {
-   "cosine_tpl": 0.0039,
-   "novelty": 0.9979,
-   "n_tokens": 477
+   "cosine_tpl": 0.0,
+   "novelty": 1.0,
+   "n_tokens": 72
   },
   "SUDECO": {
-   "cosine_tpl": 0.0039,
-   "novelty": 0.9979,
-   "n_tokens": 477
+   "cosine_tpl": 0.0,
+   "novelty": 1.0,
+   "n_tokens": 72
   },
   "SUDENE": {
-   "cosine_tpl": 0.0039,
-   "novelty": 0.9979,
-   "n_tokens": 477
+   "cosine_tpl": 0.0,
+   "novelty": 1.0,
+   "n_tokens": 72
+  },
+  "SUSEP": {
+   "cosine_tpl": 0.0,
+   "novelty": 1.0,
+   "n_tokens": 38
   }
  },
  "eixos": {
   "AEB": {
-   "cosine_tpl": 0.0757,
-   "novelty": 0.7387,
-   "n_tokens": 111
+   "cosine_tpl": 0.9427,
+   "novelty": 0.0088,
+   "n_tokens": 339
   },
   "ANAC": {
-   "cosine_tpl": 0.0363,
-   "novelty": 0.7907,
-   "n_tokens": 86
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "ANATEL": {
-   "cosine_tpl": 0.0383,
-   "novelty": 0.7931,
-   "n_tokens": 87
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "ANA": {
-   "cosine_tpl": 0.0985,
-   "novelty": 0.7557,
-   "n_tokens": 131
+   "cosine_tpl": 0.7397,
+   "novelty": 0.0991,
+   "n_tokens": 444
   },
   "ANCINE": {
-   "cosine_tpl": 0.0668,
-   "novelty": 0.7434,
-   "n_tokens": 113
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "ANEEL": {
-   "cosine_tpl": 0.0448,
-   "novelty": 0.7717,
-   "n_tokens": 92
+   "cosine_tpl": 0.9792,
+   "novelty": 0.0027,
+   "n_tokens": 372
   },
   "ANM": {
-   "cosine_tpl": 0.0461,
-   "novelty": 0.78,
-   "n_tokens": 100
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "ANPD": {
-   "cosine_tpl": 0.1247,
-   "novelty": 0.7475,
-   "n_tokens": 99
+   "cosine_tpl": 0.9499,
+   "novelty": 0.0169,
+   "n_tokens": 413
   },
-  "ANS": {
-   "cosine_tpl": 0.0713,
-   "novelty": 0.7568,
-   "n_tokens": 111
+  "ANP": {
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "ANTAQ": {
-   "cosine_tpl": 0.0429,
-   "novelty": 0.7872,
-   "n_tokens": 94
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
+  },
+  "ANTT": {
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "BCB": {
-   "cosine_tpl": 0.0144,
-   "novelty": 0.6667,
-   "n_tokens": 9
+   "cosine_tpl": 0.9424,
+   "novelty": 0.0194,
+   "n_tokens": 413
   },
   "CADE": {
-   "cosine_tpl": 0.04,
-   "novelty": 0.7889,
-   "n_tokens": 90
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "CAPES": {
-   "cosine_tpl": 0.8876,
+   "cosine_tpl": 0.943,
    "novelty": 0.0,
    "n_tokens": 285
   },
   "CENSIPAM": {
-   "cosine_tpl": 0.0618,
-   "novelty": 0.8482,
-   "n_tokens": 191
+   "cosine_tpl": 0.947,
+   "novelty": 0.0075,
+   "n_tokens": 402
   },
   "CEX": {
-   "cosine_tpl": 0.0618,
-   "novelty": 0.8482,
-   "n_tokens": 191
+   "cosine_tpl": 0.947,
+   "novelty": 0.0075,
+   "n_tokens": 402
   },
   "CGU": {
-   "cosine_tpl": 0.044,
-   "novelty": 0.7692,
-   "n_tokens": 78
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "CM": {
-   "cosine_tpl": 0.0618,
-   "novelty": 0.8482,
-   "n_tokens": 191
+   "cosine_tpl": 0.947,
+   "novelty": 0.0075,
+   "n_tokens": 402
   },
   "CNPQ": {
-   "cosine_tpl": 0.0596,
-   "novelty": 0.7748,
-   "n_tokens": 111
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "COAF": {
-   "cosine_tpl": 0.0334,
-   "novelty": 0.7957,
-   "n_tokens": 93
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "CODEVASF": {
-   "cosine_tpl": 0.044,
-   "novelty": 0.8496,
-   "n_tokens": 133
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "COMAER": {
-   "cosine_tpl": 0.0618,
-   "novelty": 0.8482,
-   "n_tokens": 191
+   "cosine_tpl": 0.947,
+   "novelty": 0.0075,
+   "n_tokens": 402
   },
   "CONAB": {
-   "cosine_tpl": 0.0375,
-   "novelty": 0.811,
-   "n_tokens": 127
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "CVM": {
-   "cosine_tpl": 0.0568,
-   "novelty": 0.7563,
-   "n_tokens": 119
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
+  },
+  "DNIT": {
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "DNOCS": {
-   "cosine_tpl": 0.0413,
-   "novelty": 0.7857,
-   "n_tokens": 84
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "EBSERH": {
-   "cosine_tpl": 0.8876,
+   "cosine_tpl": 0.943,
    "novelty": 0.0,
    "n_tokens": 285
   },
   "FCRB": {
-   "cosine_tpl": 0.0319,
-   "novelty": 0.8021,
-   "n_tokens": 96
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "FIOCRUZ": {
-   "cosine_tpl": 0.0663,
-   "novelty": 0.7798,
-   "n_tokens": 109
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "FNDE": {
-   "cosine_tpl": 0.8876,
+   "cosine_tpl": 0.943,
    "novelty": 0.0,
    "n_tokens": 285
   },
   "FOSORIO": {
-   "cosine_tpl": 0.0618,
-   "novelty": 0.8482,
-   "n_tokens": 191
+   "cosine_tpl": 0.947,
+   "novelty": 0.0075,
+   "n_tokens": 402
   },
   "FUNARTE": {
-   "cosine_tpl": 0.0393,
-   "novelty": 0.7831,
-   "n_tokens": 83
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "FUNDACENTRO": {
-   "cosine_tpl": 0.0662,
-   "novelty": 0.7647,
-   "n_tokens": 85
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "FUNDAJ": {
-   "cosine_tpl": 0.8876,
+   "cosine_tpl": 0.943,
    "novelty": 0.0,
    "n_tokens": 285
   },
   "HFA": {
-   "cosine_tpl": 0.0618,
-   "novelty": 0.8482,
-   "n_tokens": 191
+   "cosine_tpl": 0.947,
+   "novelty": 0.0075,
+   "n_tokens": 402
   },
   "IBAMA": {
-   "cosine_tpl": 0.0313,
-   "novelty": 0.8656,
-   "n_tokens": 186
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "IBC": {
-   "cosine_tpl": 0.8876,
+   "cosine_tpl": 0.943,
    "novelty": 0.0,
    "n_tokens": 285
   },
   "IBGE": {
-   "cosine_tpl": 0.0392,
-   "novelty": 0.7647,
-   "n_tokens": 85
+   "cosine_tpl": 0.9996,
+   "novelty": 0.0,
+   "n_tokens": 401
   },
   "ICMBIO": {
-   "cosine_tpl": 0.0313,
-   "novelty": 0.8656,
-   "n_tokens": 186
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "INEP": {
-   "cosine_tpl": 0.8876,
+   "cosine_tpl": 0.943,
    "novelty": 0.0,
    "n_tokens": 285
   },
   "INES": {
-   "cosine_tpl": 0.8876,
+   "cosine_tpl": 0.943,
    "novelty": 0.0,
    "n_tokens": 285
   },
+  "INMETRO": {
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
+  },
   "INPI": {
-   "cosine_tpl": 0.0604,
-   "novelty": 0.7456,
-   "n_tokens": 114
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "INSS": {
-   "cosine_tpl": 0.043,
-   "novelty": 0.7727,
-   "n_tokens": 88
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "IPHAN": {
-   "cosine_tpl": 0.0643,
-   "novelty": 0.79,
-   "n_tokens": 100
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "JBRJ": {
-   "cosine_tpl": 0.0313,
-   "novelty": 0.8656,
-   "n_tokens": 186
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "MCTI": {
-   "cosine_tpl": 0.031,
-   "novelty": 0.8019,
-   "n_tokens": 106
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "MDA": {
-   "cosine_tpl": 0.0375,
-   "novelty": 0.811,
-   "n_tokens": 127
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "MDHC": {
-   "cosine_tpl": 0.0291,
-   "novelty": 0.7872,
-   "n_tokens": 94
+   "cosine_tpl": 0.4887,
+   "novelty": 0.2156,
+   "n_tokens": 501
   },
   "MD": {
-   "cosine_tpl": 0.0618,
-   "novelty": 0.8482,
-   "n_tokens": 191
+   "cosine_tpl": 0.947,
+   "novelty": 0.0075,
+   "n_tokens": 402
   },
   "MEC": {
-   "cosine_tpl": 0.8876,
+   "cosine_tpl": 0.943,
    "novelty": 0.0,
    "n_tokens": 285
   },
   "MEMP": {
-   "cosine_tpl": 0.0231,
-   "novelty": 0.8235,
-   "n_tokens": 102
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "MESP": {
-   "cosine_tpl": 0.0416,
-   "novelty": 0.7831,
-   "n_tokens": 83
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "MF": {
-   "cosine_tpl": 0.0292,
-   "novelty": 0.8393,
-   "n_tokens": 112
+   "cosine_tpl": 0.8572,
+   "novelty": 0.0507,
+   "n_tokens": 434
   },
   "MGI": {
-   "cosine_tpl": 0.1052,
-   "novelty": 0.6618,
-   "n_tokens": 136
+   "cosine_tpl": 0.9994,
+   "novelty": 0.0,
+   "n_tokens": 401
   },
   "MIDR": {
-   "cosine_tpl": 0.044,
-   "novelty": 0.8496,
-   "n_tokens": 133
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "MINC": {
-   "cosine_tpl": 0.0351,
-   "novelty": 0.8786,
-   "n_tokens": 173
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "MJSP": {
-   "cosine_tpl": 0.0887,
-   "novelty": 0.7593,
-   "n_tokens": 108
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "MMA": {
-   "cosine_tpl": 0.0313,
-   "novelty": 0.8656,
-   "n_tokens": 186
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "MME": {
-   "cosine_tpl": 0.0353,
-   "novelty": 0.7912,
-   "n_tokens": 91
+   "cosine_tpl": 0.9773,
+   "novelty": 0.0075,
+   "n_tokens": 401
   },
   "MMULHERES": {
-   "cosine_tpl": 0.0371,
-   "novelty": 0.7907,
-   "n_tokens": 86
+   "cosine_tpl": 0.9628,
+   "novelty": 0.0,
+   "n_tokens": 333
+  },
+  "MPA": {
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "MPI": {
-   "cosine_tpl": 0.0326,
-   "novelty": 0.7931,
-   "n_tokens": 87
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "MPOR": {
-   "cosine_tpl": 0.0432,
-   "novelty": 0.7684,
-   "n_tokens": 95
+   "cosine_tpl": 0.9994,
+   "novelty": 0.0,
+   "n_tokens": 401
   },
   "MPO": {
-   "cosine_tpl": 0.0325,
-   "novelty": 0.7978,
-   "n_tokens": 89
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "MPS": {
-   "cosine_tpl": 0.0366,
-   "novelty": 0.7692,
-   "n_tokens": 78
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "MRE": {
-   "cosine_tpl": 0.0307,
-   "novelty": 0.8077,
-   "n_tokens": 78
+   "cosine_tpl": 0.9994,
+   "novelty": 0.0,
+   "n_tokens": 401
+  },
+  "MS": {
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "MTE": {
-   "cosine_tpl": 0.0492,
-   "novelty": 0.7879,
-   "n_tokens": 99
+   "cosine_tpl": 0.9994,
+   "novelty": 0.0,
+   "n_tokens": 401
   },
   "MTUR": {
-   "cosine_tpl": 0.0343,
-   "novelty": 0.7978,
-   "n_tokens": 89
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
+  },
+  "MT": {
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "PF": {
-   "cosine_tpl": 0.0546,
-   "novelty": 0.75,
-   "n_tokens": 84
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "PGFN": {
-   "cosine_tpl": 0.0292,
-   "novelty": 0.8393,
-   "n_tokens": 112
+   "cosine_tpl": 0.8572,
+   "novelty": 0.0507,
+   "n_tokens": 434
   },
   "PRF": {
-   "cosine_tpl": 0.039,
-   "novelty": 0.8095,
-   "n_tokens": 105
+   "cosine_tpl": 0.4205,
+   "novelty": 0.2162,
+   "n_tokens": 148
   },
   "RFB": {
-   "cosine_tpl": 0.0292,
-   "novelty": 0.8393,
-   "n_tokens": 112
+   "cosine_tpl": 0.8572,
+   "novelty": 0.0507,
+   "n_tokens": 434
   },
   "SFB": {
-   "cosine_tpl": 0.0313,
-   "novelty": 0.8656,
-   "n_tokens": 186
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "SGPR": {
-   "cosine_tpl": 0.0323,
-   "novelty": 0.7978,
-   "n_tokens": 89
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "STN": {
-   "cosine_tpl": 0.0292,
-   "novelty": 0.8393,
-   "n_tokens": 112
+   "cosine_tpl": 0.8572,
+   "novelty": 0.0507,
+   "n_tokens": 434
   },
   "SUDAM": {
-   "cosine_tpl": 0.044,
-   "novelty": 0.8496,
-   "n_tokens": 133
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "SUDECO": {
-   "cosine_tpl": 0.044,
-   "novelty": 0.8496,
-   "n_tokens": 133
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   },
   "SUDENE": {
-   "cosine_tpl": 0.044,
-   "novelty": 0.8496,
-   "n_tokens": 133
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
+  },
+  "SUSEP": {
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 402
   }
  },
  "acompanhamento": {
@@ -1147,7 +1237,7 @@
    "n_tokens": 36
   },
   "ANA": {
-   "cosine_tpl": 0.618,
+   "cosine_tpl": 0.6256,
    "novelty": 0.1111,
    "n_tokens": 36
   },
@@ -1171,7 +1261,7 @@
    "novelty": 0.0,
    "n_tokens": 36
   },
-  "ANS": {
+  "ANP": {
    "cosine_tpl": 1.0,
    "novelty": 0.0,
    "n_tokens": 36
@@ -1180,6 +1270,11 @@
    "cosine_tpl": 1.0,
    "novelty": 0.0,
    "n_tokens": 36
+  },
+  "ANTT": {
+   "cosine_tpl": 0.9845,
+   "novelty": 0.0,
+   "n_tokens": 35
   },
   "BCB": {
    "cosine_tpl": 1.0,
@@ -1192,17 +1287,17 @@
    "n_tokens": 36
   },
   "CAPES": {
-   "cosine_tpl": 0.1371,
+   "cosine_tpl": 0.1344,
    "novelty": 0.8243,
    "n_tokens": 74
   },
   "CENSIPAM": {
-   "cosine_tpl": 0.8111,
+   "cosine_tpl": 0.8051,
    "novelty": 0.0588,
    "n_tokens": 34
   },
   "CEX": {
-   "cosine_tpl": 0.8111,
+   "cosine_tpl": 0.8051,
    "novelty": 0.0588,
    "n_tokens": 34
   },
@@ -1212,7 +1307,7 @@
    "n_tokens": 36
   },
   "CM": {
-   "cosine_tpl": 0.8111,
+   "cosine_tpl": 0.8051,
    "novelty": 0.0588,
    "n_tokens": 34
   },
@@ -1227,12 +1322,12 @@
    "n_tokens": 36
   },
   "CODEVASF": {
-   "cosine_tpl": 0.9849,
+   "cosine_tpl": 0.9845,
    "novelty": 0.0,
    "n_tokens": 35
   },
   "COMAER": {
-   "cosine_tpl": 0.8111,
+   "cosine_tpl": 0.8051,
    "novelty": 0.0588,
    "n_tokens": 34
   },
@@ -1242,9 +1337,14 @@
    "n_tokens": 36
   },
   "CVM": {
-   "cosine_tpl": 0.3321,
+   "cosine_tpl": 0.3273,
    "novelty": 0.1667,
    "n_tokens": 24
+  },
+  "DNIT": {
+   "cosine_tpl": 0.9845,
+   "novelty": 0.0,
+   "n_tokens": 35
   },
   "DNOCS": {
    "cosine_tpl": 1.0,
@@ -1252,7 +1352,7 @@
    "n_tokens": 36
   },
   "EBSERH": {
-   "cosine_tpl": 0.1371,
+   "cosine_tpl": 0.1344,
    "novelty": 0.8243,
    "n_tokens": 74
   },
@@ -1267,12 +1367,12 @@
    "n_tokens": 36
   },
   "FNDE": {
-   "cosine_tpl": 0.1371,
+   "cosine_tpl": 0.1344,
    "novelty": 0.8243,
    "n_tokens": 74
   },
   "FOSORIO": {
-   "cosine_tpl": 0.8111,
+   "cosine_tpl": 0.8051,
    "novelty": 0.0588,
    "n_tokens": 34
   },
@@ -1287,12 +1387,12 @@
    "n_tokens": 36
   },
   "FUNDAJ": {
-   "cosine_tpl": 0.1371,
+   "cosine_tpl": 0.1344,
    "novelty": 0.8243,
    "n_tokens": 74
   },
   "HFA": {
-   "cosine_tpl": 0.8111,
+   "cosine_tpl": 0.8051,
    "novelty": 0.0588,
    "n_tokens": 34
   },
@@ -1302,7 +1402,7 @@
    "n_tokens": 36
   },
   "IBC": {
-   "cosine_tpl": 0.1371,
+   "cosine_tpl": 0.1344,
    "novelty": 0.8243,
    "n_tokens": 74
   },
@@ -1317,14 +1417,19 @@
    "n_tokens": 36
   },
   "INEP": {
-   "cosine_tpl": 0.1371,
+   "cosine_tpl": 0.1344,
    "novelty": 0.8243,
    "n_tokens": 74
   },
   "INES": {
-   "cosine_tpl": 0.1371,
+   "cosine_tpl": 0.1344,
    "novelty": 0.8243,
    "n_tokens": 74
+  },
+  "INMETRO": {
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 36
   },
   "INPI": {
    "cosine_tpl": 1.0,
@@ -1357,17 +1462,17 @@
    "n_tokens": 36
   },
   "MDHC": {
-   "cosine_tpl": 0.1909,
+   "cosine_tpl": 0.1875,
    "novelty": 0.629,
    "n_tokens": 62
   },
   "MD": {
-   "cosine_tpl": 0.8111,
+   "cosine_tpl": 0.8051,
    "novelty": 0.0588,
    "n_tokens": 34
   },
   "MEC": {
-   "cosine_tpl": 0.1371,
+   "cosine_tpl": 0.1344,
    "novelty": 0.8243,
    "n_tokens": 74
   },
@@ -1387,22 +1492,22 @@
    "n_tokens": 36
   },
   "MGI": {
-   "cosine_tpl": 0.9666,
+   "cosine_tpl": 0.9674,
    "novelty": 0.0,
    "n_tokens": 35
   },
   "MIDR": {
-   "cosine_tpl": 0.9849,
+   "cosine_tpl": 0.9845,
    "novelty": 0.0,
    "n_tokens": 35
   },
   "MINC": {
-   "cosine_tpl": 0.8572,
+   "cosine_tpl": 0.8522,
    "novelty": 0.0278,
    "n_tokens": 36
   },
   "MJSP": {
-   "cosine_tpl": 0.9872,
+   "cosine_tpl": 0.9877,
    "novelty": 0.0,
    "n_tokens": 35
   },
@@ -1417,6 +1522,11 @@
    "n_tokens": 36
   },
   "MMULHERES": {
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 36
+  },
+  "MPA": {
    "cosine_tpl": 1.0,
    "novelty": 0.0,
    "n_tokens": 36
@@ -1437,11 +1547,16 @@
    "n_tokens": 36
   },
   "MPS": {
-   "cosine_tpl": 0.9416,
+   "cosine_tpl": 0.9421,
    "novelty": 0.0,
    "n_tokens": 31
   },
   "MRE": {
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 36
+  },
+  "MS": {
    "cosine_tpl": 1.0,
    "novelty": 0.0,
    "n_tokens": 36
@@ -1456,6 +1571,11 @@
    "novelty": 0.0,
    "n_tokens": 36
   },
+  "MT": {
+   "cosine_tpl": 0.9845,
+   "novelty": 0.0,
+   "n_tokens": 35
+  },
   "PF": {
    "cosine_tpl": 1.0,
    "novelty": 0.0,
@@ -1467,9 +1587,9 @@
    "n_tokens": 36
   },
   "PRF": {
-   "cosine_tpl": 1.0,
-   "novelty": 0.0,
-   "n_tokens": 36
+   "cosine_tpl": 0.2542,
+   "novelty": 0.5159,
+   "n_tokens": 126
   },
   "RFB": {
    "cosine_tpl": 1.0,
@@ -1492,29 +1612,34 @@
    "n_tokens": 36
   },
   "SUDAM": {
-   "cosine_tpl": 0.9849,
+   "cosine_tpl": 0.9845,
    "novelty": 0.0,
    "n_tokens": 35
   },
   "SUDECO": {
-   "cosine_tpl": 0.9849,
+   "cosine_tpl": 0.9845,
    "novelty": 0.0,
    "n_tokens": 35
   },
   "SUDENE": {
-   "cosine_tpl": 0.9849,
+   "cosine_tpl": 0.9845,
    "novelty": 0.0,
    "n_tokens": 35
+  },
+  "SUSEP": {
+   "cosine_tpl": 1.0,
+   "novelty": 0.0,
+   "n_tokens": 36
   }
  },
  "riscos": {
   "AEB": {
-   "cosine_tpl": 0.042,
+   "cosine_tpl": 0.0405,
    "novelty": 0.9209,
    "n_tokens": 215
   },
   "ANAC": {
-   "cosine_tpl": 0.0049,
+   "cosine_tpl": 0.0048,
    "novelty": 0.95,
    "n_tokens": 20
   },
@@ -1524,102 +1649,112 @@
    "n_tokens": 120
   },
   "ANA": {
-   "cosine_tpl": 0.0406,
+   "cosine_tpl": 0.0392,
    "novelty": 0.9393,
    "n_tokens": 428
   },
   "ANCINE": {
-   "cosine_tpl": 0.06,
+   "cosine_tpl": 0.0585,
    "novelty": 0.9014,
    "n_tokens": 142
   },
   "ANEEL": {
-   "cosine_tpl": 0.0582,
+   "cosine_tpl": 0.0572,
    "novelty": 0.9152,
    "n_tokens": 224
   },
   "ANM": {
-   "cosine_tpl": 0.0344,
+   "cosine_tpl": 0.0332,
    "novelty": 0.918,
    "n_tokens": 244
   },
   "ANPD": {
-   "cosine_tpl": 0.0546,
+   "cosine_tpl": 0.0567,
    "novelty": 0.9045,
    "n_tokens": 199
   },
-  "ANS": {
-   "cosine_tpl": 0.0578,
-   "novelty": 0.9016,
-   "n_tokens": 366
+  "ANP": {
+   "cosine_tpl": 0.0724,
+   "novelty": 0.9055,
+   "n_tokens": 254
   },
   "ANTAQ": {
-   "cosine_tpl": 0.0024,
+   "cosine_tpl": 0.0023,
    "novelty": 0.9803,
    "n_tokens": 203
   },
+  "ANTT": {
+   "cosine_tpl": 0.051,
+   "novelty": 0.9006,
+   "n_tokens": 181
+  },
   "CADE": {
-   "cosine_tpl": 0.0056,
+   "cosine_tpl": 0.0053,
    "novelty": 0.9444,
    "n_tokens": 18
   },
   "CAPES": {
-   "cosine_tpl": 0.0043,
+   "cosine_tpl": 0.0039,
    "novelty": 0.9787,
    "n_tokens": 47
   },
   "CENSIPAM": {
-   "cosine_tpl": 0.0542,
+   "cosine_tpl": 0.0523,
    "novelty": 0.9121,
    "n_tokens": 182
   },
   "CEX": {
-   "cosine_tpl": 0.0542,
+   "cosine_tpl": 0.0523,
    "novelty": 0.9121,
    "n_tokens": 182
   },
   "CGU": {
-   "cosine_tpl": 0.0589,
+   "cosine_tpl": 0.0604,
    "novelty": 0.905,
    "n_tokens": 179
   },
   "CM": {
-   "cosine_tpl": 0.0542,
+   "cosine_tpl": 0.0523,
    "novelty": 0.9121,
    "n_tokens": 182
   },
   "CNPQ": {
-   "cosine_tpl": 0.0423,
+   "cosine_tpl": 0.0408,
    "novelty": 0.9245,
    "n_tokens": 159
   },
   "COAF": {
-   "cosine_tpl": 0.0833,
-   "novelty": 0.904,
-   "n_tokens": 177
+   "cosine_tpl": 0.0827,
+   "novelty": 0.9066,
+   "n_tokens": 182
   },
   "CODEVASF": {
-   "cosine_tpl": 0.0635,
+   "cosine_tpl": 0.0622,
    "novelty": 0.9117,
    "n_tokens": 487
   },
   "COMAER": {
-   "cosine_tpl": 0.0542,
+   "cosine_tpl": 0.0523,
    "novelty": 0.9121,
    "n_tokens": 182
   },
   "CONAB": {
-   "cosine_tpl": 0.1382,
+   "cosine_tpl": 0.135,
    "novelty": 0.7541,
    "n_tokens": 61
   },
+  "DNIT": {
+   "cosine_tpl": 0.051,
+   "novelty": 0.9006,
+   "n_tokens": 181
+  },
   "DNOCS": {
-   "cosine_tpl": 0.0467,
+   "cosine_tpl": 0.0461,
    "novelty": 0.9438,
    "n_tokens": 445
   },
   "EBSERH": {
-   "cosine_tpl": 0.0043,
+   "cosine_tpl": 0.0039,
    "novelty": 0.9787,
    "n_tokens": 47
   },
@@ -1629,17 +1764,17 @@
    "n_tokens": 8
   },
   "FNDE": {
-   "cosine_tpl": 0.0043,
+   "cosine_tpl": 0.0039,
    "novelty": 0.9787,
    "n_tokens": 47
   },
   "FOSORIO": {
-   "cosine_tpl": 0.0542,
+   "cosine_tpl": 0.0523,
    "novelty": 0.9121,
    "n_tokens": 182
   },
   "FUNARTE": {
-   "cosine_tpl": 0.065,
+   "cosine_tpl": 0.0666,
    "novelty": 0.9,
    "n_tokens": 170
   },
@@ -1649,591 +1784,651 @@
    "n_tokens": 2
   },
   "FUNDAJ": {
-   "cosine_tpl": 0.0043,
+   "cosine_tpl": 0.0039,
    "novelty": 0.9787,
    "n_tokens": 47
   },
   "HFA": {
-   "cosine_tpl": 0.0542,
+   "cosine_tpl": 0.0523,
    "novelty": 0.9121,
    "n_tokens": 182
   },
   "IBAMA": {
-   "cosine_tpl": 0.0668,
+   "cosine_tpl": 0.0653,
    "novelty": 0.9155,
    "n_tokens": 414
   },
   "IBC": {
-   "cosine_tpl": 0.0043,
+   "cosine_tpl": 0.0039,
    "novelty": 0.9787,
    "n_tokens": 47
   },
   "IBGE": {
-   "cosine_tpl": 0.0834,
+   "cosine_tpl": 0.0827,
    "novelty": 0.8991,
    "n_tokens": 327
   },
   "ICMBIO": {
-   "cosine_tpl": 0.0668,
+   "cosine_tpl": 0.0653,
    "novelty": 0.9155,
    "n_tokens": 414
   },
   "INEP": {
-   "cosine_tpl": 0.0043,
+   "cosine_tpl": 0.0039,
    "novelty": 0.9787,
    "n_tokens": 47
   },
   "INES": {
-   "cosine_tpl": 0.0043,
+   "cosine_tpl": 0.0039,
    "novelty": 0.9787,
    "n_tokens": 47
   },
+  "INMETRO": {
+   "cosine_tpl": 0.0091,
+   "novelty": 0.9574,
+   "n_tokens": 141
+  },
   "INPI": {
-   "cosine_tpl": 0.0605,
+   "cosine_tpl": 0.0588,
    "novelty": 0.8881,
    "n_tokens": 134
   },
   "INSS": {
-   "cosine_tpl": 0.042,
+   "cosine_tpl": 0.0408,
    "novelty": 0.9213,
    "n_tokens": 178
   },
   "IPHAN": {
-   "cosine_tpl": 0.0464,
+   "cosine_tpl": 0.0453,
    "novelty": 0.8962,
    "n_tokens": 106
   },
   "JBRJ": {
-   "cosine_tpl": 0.0668,
+   "cosine_tpl": 0.0653,
    "novelty": 0.9155,
    "n_tokens": 414
   },
   "MCTI": {
-   "cosine_tpl": 0.0896,
+   "cosine_tpl": 0.0907,
    "novelty": 0.9157,
    "n_tokens": 178
   },
   "MDA": {
-   "cosine_tpl": 0.1382,
+   "cosine_tpl": 0.135,
    "novelty": 0.7541,
    "n_tokens": 61
   },
   "MDHC": {
-   "cosine_tpl": 0.0605,
+   "cosine_tpl": 0.059,
    "novelty": 0.9029,
    "n_tokens": 278
   },
   "MD": {
-   "cosine_tpl": 0.0542,
+   "cosine_tpl": 0.0523,
    "novelty": 0.9121,
    "n_tokens": 182
   },
   "MEC": {
-   "cosine_tpl": 0.0043,
+   "cosine_tpl": 0.0039,
    "novelty": 0.9787,
    "n_tokens": 47
   },
   "MEMP": {
-   "cosine_tpl": 0.0464,
+   "cosine_tpl": 0.0453,
    "novelty": 0.8962,
    "n_tokens": 106
   },
   "MESP": {
-   "cosine_tpl": 0.0086,
+   "cosine_tpl": 0.0081,
    "novelty": 0.9485,
    "n_tokens": 97
   },
   "MF": {
-   "cosine_tpl": 0.047,
+   "cosine_tpl": 0.0459,
    "novelty": 0.8952,
    "n_tokens": 105
   },
   "MGI": {
-   "cosine_tpl": 0.0563,
+   "cosine_tpl": 0.0545,
    "novelty": 0.9212,
    "n_tokens": 241
   },
   "MIDR": {
-   "cosine_tpl": 0.0635,
+   "cosine_tpl": 0.0622,
    "novelty": 0.9117,
    "n_tokens": 487
   },
   "MINC": {
-   "cosine_tpl": 0.0417,
+   "cosine_tpl": 0.0405,
    "novelty": 0.913,
    "n_tokens": 161
   },
   "MMA": {
-   "cosine_tpl": 0.0668,
+   "cosine_tpl": 0.0653,
    "novelty": 0.9155,
    "n_tokens": 414
   },
   "MME": {
-   "cosine_tpl": 0.0016,
+   "cosine_tpl": 0.0015,
    "novelty": 0.9926,
    "n_tokens": 136
   },
   "MMULHERES": {
-   "cosine_tpl": 0.1727,
+   "cosine_tpl": 0.1755,
    "novelty": 0.8978,
    "n_tokens": 274
   },
+  "MPA": {
+   "cosine_tpl": 0.0496,
+   "novelty": 0.9187,
+   "n_tokens": 529
+  },
   "MPOR": {
-   "cosine_tpl": 0.0287,
+   "cosine_tpl": 0.0279,
    "novelty": 0.9435,
    "n_tokens": 602
   },
   "MPO": {
-   "cosine_tpl": 0.0076,
+   "cosine_tpl": 0.0071,
    "novelty": 0.9669,
    "n_tokens": 151
   },
   "MPS": {
-   "cosine_tpl": 0.0403,
+   "cosine_tpl": 0.0393,
    "novelty": 0.9346,
    "n_tokens": 107
   },
   "MRE": {
-   "cosine_tpl": 0.0505,
+   "cosine_tpl": 0.0483,
    "novelty": 0.875,
    "n_tokens": 152
   },
+  "MS": {
+   "cosine_tpl": 0.0381,
+   "novelty": 0.9259,
+   "n_tokens": 189
+  },
   "MTE": {
-   "cosine_tpl": 0.0464,
+   "cosine_tpl": 0.0453,
    "novelty": 0.8962,
    "n_tokens": 106
   },
   "MTUR": {
-   "cosine_tpl": 0.0104,
+   "cosine_tpl": 0.0099,
    "novelty": 0.9275,
    "n_tokens": 69
   },
+  "MT": {
+   "cosine_tpl": 0.051,
+   "novelty": 0.9006,
+   "n_tokens": 181
+  },
   "PF": {
-   "cosine_tpl": 0.0404,
+   "cosine_tpl": 0.0392,
    "novelty": 0.9255,
    "n_tokens": 188
   },
   "PGFN": {
-   "cosine_tpl": 0.047,
+   "cosine_tpl": 0.0459,
    "novelty": 0.8952,
    "n_tokens": 105
   },
   "PRF": {
-   "cosine_tpl": 0.077,
+   "cosine_tpl": 0.0759,
    "novelty": 0.9124,
    "n_tokens": 251
   },
   "RFB": {
-   "cosine_tpl": 0.047,
+   "cosine_tpl": 0.0459,
    "novelty": 0.8952,
    "n_tokens": 105
   },
   "SFB": {
-   "cosine_tpl": 0.0668,
+   "cosine_tpl": 0.0653,
    "novelty": 0.9155,
    "n_tokens": 414
   },
   "SGPR": {
-   "cosine_tpl": 0.0388,
+   "cosine_tpl": 0.038,
    "novelty": 0.9257,
    "n_tokens": 175
   },
   "STN": {
-   "cosine_tpl": 0.047,
+   "cosine_tpl": 0.0459,
    "novelty": 0.8952,
    "n_tokens": 105
   },
   "SUDAM": {
-   "cosine_tpl": 0.0635,
+   "cosine_tpl": 0.0622,
    "novelty": 0.9117,
    "n_tokens": 487
   },
   "SUDECO": {
-   "cosine_tpl": 0.0635,
+   "cosine_tpl": 0.0622,
    "novelty": 0.9117,
    "n_tokens": 487
   },
   "SUDENE": {
-   "cosine_tpl": 0.0635,
+   "cosine_tpl": 0.0622,
    "novelty": 0.9117,
    "n_tokens": 487
+  },
+  "SUSEP": {
+   "cosine_tpl": 0.0386,
+   "novelty": 0.9161,
+   "n_tokens": 143
   }
  },
  "papeis": {
   "AEB": {
-   "cosine_tpl": 0.875,
+   "cosine_tpl": 0.871,
    "novelty": 0.0473,
    "n_tokens": 423
   },
   "ANAC": {
-   "cosine_tpl": 0.8984,
+   "cosine_tpl": 0.8952,
    "novelty": 0.0495,
    "n_tokens": 424
   },
   "ANATEL": {
-   "cosine_tpl": 0.9069,
+   "cosine_tpl": 0.9039,
    "novelty": 0.0405,
    "n_tokens": 420
   },
   "ANA": {
-   "cosine_tpl": 0.7952,
+   "cosine_tpl": 0.7893,
    "novelty": 0.0676,
    "n_tokens": 414
   },
   "ANCINE": {
-   "cosine_tpl": 0.8499,
+   "cosine_tpl": 0.8454,
    "novelty": 0.0562,
    "n_tokens": 427
   },
   "ANEEL": {
-   "cosine_tpl": 0.8995,
+   "cosine_tpl": 0.8968,
    "novelty": 0.0455,
    "n_tokens": 418
   },
   "ANM": {
-   "cosine_tpl": 0.8794,
+   "cosine_tpl": 0.8756,
    "novelty": 0.054,
    "n_tokens": 426
   },
   "ANPD": {
-   "cosine_tpl": 0.8284,
+   "cosine_tpl": 0.8245,
    "novelty": 0.0674,
    "n_tokens": 430
   },
-  "ANS": {
-   "cosine_tpl": 0.8327,
-   "novelty": 0.0628,
-   "n_tokens": 430
+  "ANP": {
+   "cosine_tpl": 0.7203,
+   "novelty": 0.0946,
+   "n_tokens": 444
   },
   "ANTAQ": {
-   "cosine_tpl": 0.8361,
+   "cosine_tpl": 0.8424,
    "novelty": 0.0606,
    "n_tokens": 429
   },
+  "ANTT": {
+   "cosine_tpl": 0.901,
+   "novelty": 0.0457,
+   "n_tokens": 416
+  },
   "BCB": {
-   "cosine_tpl": 0.8716,
+   "cosine_tpl": 0.8674,
    "novelty": 0.0546,
    "n_tokens": 421
   },
   "CADE": {
-   "cosine_tpl": 0.8817,
+   "cosine_tpl": 0.8779,
    "novelty": 0.0495,
    "n_tokens": 424
   },
   "CAPES": {
-   "cosine_tpl": 0.7566,
+   "cosine_tpl": 0.7488,
    "novelty": 0.1568,
    "n_tokens": 491
   },
   "CENSIPAM": {
-   "cosine_tpl": 0.9158,
+   "cosine_tpl": 0.9126,
    "novelty": 0.0566,
    "n_tokens": 424
   },
   "CEX": {
-   "cosine_tpl": 0.9158,
+   "cosine_tpl": 0.9126,
    "novelty": 0.0566,
    "n_tokens": 424
   },
   "CGU": {
-   "cosine_tpl": 0.9057,
+   "cosine_tpl": 0.9036,
    "novelty": 0.0405,
    "n_tokens": 420
   },
   "CM": {
-   "cosine_tpl": 0.9158,
+   "cosine_tpl": 0.9126,
    "novelty": 0.0566,
    "n_tokens": 424
   },
   "CNPQ": {
-   "cosine_tpl": 0.7984,
+   "cosine_tpl": 0.7928,
    "novelty": 0.0693,
    "n_tokens": 433
   },
   "COAF": {
-   "cosine_tpl": 0.8129,
+   "cosine_tpl": 0.809,
    "novelty": 0.0605,
    "n_tokens": 430
   },
   "CODEVASF": {
-   "cosine_tpl": 0.8764,
+   "cosine_tpl": 0.8719,
    "novelty": 0.0665,
    "n_tokens": 421
   },
   "COMAER": {
-   "cosine_tpl": 0.9158,
+   "cosine_tpl": 0.9126,
    "novelty": 0.0566,
    "n_tokens": 424
   },
   "CONAB": {
-   "cosine_tpl": 0.8271,
+   "cosine_tpl": 0.8219,
    "novelty": 0.0622,
    "n_tokens": 434
   },
   "CVM": {
-   "cosine_tpl": 0.5547,
+   "cosine_tpl": 0.5505,
    "novelty": 0.1055,
    "n_tokens": 417
   },
+  "DNIT": {
+   "cosine_tpl": 0.901,
+   "novelty": 0.0457,
+   "n_tokens": 416
+  },
   "DNOCS": {
-   "cosine_tpl": 0.8921,
+   "cosine_tpl": 0.8888,
    "novelty": 0.0495,
    "n_tokens": 424
   },
   "EBSERH": {
-   "cosine_tpl": 0.7566,
+   "cosine_tpl": 0.7488,
    "novelty": 0.1568,
    "n_tokens": 491
   },
   "FCRB": {
-   "cosine_tpl": 0.828,
+   "cosine_tpl": 0.8233,
    "novelty": 0.0587,
    "n_tokens": 426
   },
   "FIOCRUZ": {
-   "cosine_tpl": 0.7041,
+   "cosine_tpl": 0.6972,
    "novelty": 0.0887,
    "n_tokens": 406
   },
   "FNDE": {
-   "cosine_tpl": 0.7566,
+   "cosine_tpl": 0.7488,
    "novelty": 0.1568,
    "n_tokens": 491
   },
   "FOSORIO": {
-   "cosine_tpl": 0.9158,
+   "cosine_tpl": 0.9126,
    "novelty": 0.0566,
    "n_tokens": 424
   },
   "FUNARTE": {
-   "cosine_tpl": 0.9152,
+   "cosine_tpl": 0.9124,
    "novelty": 0.045,
    "n_tokens": 422
   },
   "FUNDACENTRO": {
-   "cosine_tpl": 0.853,
+   "cosine_tpl": 0.8481,
    "novelty": 0.0546,
    "n_tokens": 421
   },
   "FUNDAJ": {
-   "cosine_tpl": 0.7566,
+   "cosine_tpl": 0.7488,
    "novelty": 0.1568,
    "n_tokens": 491
   },
   "HFA": {
-   "cosine_tpl": 0.9158,
+   "cosine_tpl": 0.9126,
    "novelty": 0.0566,
    "n_tokens": 424
   },
   "IBAMA": {
-   "cosine_tpl": 0.8641,
+   "cosine_tpl": 0.8593,
    "novelty": 0.0576,
    "n_tokens": 434
   },
   "IBC": {
-   "cosine_tpl": 0.7566,
+   "cosine_tpl": 0.7488,
    "novelty": 0.1568,
    "n_tokens": 491
   },
   "IBGE": {
-   "cosine_tpl": 0.916,
+   "cosine_tpl": 0.9137,
    "novelty": 0.0314,
    "n_tokens": 414
   },
   "ICMBIO": {
-   "cosine_tpl": 0.8641,
+   "cosine_tpl": 0.8593,
    "novelty": 0.0576,
    "n_tokens": 434
   },
   "INEP": {
-   "cosine_tpl": 0.7566,
+   "cosine_tpl": 0.7488,
    "novelty": 0.1568,
    "n_tokens": 491
   },
   "INES": {
-   "cosine_tpl": 0.7566,
+   "cosine_tpl": 0.7488,
    "novelty": 0.1568,
    "n_tokens": 491
   },
+  "INMETRO": {
+   "cosine_tpl": 0.8924,
+   "novelty": 0.0496,
+   "n_tokens": 423
+  },
   "INPI": {
-   "cosine_tpl": 0.7716,
+   "cosine_tpl": 0.7677,
    "novelty": 0.0801,
    "n_tokens": 437
   },
   "INSS": {
-   "cosine_tpl": 0.8955,
+   "cosine_tpl": 0.8936,
    "novelty": 0.0481,
    "n_tokens": 416
   },
   "IPHAN": {
-   "cosine_tpl": 0.8775,
+   "cosine_tpl": 0.875,
    "novelty": 0.054,
    "n_tokens": 426
   },
   "JBRJ": {
-   "cosine_tpl": 0.8641,
+   "cosine_tpl": 0.8593,
    "novelty": 0.0576,
    "n_tokens": 434
   },
   "MCTI": {
-   "cosine_tpl": 0.7772,
+   "cosine_tpl": 0.7759,
    "novelty": 0.0677,
    "n_tokens": 443
   },
   "MDA": {
-   "cosine_tpl": 0.8271,
+   "cosine_tpl": 0.8219,
    "novelty": 0.0622,
    "n_tokens": 434
   },
   "MDHC": {
-   "cosine_tpl": 0.8065,
+   "cosine_tpl": 0.8016,
    "novelty": 0.0525,
    "n_tokens": 400
   },
   "MD": {
-   "cosine_tpl": 0.9158,
+   "cosine_tpl": 0.9126,
    "novelty": 0.0566,
    "n_tokens": 424
   },
   "MEC": {
-   "cosine_tpl": 0.7566,
+   "cosine_tpl": 0.7488,
    "novelty": 0.1568,
    "n_tokens": 491
   },
   "MEMP": {
-   "cosine_tpl": 0.7806,
+   "cosine_tpl": 0.7751,
    "novelty": 0.0668,
    "n_tokens": 434
   },
   "MESP": {
-   "cosine_tpl": 0.9306,
+   "cosine_tpl": 0.9286,
    "novelty": 0.0356,
    "n_tokens": 421
   },
   "MF": {
-   "cosine_tpl": 0.8404,
+   "cosine_tpl": 0.8371,
    "novelty": 0.0687,
    "n_tokens": 422
   },
   "MGI": {
-   "cosine_tpl": 0.8771,
+   "cosine_tpl": 0.8759,
    "novelty": 0.043,
    "n_tokens": 442
   },
   "MIDR": {
-   "cosine_tpl": 0.8764,
+   "cosine_tpl": 0.8719,
    "novelty": 0.0665,
    "n_tokens": 421
   },
   "MINC": {
-   "cosine_tpl": 0.9079,
+   "cosine_tpl": 0.9055,
    "novelty": 0.0378,
    "n_tokens": 423
   },
   "MJSP": {
-   "cosine_tpl": 0.8631,
+   "cosine_tpl": 0.8595,
    "novelty": 0.0516,
    "n_tokens": 426
   },
   "MMA": {
-   "cosine_tpl": 0.8641,
+   "cosine_tpl": 0.8593,
    "novelty": 0.0576,
    "n_tokens": 434
   },
   "MME": {
-   "cosine_tpl": 0.8755,
+   "cosine_tpl": 0.8721,
    "novelty": 0.0443,
    "n_tokens": 429
   },
   "MMULHERES": {
-   "cosine_tpl": 0.9027,
+   "cosine_tpl": 0.9003,
    "novelty": 0.0359,
    "n_tokens": 418
   },
+  "MPA": {
+   "cosine_tpl": 0.8461,
+   "novelty": 0.0539,
+   "n_tokens": 427
+  },
   "MPI": {
-   "cosine_tpl": 0.8645,
+   "cosine_tpl": 0.8624,
    "novelty": 0.0474,
    "n_tokens": 422
   },
   "MPOR": {
-   "cosine_tpl": 0.8138,
+   "cosine_tpl": 0.8091,
    "novelty": 0.0546,
    "n_tokens": 403
   },
   "MPO": {
-   "cosine_tpl": 0.8356,
+   "cosine_tpl": 0.8316,
    "novelty": 0.0539,
    "n_tokens": 427
   },
   "MPS": {
-   "cosine_tpl": 0.8591,
+   "cosine_tpl": 0.8553,
    "novelty": 0.0453,
    "n_tokens": 397
   },
   "MRE": {
-   "cosine_tpl": 0.8746,
+   "cosine_tpl": 0.8709,
    "novelty": 0.0402,
    "n_tokens": 423
   },
+  "MS": {
+   "cosine_tpl": 0.902,
+   "novelty": 0.0404,
+   "n_tokens": 421
+  },
   "MTE": {
-   "cosine_tpl": 0.846,
+   "cosine_tpl": 0.8416,
    "novelty": 0.0493,
    "n_tokens": 426
   },
   "MTUR": {
-   "cosine_tpl": 0.8721,
+   "cosine_tpl": 0.8679,
    "novelty": 0.0415,
    "n_tokens": 434
   },
+  "MT": {
+   "cosine_tpl": 0.901,
+   "novelty": 0.0457,
+   "n_tokens": 416
+  },
   "PF": {
-   "cosine_tpl": 0.9083,
+   "cosine_tpl": 0.9059,
    "novelty": 0.0404,
    "n_tokens": 421
   },
   "PGFN": {
-   "cosine_tpl": 0.8404,
+   "cosine_tpl": 0.8371,
    "novelty": 0.0687,
    "n_tokens": 422
   },
   "PRF": {
-   "cosine_tpl": 0.8525,
+   "cosine_tpl": 0.85,
    "novelty": 0.0585,
    "n_tokens": 427
   },
   "RFB": {
-   "cosine_tpl": 0.8404,
+   "cosine_tpl": 0.8371,
    "novelty": 0.0687,
    "n_tokens": 422
   },
   "SFB": {
-   "cosine_tpl": 0.8641,
+   "cosine_tpl": 0.8593,
    "novelty": 0.0576,
    "n_tokens": 434
   },
   "SGPR": {
-   "cosine_tpl": 0.8997,
+   "cosine_tpl": 0.8982,
    "novelty": 0.0561,
    "n_tokens": 428
   },
   "STN": {
-   "cosine_tpl": 0.8404,
+   "cosine_tpl": 0.8371,
    "novelty": 0.0687,
    "n_tokens": 422
   },
   "SUDAM": {
-   "cosine_tpl": 0.8764,
+   "cosine_tpl": 0.8719,
    "novelty": 0.0665,
    "n_tokens": 421
   },
   "SUDECO": {
-   "cosine_tpl": 0.8764,
+   "cosine_tpl": 0.8719,
    "novelty": 0.0665,
    "n_tokens": 421
   },
   "SUDENE": {
-   "cosine_tpl": 0.8764,
+   "cosine_tpl": 0.8719,
    "novelty": 0.0665,
    "n_tokens": 421
+  },
+  "SUSEP": {
+   "cosine_tpl": 0.8877,
+   "novelty": 0.0433,
+   "n_tokens": 416
   }
  }
 }

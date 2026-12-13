@@ -43,6 +43,74 @@
     {
       "field": "tratamento",
       "scale_label": "tratamento",
+      "original": "mitigar o risco Reduzir ou",
+      "normalized": "mitigar o risco Reduzir ou",
+      "suggested": "mitigar",
+      "suggested_score": 0.42,
+      "score": 0.42,
+      "method": "unmatched",
+      "count": 6,
+      "siglas": [
+        "COAF"
+      ],
+      "examples": [
+        {
+          "sigla": "COAF",
+          "context": "PTD pela alta administração Baixo comprometimento das"
+        },
+        {
+          "sigla": "COAF",
+          "context": "cronogramas pactuados"
+        },
+        {
+          "sigla": "COAF",
+          "context": "executar a transformação digital Falta de prioridade do"
+        },
+        {
+          "sigla": "COAF",
+          "context": "pública Indisponibilidade dos"
+        },
+        {
+          "sigla": "COAF",
+          "context": "sistemas de acesso para o cidadão Indisponibilidade dos"
+        }
+      ],
+      "alias_snippet": "",
+      "impact": 3.46
+    },
+    {
+      "field": "probabilidade",
+      "scale_label": "probabilidade",
+      "original": "RARO POUCO",
+      "normalized": "RARO POUCO",
+      "suggested": "raro",
+      "suggested_score": 0.57,
+      "score": 0.57,
+      "method": "unmatched",
+      "count": 3,
+      "siglas": [
+        "PRF"
+      ],
+      "examples": [
+        {
+          "sigla": "PRF",
+          "context": "Alteração na Política Pública. Despriorização do PTD pela alta"
+        },
+        {
+          "sigla": "PRF",
+          "context": "Perda de integridade de dados"
+        },
+        {
+          "sigla": "PRF",
+          "context": "alteração normativa vinculante. Indisponibilidade dos sistemas de"
+        }
+      ],
+      "alias_snippet": "\"raro pouco\": \"raro\",",
+      "impact": 1.29
+    },
+    {
+      "field": "tratamento",
+      "scale_label": "tratamento",
       "original": "Reuniões periódicas de acompanhamento e reportar continuamente a alta gestão. 4. Prospecção de formas alternativas para a composição da força de trabalho. 7. Alinhamento com as estratégias e planos de Governo. 9. Reuniões periódicas de divulgação de informações do Plano e entregas realizadas.",
       "normalized": "Reuniões periódicas de acompanhamento e reportar continuamente a alta gestão. 4. Prospecção de formas alternativas para a composição da força de trabalho. 7. Alinhamento com as estratégias e planos de Governo. 9. Reuniões periódicas de divulgação de informações do Plano e entregas realizadas.",
       "suggested": "transferir",
@@ -723,6 +791,28 @@
       "impact": 0.74
     },
     {
+      "field": "tratamento",
+      "scale_label": "tratamento",
+      "original": "Reduzir ou mitigar o risco Reduzir ou",
+      "normalized": "Reduzir ou mitigar o risco Reduzir ou",
+      "suggested": "mitigar",
+      "suggested_score": 0.32,
+      "score": 0.32,
+      "method": "unmatched",
+      "count": 1,
+      "siglas": [
+        "COAF"
+      ],
+      "examples": [
+        {
+          "sigla": "COAF",
+          "context": "Problemas com perda e / ou integridade de dados Indisponibilidade das equipes de TI para"
+        }
+      ],
+      "alias_snippet": "",
+      "impact": 0.68
+    },
+    {
       "field": "probabilidade",
       "scale_label": "probabilidade",
       "original": "1-Alto",
@@ -765,18 +855,40 @@
       ],
       "alias_snippet": "",
       "impact": 0.6
+    },
+    {
+      "field": "probabilidade",
+      "scale_label": "probabilidade",
+      "original": "POUCO PROVÁVEL POUCO",
+      "normalized": "pouco provável",
+      "suggested": "pouco provável",
+      "suggested_score": 0.82,
+      "score": 0.82,
+      "method": "fuzzy_low",
+      "count": 1,
+      "siglas": [
+        "PRF"
+      ],
+      "examples": [
+        {
+          "sigla": "PRF",
+          "context": "áreas de negócio com as ações pactuadas. Baixa priorização das ações do"
+        }
+      ],
+      "alias_snippet": "\"pouco provavel pouco\": \"pouco provável\",",
+      "impact": 0.18
     }
   ],
   "summary_by_field": {
     "probabilidade": {
-      "cases": 10,
-      "uniques": 4,
-      "impact_total": 7.11
+      "cases": 14,
+      "uniques": 6,
+      "impact_total": 8.58
     },
     "tratamento": {
-      "cases": 19,
-      "uniques": 19,
-      "impact_total": 16.43
+      "cases": 26,
+      "uniques": 21,
+      "impact_total": 20.57
     },
     "impacto": {
       "cases": 11,
@@ -785,10 +897,11 @@
     }
   },
   "summary_by_method": {
-    "unmatched": 40
+    "unmatched": 50,
+    "fuzzy_low": 1
   },
-  "total_cases": 40,
-  "total_uniques": 34,
+  "total_cases": 51,
+  "total_uniques": 38,
   "curation": {
     "items": [
       {
@@ -800,11 +913,9 @@
         "suggested_score": 0.92,
         "score": 0.92,
         "method": "fuzzy_high",
-        "count": 100,
+        "count": 81,
         "siglas": [
           "ANCINE",
-          "ANS",
-          "DNOCS",
           "MDHC",
           "MEMP",
           "MTUR"
@@ -832,7 +943,7 @@
           }
         ],
         "alias_snippet": "\"integracao a ferramenta de avaliacao da satisfacao dos\": \"Integração à ferramenta de avaliação da satisfação dos usuários\",",
-        "impact": 7.7
+        "impact": 6.24
       },
       {
         "field": "produto",
@@ -919,11 +1030,10 @@
         "suggested_score": 0.92,
         "score": 0.93,
         "method": "fuzzy_high",
-        "count": 35,
+        "count": 31,
         "siglas": [
           "ANA",
           "CADE",
-          "DNOCS",
           "FCRB",
           "INMETRO",
           "INSS",
@@ -953,7 +1063,7 @@
           }
         ],
         "alias_snippet": "\"auto-avaliacao, analise de lacunas e planejamento\": \"Auto-avaliação, análise de lacunas e planejamento do PPSI\",",
-        "impact": 2.62
+        "impact": 2.32
       },
       {
         "field": "produto",
@@ -1035,49 +1145,6 @@
       {
         "field": "produto",
         "scale_label": "produto",
-        "original": "Auto-avaliação, análise de lacunas e planejamento do",
-        "normalized": "Auto-avaliação, análise de lacunas e planejamento do PPSI",
-        "suggested": "Auto-avaliação, análise de lacunas e planejamento do PPSI",
-        "suggested_score": 0.95,
-        "score": 0.95,
-        "method": "fuzzy_high",
-        "count": 31,
-        "siglas": [
-          "DNOCS",
-          "MDHC",
-          "MEMP",
-          "MF",
-          "MRE",
-          "MTUR"
-        ],
-        "examples": [
-          {
-            "sigla": "DNOCS",
-            "context": "PPSI Ciclo 5"
-          },
-          {
-            "sigla": "DNOCS",
-            "context": "PPSI Ciclo 6"
-          },
-          {
-            "sigla": "DNOCS",
-            "context": "PPSI Ciclo 7"
-          },
-          {
-            "sigla": "MDHC",
-            "context": "(PPSI) - Ciclo 1"
-          },
-          {
-            "sigla": "MDHC",
-            "context": "(PPSI) - Ciclo 2"
-          }
-        ],
-        "alias_snippet": "\"auto-avaliacao, analise de lacunas e planejamento do\": \"Auto-avaliação, análise de lacunas e planejamento do PPSI\",",
-        "impact": 1.43
-      },
-      {
-        "field": "produto",
-        "scale_label": "produto",
         "original": "Integração à base de dados (O",
         "normalized": "Integração à base de dados",
         "suggested": "Integração à base de dados",
@@ -1112,6 +1179,48 @@
         ],
         "alias_snippet": "\"integracao a base de dados (o\": \"Integração à base de dados\",",
         "impact": 1.43
+      },
+      {
+        "field": "produto",
+        "scale_label": "produto",
+        "original": "Auto-avaliação, análise de lacunas e planejamento do",
+        "normalized": "Auto-avaliação, análise de lacunas e planejamento do PPSI",
+        "suggested": "Auto-avaliação, análise de lacunas e planejamento do PPSI",
+        "suggested_score": 0.95,
+        "score": 0.95,
+        "method": "fuzzy_high",
+        "count": 28,
+        "siglas": [
+          "MDHC",
+          "MEMP",
+          "MF",
+          "MRE",
+          "MTUR"
+        ],
+        "examples": [
+          {
+            "sigla": "MDHC",
+            "context": "(PPSI) - Ciclo 1"
+          },
+          {
+            "sigla": "MDHC",
+            "context": "(PPSI) - Ciclo 2"
+          },
+          {
+            "sigla": "MDHC",
+            "context": "(PPSI) - Ciclo 3"
+          },
+          {
+            "sigla": "MDHC",
+            "context": "(PPSI) - Ciclo 4"
+          },
+          {
+            "sigla": "MDHC",
+            "context": "(PPSI) - Ciclo 5"
+          }
+        ],
+        "alias_snippet": "\"auto-avaliacao, analise de lacunas e planejamento do\": \"Auto-avaliação, análise de lacunas e planejamento do PPSI\",",
+        "impact": 1.29
       },
       {
         "field": "produto",
@@ -1151,44 +1260,6 @@
         ],
         "alias_snippet": "\"integracao a ferramenta de avaliacao da satisfacao dos usuar\": \"Integração à ferramenta de avaliação da satisfação dos usuários\",",
         "impact": 0.89
-      },
-      {
-        "field": "produto",
-        "scale_label": "produto",
-        "original": "Disponibilidade em acesso digital",
-        "normalized": "Disponibilização em Acesso Digital",
-        "suggested": "Disponibilização em Acesso Digital",
-        "suggested_score": 0.9,
-        "score": 0.9,
-        "method": "fuzzy_high",
-        "count": 7,
-        "siglas": [
-          "FUNAI"
-        ],
-        "examples": [
-          {
-            "sigla": "FUNAI",
-            "context": "Aprovar projetos de visitação turística em Terra Indígena"
-          },
-          {
-            "sigla": "FUNAI",
-            "context": "Consultar documentos do acervo arquivístico da Fundação Nacional do Índio;"
-          },
-          {
-            "sigla": "FUNAI",
-            "context": "Declaração de produtor indígena"
-          },
-          {
-            "sigla": "FUNAI",
-            "context": "Emitir Certidão de Exercício de Atividade Rural - CEAR;"
-          },
-          {
-            "sigla": "FUNAI",
-            "context": "Solicitar análise e emissão de Declaração de Reconhecimento de Limite"
-          }
-        ],
-        "alias_snippet": "\"disponibilidade em acesso digital\": \"Disponibilização em Acesso Digital\",",
-        "impact": 0.73
       },
       {
         "field": "produto",
@@ -1367,37 +1438,6 @@
         ],
         "alias_snippet": "\"integracao a base de dados do\": \"Integração à base de dados\",",
         "impact": 0.33
-      },
-      {
-        "field": "produto",
-        "scale_label": "produto",
-        "original": "Migração de APPs móveis para a loja do",
-        "normalized": "Migração de APPs móveis para a loja do Gov.br",
-        "suggested": "Migração de APPs móveis para a loja do Gov.br",
-        "suggested_score": 0.92,
-        "score": 0.92,
-        "method": "fuzzy_high",
-        "count": 3,
-        "siglas": [
-          "ABIN",
-          "CONAB"
-        ],
-        "examples": [
-          {
-            "sigla": "ABIN",
-            "context": "Governo do Brasil"
-          },
-          {
-            "sigla": "CONAB",
-            "context": "Disponibilizar o App “Prohort” para a plataforma Gov.Br"
-          },
-          {
-            "sigla": "CONAB",
-            "context": "plataforma Gov.Br"
-          }
-        ],
-        "alias_snippet": "\"migracao de apps moveis para a loja do\": \"Migração de APPs móveis para a loja do Gov.br\",",
-        "impact": 0.25
       },
       {
         "field": "tratamento",
@@ -1618,138 +1658,6 @@
       {
         "field": "produto",
         "scale_label": "produto",
-        "original": "Integração à base de dados do SNCR",
-        "normalized": "Integração à base de dados",
-        "suggested": "Integração à base de dados",
-        "suggested_score": 0.87,
-        "score": 0.87,
-        "method": "fuzzy_high",
-        "count": 1,
-        "siglas": [
-          "CONAB"
-        ],
-        "examples": [
-          {
-            "sigla": "CONAB",
-            "context": "Sistema CAF"
-          }
-        ],
-        "alias_snippet": "\"integracao a base de dados do sncr\": \"Integração à base de dados\",",
-        "impact": 0.13
-      },
-      {
-        "field": "produto",
-        "scale_label": "produto",
-        "original": "Integração à base de dados(OUTROS)",
-        "normalized": "Integração à base de dados",
-        "suggested": "Integração à base de dados",
-        "suggested_score": 0.87,
-        "score": 0.87,
-        "method": "fuzzy_high",
-        "count": 1,
-        "siglas": [
-          "ANTT"
-        ],
-        "examples": [
-          {
-            "sigla": "ANTT",
-            "context": "Fiscalização - Fiscalização Senatran - Boletim de Ocorrência de Roubo/Furto"
-          }
-        ],
-        "alias_snippet": "\"integracao a base de dados(outros)\": \"Integração à base de dados\",",
-        "impact": 0.13
-      },
-      {
-        "field": "impacto",
-        "scale_label": "impacto",
-        "original": "alto;",
-        "normalized": "alto",
-        "suggested": "alto",
-        "suggested_score": 0.89,
-        "score": 0.89,
-        "method": "fuzzy_high",
-        "count": 1,
-        "siglas": [
-          "CAPES"
-        ],
-        "examples": [
-          {
-            "sigla": "CAPES",
-            "context": ""
-          }
-        ],
-        "alias_snippet": "\"alto;\": \"alto\",",
-        "impact": 0.11
-      },
-      {
-        "field": "impacto",
-        "scale_label": "impacto",
-        "original": "baixo;",
-        "normalized": "baixo",
-        "suggested": "baixo",
-        "suggested_score": 0.91,
-        "score": 0.91,
-        "method": "fuzzy_high",
-        "count": 1,
-        "siglas": [
-          "CAPES"
-        ],
-        "examples": [
-          {
-            "sigla": "CAPES",
-            "context": ""
-          }
-        ],
-        "alias_snippet": "\"baixo;\": \"baixo\",",
-        "impact": 0.09
-      },
-      {
-        "field": "impacto",
-        "scale_label": "impacto",
-        "original": "médio;",
-        "normalized": "médio",
-        "suggested": "médio",
-        "suggested_score": 0.91,
-        "score": 0.91,
-        "method": "fuzzy_high",
-        "count": 1,
-        "siglas": [
-          "CAPES"
-        ],
-        "examples": [
-          {
-            "sigla": "CAPES",
-            "context": ""
-          }
-        ],
-        "alias_snippet": "\"medio;\": \"médio\",",
-        "impact": 0.09
-      },
-      {
-        "field": "produto",
-        "scale_label": "produto",
-        "original": "do framework de Privacidade e Segurança da Informação.",
-        "normalized": "Adequação ao Framework de Privacidade e Segurança da Informação",
-        "suggested": "Adequação ao Framework de Privacidade e Segurança da Informação",
-        "suggested_score": 0.91,
-        "score": 0.91,
-        "method": "fuzzy_high",
-        "count": 1,
-        "siglas": [
-          "ANTT"
-        ],
-        "examples": [
-          {
-            "sigla": "ANTT",
-            "context": "de avaliação de maturidade e capacidade disponibilizado por meio da ferramenta"
-          }
-        ],
-        "alias_snippet": "\"do framework de privacidade e seguranca da informacao.\": \"Adequação ao Framework de Privacidade e Segurança da Informação\",",
-        "impact": 0.09
-      },
-      {
-        "field": "produto",
-        "scale_label": "produto",
         "original": "oEvolução do Serviço",
         "normalized": "Evolução do Serviço",
         "suggested": "Evolução do Serviço",
@@ -1776,6 +1684,28 @@
           }
         ],
         "alias_snippet": "\"oevolucao do servico\": \"Evolução do Serviço\",",
+        "impact": 0.08
+      },
+      {
+        "field": "produto",
+        "scale_label": "produto",
+        "original": "Migração de APPs móveis para a loja do",
+        "normalized": "Migração de APPs móveis para a loja do Gov.br",
+        "suggested": "Migração de APPs móveis para a loja do Gov.br",
+        "suggested_score": 0.92,
+        "score": 0.92,
+        "method": "fuzzy_high",
+        "count": 1,
+        "siglas": [
+          "ABIN"
+        ],
+        "examples": [
+          {
+            "sigla": "ABIN",
+            "context": "Governo do Brasil"
+          }
+        ],
+        "alias_snippet": "\"migracao de apps moveis para a loja do\": \"Migração de APPs móveis para a loja do Gov.br\",",
         "impact": 0.08
       },
       {
@@ -1867,28 +1797,6 @@
         "impact": 0.07
       },
       {
-        "field": "probabilidade",
-        "scale_label": "probabilidade",
-        "original": "provável;",
-        "normalized": "provável",
-        "suggested": "provável",
-        "suggested_score": 0.94,
-        "score": 0.94,
-        "method": "fuzzy_high",
-        "count": 1,
-        "siglas": [
-          "CAPES"
-        ],
-        "examples": [
-          {
-            "sigla": "CAPES",
-            "context": ""
-          }
-        ],
-        "alias_snippet": "\"provavel;\": \"provável\",",
-        "impact": 0.06
-      },
-      {
         "field": "produto",
         "scale_label": "produto",
         "original": "Revisão da descrição dos serv",
@@ -1975,6 +1883,28 @@
         "impact": 0.05
       },
       {
+        "field": "produto",
+        "scale_label": "produto",
+        "original": "Evolução de Serviço",
+        "normalized": "Evolução do Serviço",
+        "suggested": "Evolução do Serviço",
+        "suggested_score": 0.95,
+        "score": 0.95,
+        "method": "fuzzy_high",
+        "count": 1,
+        "siglas": [
+          "ANTT"
+        ],
+        "examples": [
+          {
+            "sigla": "ANTT",
+            "context": "2"
+          }
+        ],
+        "alias_snippet": "\"evolucao de servico\": \"Evolução do Serviço\",",
+        "impact": 0.05
+      },
+      {
         "field": "tratamento",
         "scale_label": "tratamento",
         "original": "Transferir/ Compartilhar",
@@ -2051,72 +1981,6 @@
         ],
         "alias_snippet": "\"ointegracao ao login unico\": \"Integração ao Login Único\",",
         "impact": 0.04
-      },
-      {
-        "field": "impacto",
-        "scale_label": "impacto",
-        "original": "muito baixo;",
-        "normalized": "muito baixo",
-        "suggested": "muito baixo",
-        "suggested_score": 0.96,
-        "score": 0.96,
-        "method": "fuzzy_high",
-        "count": 1,
-        "siglas": [
-          "CAPES"
-        ],
-        "examples": [
-          {
-            "sigla": "CAPES",
-            "context": ""
-          }
-        ],
-        "alias_snippet": "\"muito baixo;\": \"muito baixo\",",
-        "impact": 0.04
-      },
-      {
-        "field": "probabilidade",
-        "scale_label": "probabilidade",
-        "original": "muito provável;",
-        "normalized": "muito provável",
-        "suggested": "muito provável",
-        "suggested_score": 0.97,
-        "score": 0.97,
-        "method": "fuzzy_high",
-        "count": 1,
-        "siglas": [
-          "CAPES"
-        ],
-        "examples": [
-          {
-            "sigla": "CAPES",
-            "context": ""
-          }
-        ],
-        "alias_snippet": "\"muito provavel;\": \"muito provável\",",
-        "impact": 0.03
-      },
-      {
-        "field": "probabilidade",
-        "scale_label": "probabilidade",
-        "original": "pouco provável;",
-        "normalized": "pouco provável",
-        "suggested": "pouco provável",
-        "suggested_score": 0.97,
-        "score": 0.97,
-        "method": "fuzzy_high",
-        "count": 1,
-        "siglas": [
-          "CAPES"
-        ],
-        "examples": [
-          {
-            "sigla": "CAPES",
-            "context": ""
-          }
-        ],
-        "alias_snippet": "\"pouco provavel;\": \"pouco provável\",",
-        "impact": 0.03
       },
       {
         "field": "produto",
@@ -2385,9 +2249,9 @@
     ],
     "summary_by_field": {
       "produto": {
-        "cases": 451,
-        "uniques": 47,
-        "impact_total": 27.86
+        "cases": 414,
+        "uniques": 44,
+        "impact_total": 24.76
       },
       "eixo": {
         "cases": 18,
@@ -2398,22 +2262,12 @@
         "cases": 5,
         "uniques": 2,
         "impact_total": 0.24
-      },
-      "impacto": {
-        "cases": 4,
-        "uniques": 4,
-        "impact_total": 0.33
-      },
-      "probabilidade": {
-        "cases": 3,
-        "uniques": 3,
-        "impact_total": 0.12
       }
     },
     "summary_by_method": {
-      "fuzzy_high": 481
+      "fuzzy_high": 437
     },
-    "total_cases": 481,
-    "total_uniques": 57
+    "total_cases": 437,
+    "total_uniques": 47
   }
 }

@@ -1,9 +1,9 @@
 {
   "name": "ptd-corpus",
   "title": "PTD — Corpus dos Planos de Transformação Digital",
-  "description": "Pipeline de extração automatizada e corpus dos Planos de Transformação Digital (PTDs) instituídos pelo Decreto 12.198/2024 e pela Estratégia Federal de Governo Digital (EFGD) 2024-2027. Coleta os PTDs publicados no portal SGD/MGI (gov.br), extrai tabelas de entregas pactuadas e tabelas diretivas de gestão de riscos via PyMuPDF, padroniza vocabulário contra escalas e produtos canônicos definidos pela SGD, e disponibiliza os dados estruturados (CSV, JSON) e visualizações interativas para 95 órgãos signatários, ~5.2k entregas e ~700 riscos mapeados.",
-  "version": "0.1.0-preview",
-  "created": "2026-05-12T00:00:00Z",
+  "description": "Pipeline de extração automatizada e corpus dos Planos de Transformação Digital (PTDs) instituídos pelo Decreto 12.198/2024 e pela Estratégia Federal de Governo Digital (EFGD) 2024-2027. Coleta os PTDs publicados no portal SGD/MGI (gov.br), extrai tabelas de entregas pactuadas e tabelas diretivas de gestão de riscos via PyMuPDF, padroniza vocabulário contra escalas e produtos canônicos definidos pela SGD, e disponibiliza os dados estruturados (CSV, JSON) e visualizações interativas para 96 órgãos signatários, ~5,1 mil entregas e ~670 riscos mapeados.",
+  "version": "1.0.0",
+  "created": "2026-12-13T00:00:00Z",
   "homepage": "https://freirelucas.github.io/PTD",
   "licenses": [
     {
@@ -99,19 +99,19 @@
             "name": "pdf_path_diretivo",
             "type": "string",
             "title": "Caminho local (diretivo)",
-            "description": "Caminho do PDF diretivo baixado."
+            "description": "Caminho do PDF diretivo baixado, relativo ao diretório de saída do pipeline (ex.: pdfs/diretivo/AEB_diretivo.pdf)."
           },
           {
             "name": "pdf_path_entregas",
             "type": "string",
             "title": "Caminho local (entregas)",
-            "description": "Caminho do PDF de entregas baixado."
+            "description": "Caminho do PDF de entregas baixado, relativo ao diretório de saída do pipeline (ex.: pdfs/entregas/AEB_entregas.pdf)."
           }
         ],
         "primaryKey": "sigla"
       },
-      "bytes": 46370,
-      "hash": "sha256:6b640e366f35409f1cd072ab25fb7c9454df25bc539decc5e1920e0a3807952d"
+      "bytes": 45028,
+      "hash": "sha256:76e2eac22f2349ae10a7d9f8de601573adbf439fa1769ce823c72adfffbbd31c"
     },
     {
       "name": "risks",
@@ -331,8 +331,8 @@
           }
         ]
       },
-      "bytes": 233269,
-      "hash": "sha256:6d31344d3de8726928a9d3ffb61b18d7c4d058481b551a890f77caf72f0cdc97"
+      "bytes": 229354,
+      "hash": "sha256:1cff339d1bee1343f35588362aee9befd8fc1c2302daa50b79efa980c5198da9"
     },
     {
       "name": "deliveries",
@@ -521,8 +521,8 @@
           }
         ]
       },
-      "bytes": 1476524,
-      "hash": "sha256:cfb5fc0f463c7c8f352797e1306fe82858de36fd8ecdfb6fd36961a5d2bfa75c"
+      "bytes": 1457513,
+      "hash": "sha256:61d347644c3bc3eb4251181a7d904e48f37712714bc8b6921ec2e31fe11f5fdb"
     },
     {
       "name": "coverage_summary",
@@ -566,8 +566,8 @@
           }
         ]
       },
-      "bytes": 3316,
-      "hash": "sha256:f9b8028c7007aebf993de028b9e082447055ed3ed88a3b28d1e5d47409afe880"
+      "bytes": 3382,
+      "hash": "sha256:bd0bdf92860a3ac84d57cf7681c5e341b2b98db5ba37185d30964d696137bef6"
     },
     {
       "name": "pdf_metadata",
@@ -603,8 +603,8 @@
           }
         ]
       },
-      "bytes": 5680,
-      "hash": "sha256:637e8dea7f162389dca7957f0bd1aaf24cf3c00aee91abcb7e477eb4370f5776"
+      "bytes": 5681,
+      "hash": "sha256:879ede27f7d75db332643bacf7f5dad03b2a180738da6f56f72cce3de6dd2bf4"
     },
     {
       "name": "vocabulary_mapping",
@@ -636,8 +636,8 @@
           }
         ]
       },
-      "bytes": 22911,
-      "hash": "sha256:36332f375d2550d4ca3f26b1592496da025dfcca58fb41235c401fb3fc532774"
+      "bytes": 22157,
+      "hash": "sha256:9e044480b119590520f8bfec286e77eb6385c863beba91aa67c30ca1ac08cc33"
     },
     {
       "name": "error_report",
@@ -677,8 +677,8 @@
           }
         ]
       },
-      "bytes": 1314,
-      "hash": "sha256:c2df9473c671c75f1d3c07168b03f06cece9d5a338e83bd2103bb770db38c682"
+      "bytes": 1429,
+      "hash": "sha256:3b60b4fa550ec73c24dbd4fed4f44723d5d7a16233ca75e8a86354b282d0d0bf"
     }
   ]
 }

@@ -1,12 +1,11 @@
 name: monthly data refresh
 
 on:
-  schedule:
-    # 06:17 UTC do dia 2 de cada mês (03:17 em Brasília).
-    # Dia 2: evita a congestão de crons do dia 1 no GitHub e captura
-    # atualizações de fim de mês no portal SGD. Minuto 17: foge do pico
-    # do minuto 0 (jobs agendados em horários cheios sofrem atraso/drop).
-    - cron: "17 6 2 * *"
+  # Coleta automática DESLIGADA (dez/2026, preparação da publicação): o corpus
+  # publicado é um snapshot fixo. O refresh só roda por disparo manual
+  # (aba Actions → Run workflow). Para religar o mensal, restaurar:
+  #   schedule:
+  #     - cron: "17 6 2 * *"   # 06:17 UTC do dia 2 de cada mês
   workflow_dispatch:
 
 permissions:
@@ -19,6 +18,10 @@ concurrency:
 
 jobs:
   refresh:
+    # Só no repositório canônico. Forks herdam o cron e, sem esta trava,
+    # baixam todos os PDFs e abrem branch de refresh no fork todo mês.
+    # No evento schedule o payload não traz `repository`; o dono basta.
+    if: ${{ github.repository_owner == 'freirelucas' && !github.event.repository.fork }}
     runs-on: ubuntu-latest
     # Pipeline completo ~10-20 min (REQUEST_DELAY=2s, ~130 PDFs) + pip + builders.
     timeout-minutes: 45
@@ -103,7 +106,8 @@ jobs:
             output/**
             index.html
           branch: data-refresh/${{ steps.meta.outputs.month }}
-          delete-branch: true
+          # Branches de refresh nunca são apagadas (histórico de coletas).
+          delete-branch: false
           commit-message: "data: refresh mensal ${{ steps.meta.outputs.month }}"
           title: "data: refresh mensal ${{ steps.meta.outputs.month }}"
           body: ${{ steps.meta.outputs.body }}
